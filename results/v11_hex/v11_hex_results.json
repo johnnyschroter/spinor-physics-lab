@@ -1,0 +1,1693 @@
+{
+  "hardware": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "free_mb": 22220,
+    "used_mb": 1864,
+    "total_mb": 24564,
+    "util_pct": 0,
+    "power_w": 25.8,
+    "temp_c": 26,
+    "summary": "GPU=  0% VRAM=1864/24564MiB Pwr=26W T=26C"
+  },
+  "phase1_calibration": {
+    "L": 9,
+    "ms": 50.0,
+    "vanilla_empty_sims": 19091.2,
+    "vanilla_mid_sims": 20038.4,
+    "savebridge_empty_sims": 10905.6,
+    "savebridge_mid_sims": 11520.0,
+    "sb_vs_vanilla_wins": 83,
+    "sb_vs_vanilla_games": 100,
+    "sb_vs_vanilla_wr": 0.83
+  },
+  "phase2_models": {
+    "V11_0_WallBatt_1KB": {
+      "name": "V11_0_WallBatt_1KB",
+      "spec": {
+        "arch": "wb1k",
+        "epochs": 36,
+        "bs": 1024,
+        "lr_m": 0.018,
+        "lr_a": 0.008,
+        "vram_gb": 1.5
+      },
+      "dt": 0.07,
+      "spin_iters": 1,
+      "params": 494,
+      "footprint_est": {
+        "matrix_int8_bytes": 480,
+        "readout_int8_bytes": 54,
+        "scalar_fp16_bytes": 0,
+        "header_bytes": 64,
+        "total_bytes": 598,
+        "total_kib": 0.58,
+        "under_32_20_kib": true
+      },
+      "export": {
+        "fp32_bin": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+        "fp32_bytes": 1984,
+        "int8_kib": 0.58,
+        "parity_ref_bin": "checkpoints/v11_hex/V11_0_WallBatt_1KB_parity_ref.bin"
+      },
+      "train_sec": 36.9,
+      "test_9x9": {
+        "val_mse": 0.07433,
+        "val_sign_acc": 0.8293,
+        "pol_kl": 0.5005,
+        "pol_top1": 0.4175,
+        "pol_top3": 0.7215,
+        "rho_term": 0.0,
+        "r_plus": 0.0
+      },
+      "zs_11x11": {
+        "val_mse": 0.07174,
+        "val_sign_acc": 0.8075,
+        "pol_kl": 0.454,
+        "pol_top1": 0.322,
+        "pol_top3": 0.584,
+        "rho_term": 0.0,
+        "r_plus": 0.0
+      },
+      "post_gates": {
+        "9": {
+          "name": "V11_0_WallBatt_1KB",
+          "L": 9,
+          "c2_v_err": 3.83026943495679e-15,
+          "c2_p_err": 5.0237591864288333e-14,
+          "z2t_v_err": 2.3314683517128287e-15,
+          "z2t_p_err": 2.836619827917275e-14,
+          "PASS": true
+        },
+        "11": {
+          "name": "V11_0_WallBatt_1KB",
+          "L": 11,
+          "c2_v_err": 2.220446049250313e-16,
+          "c2_p_err": 9.769962616701378e-15,
+          "z2t_v_err": 1.942890293094024e-15,
+          "z2t_p_err": 9.825473767932635e-15,
+          "PASS": true
+        }
+      },
+      "phys": {}
+    },
+    "V11_1_SparseCW_2KB": {
+      "name": "V11_1_SparseCW_2KB",
+      "spec": {
+        "arch": "cw2k",
+        "use_wb": false,
+        "epochs": 30,
+        "bs": 512,
+        "lr_m": 0.02,
+        "lr_a": 0.008,
+        "vram_gb": 3.0
+      },
+      "dt": 0.07,
+      "spin_iters": 1,
+      "params": 1962,
+      "footprint_est": {
+        "matrix_int8_bytes": 1300,
+        "readout_int8_bytes": 424,
+        "scalar_fp16_bytes": 532,
+        "header_bytes": 64,
+        "total_bytes": 2320,
+        "total_kib": 2.27,
+        "under_32_20_kib": true
+      },
+      "export": {
+        "fp32_bin": "checkpoints/v11_hex/V11_1_SparseCW_2KB_fp32.bin",
+        "fp32_bytes": 8032,
+        "fp32_kib": 7.84,
+        "int8_bin": "checkpoints/v11_hex/V11_1_SparseCW_2KB_int8.bin",
+        "int8_bytes": 2380,
+        "int8_kib": 2.32,
+        "parity_ref_bin": "checkpoints/v11_hex/V11_1_SparseCW_2KB_parity_ref.bin"
+      },
+      "train_sec": 676.4,
+      "test_9x9": {
+        "val_mse": 0.05466,
+        "val_sign_acc": 0.9157,
+        "pol_kl": 0.4016,
+        "pol_top1": 0.4465,
+        "pol_top3": 0.708,
+        "rho_term": 0.21631,
+        "r_plus": 0.22582
+      },
+      "zs_11x11": {
+        "val_mse": 0.07024,
+        "val_sign_acc": 0.8815,
+        "pol_kl": 0.3801,
+        "pol_top1": 0.382,
+        "pol_top3": 0.615,
+        "rho_term": 0.21384,
+        "r_plus": 0.2244
+      },
+      "post_gates": {
+        "9": {
+          "name": "V11_1_SparseCW_2KB",
+          "L": 9,
+          "c2_v_err": 2.220446049250313e-16,
+          "c2_p_err": 7.105427357601002e-15,
+          "z2t_v_err": 2.220446049250313e-16,
+          "z2t_p_err": 7.993605777301127e-15,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 3.552713678800501e-15,
+              "grad_Psi_err": 4.440892098500626e-16,
+              "max_dE_pond_substep": -9.379211076970307,
+              "max_dE_tot": -313.4069315677548,
+              "norm_err_K20": 6.661338147750939e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        },
+        "11": {
+          "name": "V11_1_SparseCW_2KB",
+          "L": 11,
+          "c2_v_err": 5.551115123125783e-16,
+          "c2_p_err": 8.881784197001252e-15,
+          "z2t_v_err": 1.1102230246251565e-16,
+          "z2t_p_err": 7.105427357601002e-15,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 5.329070518200751e-15,
+              "grad_Psi_err": 8.881784197001252e-16,
+              "max_dE_pond_substep": -14.107338826791874,
+              "max_dE_tot": -469.6685948394115,
+              "norm_err_K20": 8.881784197001252e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        }
+      },
+      "phys": {
+        "stage1": {
+          "mean_abs_gamma": 1.1961,
+          "mean_alpha": 0.1722,
+          "alpha_over_gamma": 0.144,
+          "mean_tau_d": 0.1822,
+          "mean_abs_tau_w": 0.2692,
+          "mean_mu_opp": 1.3638,
+          "mean_mu_emp": 0.3263,
+          "g_edge": 1.108,
+          "g_cor": 1.333
+        }
+      }
+    },
+    "V11_2_SparseCW_WallBatt_2KB": {
+      "name": "V11_2_SparseCW_WallBatt_2KB",
+      "spec": {
+        "arch": "cw2k",
+        "use_wb": true,
+        "epochs": 30,
+        "bs": 512,
+        "lr_m": 0.02,
+        "lr_a": 0.008,
+        "vram_gb": 3.0
+      },
+      "dt": 0.07,
+      "spin_iters": 1,
+      "params": 2058,
+      "footprint_est": {
+        "matrix_int8_bytes": 1404,
+        "readout_int8_bytes": 424,
+        "scalar_fp16_bytes": 532,
+        "header_bytes": 64,
+        "total_bytes": 2424,
+        "total_kib": 2.37,
+        "under_32_20_kib": true
+      },
+      "export": {
+        "fp32_bin": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_fp32.bin",
+        "fp32_bytes": 8416,
+        "fp32_kib": 8.22,
+        "int8_bin": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+        "int8_bytes": 2484,
+        "int8_kib": 2.43,
+        "parity_ref_bin": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_parity_ref.bin"
+      },
+      "train_sec": 681.3,
+      "test_9x9": {
+        "val_mse": 0.01557,
+        "val_sign_acc": 0.9513,
+        "pol_kl": 0.2022,
+        "pol_top1": 0.539,
+        "pol_top3": 0.812,
+        "rho_term": 0.17693,
+        "r_plus": 0.18975
+      },
+      "zs_11x11": {
+        "val_mse": 0.03034,
+        "val_sign_acc": 0.913,
+        "pol_kl": 0.241,
+        "pol_top1": 0.4725,
+        "pol_top3": 0.7255,
+        "rho_term": 0.17534,
+        "r_plus": 0.18746
+      },
+      "post_gates": {
+        "9": {
+          "name": "V11_2_SparseCW_WallBatt_2KB",
+          "L": 9,
+          "c2_v_err": 1.9984014443252818e-15,
+          "c2_p_err": 5.595524044110789e-14,
+          "z2t_v_err": 2.220446049250313e-15,
+          "z2t_p_err": 5.10702591327572e-14,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 3.552713678800501e-15,
+              "grad_Psi_err": 8.881784197001252e-16,
+              "max_dE_pond_substep": -18.101702850091897,
+              "max_dE_tot": -305.87959791306366,
+              "norm_err_K20": 6.661338147750939e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        },
+        "11": {
+          "name": "V11_2_SparseCW_WallBatt_2KB",
+          "L": 11,
+          "c2_v_err": 4.440892098500626e-16,
+          "c2_p_err": 1.687538997430238e-14,
+          "z2t_v_err": 3.3306690738754696e-16,
+          "z2t_p_err": 4.9960036108132044e-14,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 3.552713678800501e-15,
+              "grad_Psi_err": 8.881784197001252e-16,
+              "max_dE_pond_substep": -26.113773611434226,
+              "max_dE_tot": -486.23365411589293,
+              "norm_err_K20": 6.661338147750939e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        }
+      },
+      "phys": {
+        "stage1": {
+          "mean_abs_gamma": 1.2222,
+          "mean_alpha": 0.1957,
+          "alpha_over_gamma": 0.1601,
+          "mean_tau_d": 0.3001,
+          "mean_abs_tau_w": 0.3117,
+          "mean_mu_opp": 1.3341,
+          "mean_mu_emp": 0.4041,
+          "g_edge": 1.03,
+          "g_cor": 1.106
+        }
+      }
+    },
+    "V11_3_MicroMacro_32KB": {
+      "name": "V11_3_MicroMacro_32KB",
+      "spec": {
+        "arch": "mm32k",
+        "no_prec": false,
+        "epochs": 24,
+        "bs": 512,
+        "lr_m": 0.018,
+        "lr_a": 0.007,
+        "vram_gb": 10.0
+      },
+      "dt": 0.07,
+      "spin_iters": 1,
+      "params": 30764,
+      "footprint_est": {
+        "matrix_int8_bytes": 28020,
+        "readout_int8_bytes": 1288,
+        "scalar_fp16_bytes": 3032,
+        "header_bytes": 64,
+        "total_bytes": 32404,
+        "total_kib": 31.64,
+        "under_32_20_kib": true
+      },
+      "export": {
+        "fp32_bin": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_fp32.bin",
+        "fp32_bytes": 123832,
+        "fp32_kib": 120.93,
+        "int8_bin": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+        "int8_bytes": 32780,
+        "int8_kib": 32.01,
+        "parity_ref_bin": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_parity_ref.bin"
+      },
+      "train_sec": 1559.6,
+      "test_9x9": {
+        "val_mse": 0.00845,
+        "val_sign_acc": 0.9567,
+        "pol_kl": 0.1461,
+        "pol_top1": 0.5885,
+        "pol_top3": 0.835,
+        "rho_term": 0.16568,
+        "r_plus": 0.1844
+      },
+      "zs_11x11": {
+        "val_mse": 0.02347,
+        "val_sign_acc": 0.9205,
+        "pol_kl": 0.2283,
+        "pol_top1": 0.511,
+        "pol_top3": 0.761,
+        "rho_term": 0.16011,
+        "r_plus": 0.17915
+      },
+      "post_gates": {
+        "9": {
+          "name": "V11_3_MicroMacro_32KB",
+          "L": 9,
+          "c2_v_err": 6.661338147750939e-16,
+          "c2_p_err": 1.1102230246251565e-13,
+          "z2t_v_err": 3.3306690738754696e-16,
+          "z2t_p_err": 5.684341886080802e-14,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 3.552713678800501e-15,
+              "grad_Psi_err": 4.440892098500626e-16,
+              "max_dE_pond_substep": -16.006174401474254,
+              "max_dE_tot": -565.4319683604517,
+              "norm_err_K20": 6.661338147750939e-16,
+              "PASS": true
+            },
+            "stage2": {
+              "diag_J": 0.0,
+              "grad_m_err": 4.440892098500626e-15,
+              "grad_Psi_err": 4.440892098500626e-16,
+              "max_dE_pond_substep": -4.491082671847543,
+              "max_dE_tot": -783.6257276596116,
+              "norm_err_K20": 7.771561172376096e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        },
+        "11": {
+          "name": "V11_3_MicroMacro_32KB",
+          "L": 11,
+          "c2_v_err": 2.220446049250313e-16,
+          "c2_p_err": 1.687538997430238e-14,
+          "z2t_v_err": 2.220446049250313e-16,
+          "z2t_p_err": 1.554312234475219e-14,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 3.552713678800501e-15,
+              "grad_Psi_err": 4.440892098500626e-16,
+              "max_dE_pond_substep": -26.320792094578337,
+              "max_dE_tot": -865.3274783166125,
+              "norm_err_K20": 6.661338147750939e-16,
+              "PASS": true
+            },
+            "stage2": {
+              "diag_J": 0.0,
+              "grad_m_err": 3.552713678800501e-15,
+              "grad_Psi_err": 4.440892098500626e-16,
+              "max_dE_pond_substep": -6.581044684086635,
+              "max_dE_tot": -1257.6982089174162,
+              "norm_err_K20": 1.5543122344752192e-15,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        }
+      },
+      "phys": {
+        "stage1": {
+          "mean_abs_gamma": 1.5488,
+          "mean_alpha": 0.1784,
+          "alpha_over_gamma": 0.1152,
+          "mean_tau_d": 0.3203,
+          "mean_abs_tau_w": 0.236,
+          "mean_mu_opp": 1.5424,
+          "mean_mu_emp": 0.2846,
+          "g_edge": 1.072,
+          "g_cor": 1.181
+        },
+        "stage2": {
+          "mean_abs_gamma": 1.727,
+          "mean_alpha": 0.2194,
+          "alpha_over_gamma": 0.127,
+          "mean_tau_d": 0.4356,
+          "mean_abs_tau_w": 0.2481,
+          "mean_mu_opp": 1.5765,
+          "mean_mu_emp": 0.3526,
+          "g_edge": 1.27,
+          "g_cor": 1.316
+        }
+      }
+    },
+    "V11_3_NoPrecess": {
+      "name": "V11_3_NoPrecess",
+      "spec": {
+        "arch": "mm32k",
+        "no_prec": true,
+        "epochs": 24,
+        "bs": 512,
+        "lr_m": 0.018,
+        "lr_a": 0.007,
+        "vram_gb": 10.0
+      },
+      "dt": 0.07,
+      "spin_iters": 1,
+      "params": 30620,
+      "footprint_est": {
+        "matrix_int8_bytes": 28020,
+        "readout_int8_bytes": 1288,
+        "scalar_fp16_bytes": 2744,
+        "header_bytes": 64,
+        "total_bytes": 32116,
+        "total_kib": 31.36,
+        "under_32_20_kib": true
+      },
+      "export": {
+        "fp32_bin": "checkpoints/v11_hex/V11_3_NoPrecess_fp32.bin",
+        "fp32_bytes": 123832,
+        "fp32_kib": 120.93,
+        "int8_bin": "checkpoints/v11_hex/V11_3_NoPrecess_int8.bin",
+        "int8_bytes": 32780,
+        "int8_kib": 32.01,
+        "parity_ref_bin": "checkpoints/v11_hex/V11_3_NoPrecess_parity_ref.bin"
+      },
+      "train_sec": 1560.3,
+      "test_9x9": {
+        "val_mse": 0.01581,
+        "val_sign_acc": 0.9485,
+        "pol_kl": 0.2027,
+        "pol_top1": 0.5505,
+        "pol_top3": 0.8103,
+        "rho_term": 0.04593,
+        "r_plus": 0.05145
+      },
+      "zs_11x11": {
+        "val_mse": 0.02745,
+        "val_sign_acc": 0.92,
+        "pol_kl": 0.2559,
+        "pol_top1": 0.4665,
+        "pol_top3": 0.725,
+        "rho_term": 0.04357,
+        "r_plus": 0.04925
+      },
+      "post_gates": {
+        "9": {
+          "name": "V11_3_NoPrecess",
+          "L": 9,
+          "c2_v_err": 4.6629367034256575e-15,
+          "c2_p_err": 1.2612133559741778e-13,
+          "z2t_v_err": 1.887379141862766e-15,
+          "z2t_p_err": 6.572520305780927e-14,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 1.0658141036401503e-14,
+              "grad_Psi_err": 1.7763568394002505e-15,
+              "max_dE_pond_substep": -210.8178766398123,
+              "max_dE_tot": -2656.520516703269,
+              "norm_err_K20": 1.2212453270876722e-15,
+              "PASS": true
+            },
+            "stage2": {
+              "diag_J": 0.0,
+              "grad_m_err": 5.329070518200751e-15,
+              "grad_Psi_err": 8.881784197001252e-16,
+              "max_dE_pond_substep": -4.438580623695316,
+              "max_dE_tot": -512.3615939731608,
+              "norm_err_K20": 6.661338147750939e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        },
+        "11": {
+          "name": "V11_3_NoPrecess",
+          "L": 11,
+          "c2_v_err": 0.0,
+          "c2_p_err": 6.217248937900877e-14,
+          "z2t_v_err": 6.661338147750939e-16,
+          "z2t_p_err": 9.059419880941277e-14,
+          "stages": {
+            "stage1": {
+              "diag_J": 0.0,
+              "grad_m_err": 1.4210854715202004e-14,
+              "grad_Psi_err": 1.7763568394002505e-15,
+              "max_dE_pond_substep": -315.57991938853957,
+              "max_dE_tot": -4197.797224453534,
+              "norm_err_K20": 1.3322676295501878e-15,
+              "PASS": true
+            },
+            "stage2": {
+              "diag_J": 0.0,
+              "grad_m_err": 7.105427357601002e-15,
+              "grad_Psi_err": 8.881784197001252e-16,
+              "max_dE_pond_substep": -6.453413152646931,
+              "max_dE_tot": -866.5938105609748,
+              "norm_err_K20": 4.440892098500626e-16,
+              "PASS": true
+            }
+          },
+          "PASS": true
+        }
+      },
+      "phys": {
+        "stage1": {
+          "mean_abs_gamma": 0.0,
+          "mean_alpha": 0.5949,
+          "alpha_over_gamma": 594941.9141,
+          "mean_tau_d": 0.1153,
+          "mean_abs_tau_w": 0.1483,
+          "mean_mu_opp": 1.0998,
+          "mean_mu_emp": 0.3123,
+          "g_edge": 0.981,
+          "g_cor": 0.99
+        },
+        "stage2": {
+          "mean_abs_gamma": 0.0,
+          "mean_alpha": 0.2993,
+          "alpha_over_gamma": 299312.3829,
+          "mean_tau_d": 0.4186,
+          "mean_abs_tau_w": 0.1327,
+          "mean_mu_opp": 1.4538,
+          "mean_mu_emp": 0.376,
+          "g_edge": 1.276,
+          "g_cor": 1.256
+        }
+      }
+    },
+    "V11_4_HexCNN_32k_Muon": {
+      "name": "V11_4_HexCNN_32k_Muon",
+      "spec": {
+        "arch": "cnn32k",
+        "epochs": 30,
+        "bs": 512,
+        "lr_m": 0.015,
+        "lr_a": 0.006,
+        "vram_gb": 2.5
+      },
+      "dt": 0.07,
+      "spin_iters": 1,
+      "params": 31200,
+      "footprint_est": {
+        "matrix_int8_bytes": 31020,
+        "readout_int8_bytes": 0,
+        "scalar_fp16_bytes": 640,
+        "header_bytes": 64,
+        "total_bytes": 31724,
+        "total_kib": 30.98,
+        "under_32_20_kib": true
+      },
+      "export": {
+        "parity_ref_bin": "checkpoints/v11_hex/V11_4_HexCNN_32k_Muon_parity_ref.bin"
+      },
+      "train_sec": 190.1,
+      "test_9x9": {
+        "val_mse": 0.05916,
+        "val_sign_acc": 0.8582,
+        "pol_kl": 0.2679,
+        "pol_top1": 0.5188,
+        "pol_top3": 0.792,
+        "rho_term": 0.0,
+        "r_plus": 0.0
+      },
+      "zs_11x11": {
+        "val_mse": 0.07671,
+        "val_sign_acc": 0.8135,
+        "pol_kl": 0.2853,
+        "pol_top1": 0.4535,
+        "pol_top3": 0.7005,
+        "rho_term": 0.0,
+        "r_plus": 0.0
+      },
+      "post_gates": {
+        "9": {
+          "name": "V11_4_HexCNN_32k_Muon",
+          "L": 9,
+          "c2_v_err": 2.220446049250313e-16,
+          "c2_p_err": 2.4424906541753444e-15,
+          "z2t_v_err": 4.440892098500626e-16,
+          "z2t_p_err": 1.9984014443252818e-15,
+          "PASS": true
+        },
+        "11": {
+          "name": "V11_4_HexCNN_32k_Muon",
+          "L": 11,
+          "c2_v_err": 2.220446049250313e-16,
+          "c2_p_err": 2.220446049250313e-15,
+          "z2t_v_err": 1.1102230246251565e-16,
+          "z2t_p_err": 2.220446049250313e-15,
+          "PASS": true
+        }
+      },
+      "phys": {}
+    }
+  },
+  "phase3_parity": {
+    "V11_0_WallBatt_1KB_fp32": {
+      "model": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "is_i8": false,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 1.162291e-06,
+      "max_logit_diff": 7.629395e-06,
+      "top1_agree": 16
+    },
+    "V11_1_SparseCW_2KB_fp32": {
+      "model": "checkpoints/v11_hex/V11_1_SparseCW_2KB_fp32.bin",
+      "is_i8": false,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 8.270144e-07,
+      "max_logit_diff": 1.239777e-05,
+      "top1_agree": 16
+    },
+    "V11_1_SparseCW_2KB_int8": {
+      "model": "checkpoints/v11_hex/V11_1_SparseCW_2KB_int8.bin",
+      "is_i8": true,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 0.03171468,
+      "max_logit_diff": 0.4062004,
+      "top1_agree": 15
+    },
+    "V11_2_SparseCW_WallBatt_2KB_fp32": {
+      "model": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_fp32.bin",
+      "is_i8": false,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 7.152557e-07,
+      "max_logit_diff": 2.586842e-05,
+      "top1_agree": 16
+    },
+    "V11_2_SparseCW_WallBatt_2KB_int8": {
+      "model": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "is_i8": true,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 0.02709681,
+      "max_logit_diff": 0.2956567,
+      "top1_agree": 16
+    },
+    "V11_3_MicroMacro_32KB_fp32": {
+      "model": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_fp32.bin",
+      "is_i8": false,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 1.370907e-06,
+      "max_logit_diff": 1.785159e-05,
+      "top1_agree": 16
+    },
+    "V11_3_MicroMacro_32KB_int8": {
+      "model": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "is_i8": true,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 0.01874132,
+      "max_logit_diff": 0.2740531,
+      "top1_agree": 14
+    },
+    "V11_3_NoPrecess_fp32": {
+      "model": "checkpoints/v11_hex/V11_3_NoPrecess_fp32.bin",
+      "is_i8": false,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 1.013279e-06,
+      "max_logit_diff": 4.673004e-05,
+      "top1_agree": 16
+    },
+    "V11_3_NoPrecess_int8": {
+      "model": "checkpoints/v11_hex/V11_3_NoPrecess_int8.bin",
+      "is_i8": true,
+      "B": 16,
+      "L": 9,
+      "max_v_diff": 0.04811418,
+      "max_logit_diff": 0.8928719,
+      "top1_agree": 15
+    }
+  },
+  "phase3_bench": {
+    "V11_0_fp32_cold": {
+      "model": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "is_i8": false,
+      "L": 9,
+      "warm_pcg": 0,
+      "boards_per_sec_1t": 12380.5,
+      "us_per_board_1t": 80.8,
+      "threads": 4,
+      "boards_per_sec_mt": 45959.2,
+      "sink": 187.845
+    },
+    "V11_0_fp32_warm": {
+      "model": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "is_i8": false,
+      "L": 9,
+      "warm_pcg": 1,
+      "boards_per_sec_1t": 16318.3,
+      "us_per_board_1t": 61.3,
+      "threads": 4,
+      "boards_per_sec_mt": 60996.4,
+      "sink": -430.305
+    },
+    "V11_1_int8_cold": {
+      "model": "checkpoints/v11_hex/V11_1_SparseCW_2KB_int8.bin",
+      "is_i8": true,
+      "L": 9,
+      "warm_pcg": 0,
+      "boards_per_sec_1t": 1490.0,
+      "us_per_board_1t": 671.1,
+      "threads": 4,
+      "boards_per_sec_mt": 5820.2,
+      "sink": 1754.528
+    },
+    "V11_2_fp32_cold": {
+      "model": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_fp32.bin",
+      "is_i8": false,
+      "L": 9,
+      "warm_pcg": 0,
+      "boards_per_sec_1t": 1381.0,
+      "us_per_board_1t": 724.1,
+      "threads": 4,
+      "boards_per_sec_mt": 5488.3,
+      "sink": 1518.239
+    },
+    "V11_2_fp32_warm": {
+      "model": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_fp32.bin",
+      "is_i8": false,
+      "L": 9,
+      "warm_pcg": 1,
+      "boards_per_sec_1t": 1443.0,
+      "us_per_board_1t": 693.0,
+      "threads": 4,
+      "boards_per_sec_mt": 5651.6,
+      "sink": 1464.354
+    },
+    "V11_2_int8_cold": {
+      "model": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "is_i8": true,
+      "L": 9,
+      "warm_pcg": 0,
+      "boards_per_sec_1t": 1388.1,
+      "us_per_board_1t": 720.4,
+      "threads": 4,
+      "boards_per_sec_mt": 5353.6,
+      "sink": 1588.9
+    },
+    "V11_2_int8_warm": {
+      "model": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "is_i8": true,
+      "L": 9,
+      "warm_pcg": 1,
+      "boards_per_sec_1t": 1443.1,
+      "us_per_board_1t": 693.0,
+      "threads": 4,
+      "boards_per_sec_mt": 5609.1,
+      "sink": 1566.897
+    },
+    "V11_3_fp32_cold": {
+      "model": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_fp32.bin",
+      "is_i8": false,
+      "L": 9,
+      "warm_pcg": 0,
+      "boards_per_sec_1t": 231.2,
+      "us_per_board_1t": 4325.1,
+      "threads": 4,
+      "boards_per_sec_mt": 913.3,
+      "sink": 470.2
+    },
+    "V11_3_fp32_warm": {
+      "model": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_fp32.bin",
+      "is_i8": false,
+      "L": 9,
+      "warm_pcg": 1,
+      "boards_per_sec_1t": 231.4,
+      "us_per_board_1t": 4320.9,
+      "threads": 4,
+      "boards_per_sec_mt": 921.2,
+      "sink": 364.183
+    },
+    "V11_3_int8_cold": {
+      "model": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "is_i8": true,
+      "L": 9,
+      "warm_pcg": 0,
+      "boards_per_sec_1t": 232.2,
+      "us_per_board_1t": 4305.9,
+      "threads": 4,
+      "boards_per_sec_mt": 876.4,
+      "sink": 464.864
+    },
+    "V11_3_int8_warm": {
+      "model": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "is_i8": true,
+      "L": 9,
+      "warm_pcg": 1,
+      "boards_per_sec_1t": 234.9,
+      "us_per_board_1t": 4257.9,
+      "threads": 4,
+      "boards_per_sec_mt": 902.2,
+      "sink": 370.186
+    }
+  },
+  "phase3_zero_search_shaunr80": {
+    "V11_0_WB1KB_0ply_vs_vanilla_250": {
+      "hero": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 250.0,
+      "W": 176,
+      "L_cnt": 24,
+      "games": 200,
+      "win_rate": 0.88,
+      "ci95": [
+        0.8277,
+        0.918
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 247.2,
+      "sec": 0.1
+    },
+    "V11_0_WB1KB_0ply_vs_vanilla_750": {
+      "hero": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 750.0,
+      "W": 126,
+      "L_cnt": 74,
+      "games": 200,
+      "win_rate": 0.63,
+      "ci95": [
+        0.5612,
+        0.6939
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 724.5,
+      "sec": 0.3
+    },
+    "V11_0_WB1KB_0ply_vs_vanilla_2000": {
+      "hero": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 2000.0,
+      "W": 94,
+      "L_cnt": 106,
+      "games": 200,
+      "win_rate": 0.47,
+      "ci95": [
+        0.402,
+        0.5391
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 1898.6,
+      "sec": 0.8
+    },
+    "V11_0_WB1KB_0ply_vs_savebridge_250": {
+      "hero": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 250.0,
+      "W": 119,
+      "L_cnt": 81,
+      "games": 200,
+      "win_rate": 0.595,
+      "ci95": [
+        0.5258,
+        0.6606
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 241.3,
+      "sec": 0.2
+    },
+    "V11_0_WB1KB_0ply_vs_savebridge_750": {
+      "hero": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 750.0,
+      "W": 64,
+      "L_cnt": 136,
+      "games": 200,
+      "win_rate": 0.32,
+      "ci95": [
+        0.2593,
+        0.3875
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 705.1,
+      "sec": 0.6
+    },
+    "V11_0_WB1KB_0ply_vs_savebridge_2000": {
+      "hero": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 2000.0,
+      "W": 47,
+      "L_cnt": 153,
+      "games": 200,
+      "win_rate": 0.235,
+      "ci95": [
+        0.1816,
+        0.2984
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 1867.6,
+      "sec": 1.7
+    },
+    "V11_2_2KB_i8_0ply_vs_vanilla_250": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 250.0,
+      "W": 195,
+      "L_cnt": 5,
+      "games": 200,
+      "win_rate": 0.975,
+      "ci95": [
+        0.9428,
+        0.9893
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 249.3,
+      "sec": 0.2
+    },
+    "V11_2_2KB_i8_0ply_vs_vanilla_750": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 750.0,
+      "W": 176,
+      "L_cnt": 24,
+      "games": 200,
+      "win_rate": 0.88,
+      "ci95": [
+        0.8277,
+        0.918
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 741.1,
+      "sec": 0.4
+    },
+    "V11_2_2KB_i8_0ply_vs_vanilla_2000": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 2000.0,
+      "W": 159,
+      "L_cnt": 41,
+      "games": 200,
+      "win_rate": 0.795,
+      "ci95": [
+        0.7337,
+        0.8451
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 1957.6,
+      "sec": 0.9
+    },
+    "V11_2_2KB_i8_0ply_vs_savebridge_250": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 250.0,
+      "W": 156,
+      "L_cnt": 44,
+      "games": 200,
+      "win_rate": 0.78,
+      "ci95": [
+        0.7176,
+        0.8318
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 244.9,
+      "sec": 0.4
+    },
+    "V11_2_2KB_i8_0ply_vs_savebridge_750": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 750.0,
+      "W": 132,
+      "L_cnt": 68,
+      "games": 200,
+      "win_rate": 0.66,
+      "ci95": [
+        0.5919,
+        0.7221
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 726.6,
+      "sec": 0.8
+    },
+    "V11_2_2KB_i8_0ply_vs_savebridge_2000": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 2000.0,
+      "W": 96,
+      "L_cnt": 104,
+      "games": 200,
+      "win_rate": 0.48,
+      "ci95": [
+        0.4118,
+        0.549
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 1912.9,
+      "sec": 1.9
+    },
+    "V11_3_32KB_i8_0ply_vs_vanilla_250": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 250.0,
+      "W": 197,
+      "L_cnt": 3,
+      "games": 200,
+      "win_rate": 0.985,
+      "ci95": [
+        0.9568,
+        0.9949
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 249.6,
+      "sec": 0.9
+    },
+    "V11_3_32KB_i8_0ply_vs_vanilla_750": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 750.0,
+      "W": 182,
+      "L_cnt": 18,
+      "games": 200,
+      "win_rate": 0.91,
+      "ci95": [
+        0.8622,
+        0.9423
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 743.4,
+      "sec": 1.2
+    },
+    "V11_3_32KB_i8_0ply_vs_vanilla_2000": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 2000.0,
+      "W": 164,
+      "L_cnt": 36,
+      "games": 200,
+      "win_rate": 0.82,
+      "ci95": [
+        0.7609,
+        0.8671
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 1966.2,
+      "sec": 1.8
+    },
+    "V11_3_32KB_i8_0ply_vs_savebridge_250": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 250.0,
+      "W": 169,
+      "L_cnt": 31,
+      "games": 200,
+      "win_rate": 0.845,
+      "ci95": [
+        0.7884,
+        0.8886
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 246.6,
+      "sec": 1.3
+    },
+    "V11_3_32KB_i8_0ply_vs_savebridge_750": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 750.0,
+      "W": 148,
+      "L_cnt": 52,
+      "games": 200,
+      "win_rate": 0.74,
+      "ci95": [
+        0.6751,
+        0.7959
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 733.4,
+      "sec": 1.9
+    },
+    "V11_3_32KB_i8_0ply_vs_savebridge_2000": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "0ply",
+      "hero_budget": 0.0,
+      "opp_budget": 2000.0,
+      "W": 109,
+      "L_cnt": 91,
+      "games": 200,
+      "win_rate": 0.545,
+      "ci95": [
+        0.4758,
+        0.6125
+      ],
+      "avg_hero_sims": 1.0,
+      "avg_opp_sims": 1930.3,
+      "sec": 3.2
+    }
+  },
+  "phase3_equal_sim": {
+    "V11_3_i8_vs_f3_9x9_0ply": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_fp32.bin",
+      "L": 9,
+      "mode": "0ply",
+      "budget": 0.0,
+      "W": 98,
+      "L_cnt": 102,
+      "games": 200,
+      "win_rate": 0.49,
+      "ci95": [
+        0.4216,
+        0.5588
+      ],
+      "sec": 2.9
+    },
+    "V11_3_i8_vs_NoPrec_9x9_0ply": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_3_NoPrecess_int8.bin",
+      "L": 9,
+      "mode": "0ply",
+      "budget": 0.0,
+      "W": 143,
+      "L_cnt": 57,
+      "games": 200,
+      "win_rate": 0.715,
+      "ci95": [
+        0.6488,
+        0.773
+      ],
+      "sec": 2.4
+    },
+    "V11_3_i8_vs_NoPrec_9x9_50sim": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_3_NoPrecess_int8.bin",
+      "L": 9,
+      "mode": "sims",
+      "budget": 50.0,
+      "W": 132,
+      "L_cnt": 68,
+      "games": 200,
+      "win_rate": 0.66,
+      "ci95": [
+        0.5919,
+        0.7221
+      ],
+      "sec": 137.2
+    },
+    "V11_3_i8_vs_NoPrec_11x11_0ply": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_3_NoPrecess_int8.bin",
+      "L": 11,
+      "mode": "0ply",
+      "budget": 0.0,
+      "W": 112,
+      "L_cnt": 88,
+      "games": 200,
+      "win_rate": 0.56,
+      "ci95": [
+        0.4907,
+        0.627
+      ],
+      "sec": 3.2
+    },
+    "V11_3_i8_vs_V11_2_9x9_0ply": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "L": 9,
+      "mode": "0ply",
+      "budget": 0.0,
+      "W": 128,
+      "L_cnt": 72,
+      "games": 200,
+      "win_rate": 0.64,
+      "ci95": [
+        0.5714,
+        0.7033
+      ],
+      "sec": 1.3
+    },
+    "V11_3_i8_vs_V11_2_9x9_50sim": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "L": 9,
+      "mode": "sims",
+      "budget": 50.0,
+      "W": 126,
+      "L_cnt": 74,
+      "games": 200,
+      "win_rate": 0.63,
+      "ci95": [
+        0.5612,
+        0.6939
+      ],
+      "sec": 82.4
+    },
+    "V11_3_i8_vs_WB1KB_9x9_0ply": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "checkpoints/v11_hex/V11_0_WallBatt_1KB_fp32.bin",
+      "L": 9,
+      "mode": "0ply",
+      "budget": 0.0,
+      "W": 169,
+      "L_cnt": 31,
+      "games": 200,
+      "win_rate": 0.845,
+      "ci95": [
+        0.7884,
+        0.8886
+      ],
+      "sec": 1.0
+    },
+    "V11_3_i8_50s_vs_SB_50s_9x9": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "sims",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 199,
+      "L_cnt": 1,
+      "games": 200,
+      "win_rate": 0.995,
+      "ci95": [
+        0.9722,
+        0.9991
+      ],
+      "avg_hero_sims": 46.0,
+      "avg_opp_sims": 50.0,
+      "sec": 52.6
+    },
+    "V11_3_i8_200s_vs_SB_200s_9x9": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "sims",
+      "hero_budget": 200.0,
+      "opp_budget": 200.0,
+      "W": 195,
+      "L_cnt": 5,
+      "games": 200,
+      "win_rate": 0.975,
+      "ci95": [
+        0.9428,
+        0.9893
+      ],
+      "avg_hero_sims": 181.7,
+      "avg_opp_sims": 199.5,
+      "sec": 181.2
+    },
+    "V11_3_i8_50s_vs_SB_50s_11x11": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 11,
+      "mode": "sims",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 200,
+      "L_cnt": 0,
+      "games": 200,
+      "win_rate": 1.0,
+      "ci95": [
+        0.9812,
+        1.0
+      ],
+      "avg_hero_sims": 47.1,
+      "avg_opp_sims": 50.0,
+      "sec": 108.1
+    },
+    "V11_2_i8_50s_vs_SB_50s_9x9": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "sims",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 200,
+      "L_cnt": 0,
+      "games": 200,
+      "win_rate": 1.0,
+      "ci95": [
+        0.9812,
+        1.0
+      ],
+      "avg_hero_sims": 45.9,
+      "avg_opp_sims": 50.0,
+      "sec": 9.4
+    },
+    "V11_3_vs_HexCNN32k_9x9_0ply": {
+      "hero": "V11_3_MicroMacro_32KB",
+      "opp": "V11_4_HexCNN_32k_Muon",
+      "L": 9,
+      "mode": "0ply",
+      "W": 124,
+      "L_cnt": 76,
+      "games": 200,
+      "win_rate": 0.62,
+      "ci95": [
+        0.5511,
+        0.6844
+      ],
+      "sec": 8.8
+    },
+    "V11_3_vs_HexCNN32k_9x9_1ply": {
+      "hero": "V11_3_MicroMacro_32KB",
+      "opp": "V11_4_HexCNN_32k_Muon",
+      "L": 9,
+      "mode": "1ply",
+      "W": 195,
+      "L_cnt": 5,
+      "games": 200,
+      "win_rate": 0.975,
+      "ci95": [
+        0.9428,
+        0.9893
+      ],
+      "sec": 35.8
+    },
+    "V11_3_vs_HexCNN32k_11x11_0ply": {
+      "hero": "V11_3_MicroMacro_32KB",
+      "opp": "V11_4_HexCNN_32k_Muon",
+      "L": 11,
+      "mode": "0ply",
+      "W": 126,
+      "L_cnt": 74,
+      "games": 200,
+      "win_rate": 0.63,
+      "ci95": [
+        0.5612,
+        0.6939
+      ],
+      "sec": 12.6
+    },
+    "V11_2_vs_HexCNN32k_9x9_0ply": {
+      "hero": "V11_2_SparseCW_WB_2KB",
+      "opp": "V11_4_HexCNN_32k_Muon",
+      "L": 9,
+      "mode": "0ply",
+      "W": 84,
+      "L_cnt": 116,
+      "games": 200,
+      "win_rate": 0.42,
+      "ci95": [
+        0.3537,
+        0.4893
+      ],
+      "sec": 5.1
+    },
+    "V11_2_vs_HexCNN32k_11x11_0ply": {
+      "hero": "V11_2_SparseCW_WB_2KB",
+      "opp": "V11_4_HexCNN_32k_Muon",
+      "L": 11,
+      "mode": "0ply",
+      "W": 108,
+      "L_cnt": 92,
+      "games": 200,
+      "win_rate": 0.54,
+      "ci95": [
+        0.4708,
+        0.6077
+      ],
+      "sec": 10.3
+    }
+  },
+  "phase3_equal_clock": {
+    "V11_3_int8_vs_Vanilla_5ms": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 5.0,
+      "opp_budget": 5.0,
+      "W": 168,
+      "L_cnt": 32,
+      "games": 200,
+      "win_rate": 0.84,
+      "ci95": [
+        0.7829,
+        0.8843
+      ],
+      "avg_hero_sims": 1.9,
+      "avg_opp_sims": 2593.5,
+      "sec": 3.7
+    },
+    "V11_3_int8_vs_Vanilla_20ms": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 20.0,
+      "opp_budget": 20.0,
+      "W": 164,
+      "L_cnt": 36,
+      "games": 200,
+      "win_rate": 0.82,
+      "ci95": [
+        0.7609,
+        0.8671
+      ],
+      "avg_hero_sims": 4.8,
+      "avg_opp_sims": 8238.0,
+      "sec": 11.7
+    },
+    "V11_3_int8_vs_Vanilla_50ms": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 151,
+      "L_cnt": 49,
+      "games": 200,
+      "win_rate": 0.755,
+      "ci95": [
+        0.691,
+        0.8094
+      ],
+      "avg_hero_sims": 11.5,
+      "avg_opp_sims": 19880.6,
+      "sec": 31.7
+    },
+    "V11_3_int8_vs_SaveBridge_5ms": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 5.0,
+      "opp_budget": 5.0,
+      "W": 130,
+      "L_cnt": 70,
+      "games": 200,
+      "win_rate": 0.65,
+      "ci95": [
+        0.5816,
+        0.7127
+      ],
+      "avg_hero_sims": 1.7,
+      "avg_opp_sims": 1278.2,
+      "sec": 4.2
+    },
+    "V11_3_int8_vs_SaveBridge_20ms": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 20.0,
+      "opp_budget": 20.0,
+      "W": 101,
+      "L_cnt": 99,
+      "games": 200,
+      "win_rate": 0.505,
+      "ci95": [
+        0.4363,
+        0.5735
+      ],
+      "avg_hero_sims": 4.8,
+      "avg_opp_sims": 4847.6,
+      "sec": 16.6
+    },
+    "V11_3_int8_vs_SaveBridge_50ms": {
+      "hero": "checkpoints/v11_hex/V11_3_MicroMacro_32KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 87,
+      "L_cnt": 113,
+      "games": 200,
+      "win_rate": 0.435,
+      "ci95": [
+        0.3682,
+        0.5043
+      ],
+      "avg_hero_sims": 11.4,
+      "avg_opp_sims": 11457.0,
+      "sec": 42.1
+    },
+    "V11_2_int8_vs_Vanilla_5ms": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 5.0,
+      "opp_budget": 5.0,
+      "W": 153,
+      "L_cnt": 47,
+      "games": 200,
+      "win_rate": 0.765,
+      "ci95": [
+        0.7016,
+        0.8184
+      ],
+      "avg_hero_sims": 6.5,
+      "avg_opp_sims": 2264.1,
+      "sec": 2.6
+    },
+    "V11_2_int8_vs_Vanilla_20ms": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 20.0,
+      "opp_budget": 20.0,
+      "W": 168,
+      "L_cnt": 32,
+      "games": 200,
+      "win_rate": 0.84,
+      "ci95": [
+        0.7829,
+        0.8843
+      ],
+      "avg_hero_sims": 26.5,
+      "avg_opp_sims": 8519.9,
+      "sec": 10.9
+    },
+    "V11_2_int8_vs_Vanilla_50ms": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 160,
+      "L_cnt": 40,
+      "games": 200,
+      "win_rate": 0.8,
+      "ci95": [
+        0.7391,
+        0.8495
+      ],
+      "avg_hero_sims": 104.9,
+      "avg_opp_sims": 19774.5,
+      "sec": 28.1
+    },
+    "V11_2_int8_vs_SaveBridge_5ms": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 5.0,
+      "opp_budget": 5.0,
+      "W": 123,
+      "L_cnt": 77,
+      "games": 200,
+      "win_rate": 0.615,
+      "ci95": [
+        0.546,
+        0.6797
+      ],
+      "avg_hero_sims": 6.7,
+      "avg_opp_sims": 1246.3,
+      "sec": 3.0
+    },
+    "V11_2_int8_vs_SaveBridge_20ms": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 20.0,
+      "opp_budget": 20.0,
+      "W": 110,
+      "L_cnt": 90,
+      "games": 200,
+      "win_rate": 0.55,
+      "ci95": [
+        0.4808,
+        0.6174
+      ],
+      "avg_hero_sims": 27.2,
+      "avg_opp_sims": 4772.7,
+      "sec": 14.3
+    },
+    "V11_2_int8_vs_SaveBridge_50ms": {
+      "hero": "checkpoints/v11_hex/V11_2_SparseCW_WallBatt_2KB_int8.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 9,
+      "mode": "ms",
+      "hero_budget": 50.0,
+      "opp_budget": 50.0,
+      "W": 75,
+      "L_cnt": 125,
+      "games": 200,
+      "win_rate": 0.375,
+      "ci95": [
+        0.3109,
+        0.4439
+      ],
+      "avg_hero_sims": 246.2,
+      "avg_opp_sims": 11176.4,
+      "sec": 39.4
+    }
+  },
+  "phase3_sec": 902.3,
+  "fig15_path": "results/figures/fig15_v11_hex9_korobochka_climb.png"
+}

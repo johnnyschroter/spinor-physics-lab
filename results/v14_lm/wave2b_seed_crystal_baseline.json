@@ -1,0 +1,150 @@
+{
+  "V14A_Full": {
+    "checkpoint": "checkpoints/v14_lm/B14A_MQ_V14A_Full__s42_best.pt",
+    "arm": "V14A_Full",
+    "seed": 42,
+    "belief_reversal": {
+      "n_probes": 128,
+      "baseline_v1_no_overwrite_acc": 0.9922,
+      "long_gap_recovery_v2_acc": 0.8516,
+      "long_gap_stale_v1_err_rate": 0.0469,
+      "long_gap_other_err_rate": 0.1016,
+      "long_gap_mean_prob_v2": 0.8079,
+      "long_gap_mean_prob_stale_v1": 0.07,
+      "short_gap_Wloc_recovery_v2_acc": 0.8125,
+      "short_gap_Wloc_stale_v1_err_rate": 0.0781,
+      "stale_v1_phi_slow_cosine_ghost_per_layer": [
+        0.5948,
+        0.5226
+      ],
+      "stale_v1_phi_slow_cosine_ghost_last": 0.5226,
+      "clean_v2_phi_slow_cosine_per_layer": [
+        0.8521,
+        0.8162
+      ],
+      "clean_v2_phi_slow_cosine_last": 0.8162
+    },
+    "echo_100x_stability": {
+      "n_probes": 128,
+      "bystander_recall_1x_control": 1.0,
+      "bystander_recall_100x_echo": 0.834,
+      "bystander_drop_100x": -0.166,
+      "echo_key_recall_1x_control": 1.0,
+      "echo_key_recall_100x_echo": 0.8516,
+      "M_op_norm_per_layer": [
+        {
+          "layer": 0,
+          "norm_pre_echo": 5.5746,
+          "norm_after_1x": 5.814,
+          "norm_after_100x": 9.4656,
+          "norm_max": 11.2569,
+          "drift_ratio_100_over_1": 1.6281
+        },
+        {
+          "layer": 1,
+          "norm_pre_echo": 1.9425,
+          "norm_after_1x": 1.9938,
+          "norm_after_100x": 7.0806,
+          "norm_max": 7.1342,
+          "drift_ratio_100_over_1": 3.5514
+        }
+      ]
+    },
+    "unknown_silence": {
+      "n_probes": 128,
+      "max_possible_entropy_bits": 6.0,
+      "known_query_acc": 0.9854,
+      "known_entropy_bits": 0.0921,
+      "unknown_entropy_bits": 1.2343,
+      "known_mean_max_prob": 0.981,
+      "unknown_mean_max_prob": 0.7105,
+      "phi_slow_norm_known_per_layer": [
+        25.1447,
+        6.0473
+      ],
+      "phi_slow_norm_unknown_per_layer": [
+        11.7693,
+        8.7499
+      ],
+      "silence_ratio_unk_over_known_per_layer": [
+        0.4681,
+        1.4469
+      ],
+      "silence_ratio_last_layer": 1.4469
+    }
+  },
+  "V14A_NoLocalKerr": {
+    "checkpoint": "checkpoints/v14_lm/B14A_MQ_V14A_NoLocalKerr__s42_best.pt",
+    "arm": "V14A_NoLocalKerr",
+    "seed": 42,
+    "belief_reversal": {
+      "n_probes": 128,
+      "baseline_v1_no_overwrite_acc": 0.9844,
+      "long_gap_recovery_v2_acc": 0.8594,
+      "long_gap_stale_v1_err_rate": 0.0625,
+      "long_gap_other_err_rate": 0.0781,
+      "long_gap_mean_prob_v2": 0.7891,
+      "long_gap_mean_prob_stale_v1": 0.0807,
+      "short_gap_Wloc_recovery_v2_acc": 0.8047,
+      "short_gap_Wloc_stale_v1_err_rate": 0.1016,
+      "stale_v1_phi_slow_cosine_ghost_per_layer": [
+        0.6874,
+        0.4834
+      ],
+      "stale_v1_phi_slow_cosine_ghost_last": 0.4834,
+      "clean_v2_phi_slow_cosine_per_layer": [
+        0.8672,
+        0.7902
+      ],
+      "clean_v2_phi_slow_cosine_last": 0.7902
+    },
+    "echo_100x_stability": {
+      "n_probes": 128,
+      "bystander_recall_1x_control": 1.0,
+      "bystander_recall_100x_echo": 0.8857,
+      "bystander_drop_100x": -0.1143,
+      "echo_key_recall_1x_control": 1.0,
+      "echo_key_recall_100x_echo": 0.9922,
+      "M_op_norm_per_layer": [
+        {
+          "layer": 0,
+          "norm_pre_echo": 3.0031,
+          "norm_after_1x": 3.1341,
+          "norm_after_100x": 6.2858,
+          "norm_max": 6.4256,
+          "drift_ratio_100_over_1": 2.0056
+        },
+        {
+          "layer": 1,
+          "norm_pre_echo": 2.883,
+          "norm_after_1x": 3.0027,
+          "norm_after_100x": 6.5728,
+          "norm_max": 6.7483,
+          "drift_ratio_100_over_1": 2.189
+        }
+      ]
+    },
+    "unknown_silence": {
+      "n_probes": 128,
+      "max_possible_entropy_bits": 6.0,
+      "known_query_acc": 0.9932,
+      "known_entropy_bits": 0.0524,
+      "unknown_entropy_bits": 0.6788,
+      "known_mean_max_prob": 0.9892,
+      "unknown_mean_max_prob": 0.8368,
+      "phi_slow_norm_known_per_layer": [
+        15.1155,
+        11.1324
+      ],
+      "phi_slow_norm_unknown_per_layer": [
+        8.3013,
+        18.0437
+      ],
+      "silence_ratio_unk_over_known_per_layer": [
+        0.5492,
+        1.6208
+      ],
+      "silence_ratio_last_layer": 1.6208
+    }
+  }
+}

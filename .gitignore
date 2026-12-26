@@ -1,0 +1,36 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.inductor_cache/
+
+# Compiled C++ / native artifacts
+*.so
+*.dylib
+*.o
+*.out
+bin_*
+
+# Large model checkpoints, datasets, and raw training logs (published via GitHub Releases)
+checkpoints/
+data/
+logs/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+
+# Local orchestration & OS files
+.local_watch_state/
+.DS_Store
+*.swp
+.env
+.env.*
+*.pem
+*.key

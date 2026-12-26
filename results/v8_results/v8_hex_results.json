@@ -1,0 +1,1842 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "best_hex_v8": "HexPhys_V8_SpinCond",
+  "e19a_v8": {
+    "HexPhys_V8_SpinCond": {
+      "name": "HexPhys_V8_SpinCond",
+      "params": 850,
+      "sec": 700.7,
+      "spec": {
+        "arch": "HexPhysV8",
+        "domain": "hex",
+        "use_battery": true,
+        "use_soliton": true,
+        "use_spin_cond": true,
+        "use_bb": true,
+        "disable_precess": false,
+        "thermal_mode": "none",
+        "T0": 0.0,
+        "C": 16,
+        "C_priv": 4
+      },
+      "test5": {
+        "4": {
+          "conn_acc": 0.9823,
+          "conn_mse": 0.0625,
+          "bridge_acc": 0.8974,
+          "bridge_f1": 0.7644,
+          "bridge_top1": 0.9154
+        },
+        "6": {
+          "conn_acc": 0.988,
+          "conn_mse": 0.0346,
+          "bridge_acc": 0.9148,
+          "bridge_f1": 0.8063,
+          "bridge_top1": 0.9439
+        },
+        "8": {
+          "conn_acc": 0.9883,
+          "conn_mse": 0.0373,
+          "bridge_acc": 0.9124,
+          "bridge_f1": 0.7981,
+          "bridge_top1": 0.9361
+        },
+        "12": {
+          "conn_acc": 0.9447,
+          "conn_mse": 0.1878,
+          "bridge_acc": 0.8118,
+          "bridge_f1": 0.186,
+          "bridge_top1": 0.6378
+        }
+      },
+      "test7": {
+        "4": {
+          "conn_acc": 0.885,
+          "conn_mse": 0.3493,
+          "bridge_acc": 0.8364,
+          "bridge_f1": 0.5858,
+          "bridge_top1": 0.7966
+        },
+        "6": {
+          "conn_acc": 0.92,
+          "conn_mse": 0.2409,
+          "bridge_acc": 0.8452,
+          "bridge_f1": 0.6082,
+          "bridge_top1": 0.8446
+        },
+        "8": {
+          "conn_acc": 0.9205,
+          "conn_mse": 0.2601,
+          "bridge_acc": 0.8504,
+          "bridge_f1": 0.6137,
+          "bridge_top1": 0.8369
+        },
+        "12": {
+          "conn_acc": 0.871,
+          "conn_mse": 0.4339,
+          "bridge_acc": 0.866,
+          "bridge_f1": 0.2065,
+          "bridge_top1": 0.5452
+        },
+        "16": {
+          "conn_acc": 0.805,
+          "conn_mse": 0.6804,
+          "bridge_acc": 0.8655,
+          "bridge_f1": 0.0284,
+          "bridge_top1": 0.435
+        }
+      },
+      "test9": {
+        "4": {
+          "conn_acc": 0.7645,
+          "conn_mse": 0.629,
+          "bridge_acc": 0.7878,
+          "bridge_f1": 0.4398,
+          "bridge_top1": 0.6908
+        },
+        "6": {
+          "conn_acc": 0.832,
+          "conn_mse": 0.4962,
+          "bridge_acc": 0.7904,
+          "bridge_f1": 0.4491,
+          "bridge_top1": 0.7283
+        },
+        "8": {
+          "conn_acc": 0.829,
+          "conn_mse": 0.5085,
+          "bridge_acc": 0.7945,
+          "bridge_f1": 0.4505,
+          "bridge_top1": 0.7132
+        },
+        "12": {
+          "conn_acc": 0.812,
+          "conn_mse": 0.6371,
+          "bridge_acc": 0.8905,
+          "bridge_f1": 0.196,
+          "bridge_top1": 0.4512
+        },
+        "16": {
+          "conn_acc": 0.759,
+          "conn_mse": 0.8435,
+          "bridge_acc": 0.9028,
+          "bridge_f1": 0.025,
+          "bridge_top1": 0.3539
+        }
+      },
+      "phys": {
+        "domain": "hex",
+        "params": 850,
+        "g_edge": 1.0489,
+        "g_cor": 1.0761,
+        "gamma_abs_mean": 2.1157,
+        "alpha_mean": 0.1225,
+        "gilbert_damp_eff_mean": 0.2865,
+        "tau_min": 0.0511,
+        "tau_max": 0.5459,
+        "J_self_fro": 9.8749,
+        "D_self_fro": 10.7616,
+        "K_anis_abs_mean": 0.4317,
+        "src_d_abs_mean": 0.2834,
+        "lam_in_mean": 0.1655,
+        "lam_in_abs_mean": 0.2196,
+        "lam4_mean": 0.0688,
+        "lam4_max": 0.1159,
+        "conductance": {
+          "hex": {
+            "sigma_opp(-1)_mean": 4.0109,
+            "sigma_emp(0)_mean": 1.5251,
+            "sigma_same(+1)_mean": 2.7032,
+            "ratio_same_over_opp": 0.674
+          }
+        }
+      },
+      "post_gates": {
+        "5": {
+          "model": "HexPhys_V8_SpinCond",
+          "domain": "hex",
+          "L": 5,
+          "params": 850,
+          "grad_m_err": 2.6645352591003757e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -27.958474523728796,
+          "dE_012_field": -16.13308149557315,
+          "dE_012_spin": -9.525457214846938,
+          "dE_012_tot": -25.65853871042009,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 5.5067062021407764e-14,
+          "z2t_max": 5.861977570020827e-14,
+          "PASS": true
+        },
+        "7": {
+          "model": "HexPhys_V8_SpinCond",
+          "domain": "hex",
+          "L": 7,
+          "params": 850,
+          "grad_m_err": 2.6645352591003757e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -58.724050418233105,
+          "dE_012_field": -23.47535329184666,
+          "dE_012_spin": -19.236039948084453,
+          "dE_012_tot": -42.71139323993111,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 4.618527782440651e-14,
+          "z2t_max": 5.1514348342607263e-14,
+          "PASS": true
+        },
+        "9": {
+          "model": "HexPhys_V8_SpinCond",
+          "domain": "hex",
+          "L": 9,
+          "params": 850,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -96.02520487220318,
+          "dE_012_field": -47.112662343804914,
+          "dE_012_spin": -36.179667358025654,
+          "dE_012_tot": -83.29232970183057,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 6.261657858885883e-14,
+          "z2t_max": 7.105427357601002e-14,
+          "PASS": true
+        }
+      }
+    },
+    "HexPhys_V8_Thermal": {
+      "name": "HexPhys_V8_Thermal",
+      "params": 850,
+      "sec": 704.4,
+      "spec": {
+        "arch": "HexPhysV8",
+        "domain": "hex",
+        "use_battery": true,
+        "use_soliton": true,
+        "use_spin_cond": true,
+        "use_bb": true,
+        "disable_precess": false,
+        "thermal_mode": "linear",
+        "T0": 0.03,
+        "C": 16,
+        "C_priv": 4
+      },
+      "test5": {
+        "4": {
+          "conn_acc": 0.9857,
+          "conn_mse": 0.054,
+          "bridge_acc": 0.906,
+          "bridge_f1": 0.788,
+          "bridge_top1": 0.9403
+        },
+        "6": {
+          "conn_acc": 0.9873,
+          "conn_mse": 0.0381,
+          "bridge_acc": 0.9256,
+          "bridge_f1": 0.8296,
+          "bridge_top1": 0.9637
+        },
+        "8": {
+          "conn_acc": 0.9897,
+          "conn_mse": 0.0293,
+          "bridge_acc": 0.9258,
+          "bridge_f1": 0.8293,
+          "bridge_top1": 0.9595
+        },
+        "12": {
+          "conn_acc": 0.893,
+          "conn_mse": 0.3391,
+          "bridge_acc": 0.8356,
+          "bridge_f1": 0.5491,
+          "bridge_top1": 0.7395
+        }
+      },
+      "test7": {
+        "4": {
+          "conn_acc": 0.8465,
+          "conn_mse": 0.4341,
+          "bridge_acc": 0.8312,
+          "bridge_f1": 0.5933,
+          "bridge_top1": 0.8383
+        },
+        "6": {
+          "conn_acc": 0.906,
+          "conn_mse": 0.2713,
+          "bridge_acc": 0.8604,
+          "bridge_f1": 0.639,
+          "bridge_top1": 0.8787
+        },
+        "8": {
+          "conn_acc": 0.915,
+          "conn_mse": 0.2531,
+          "bridge_acc": 0.8637,
+          "bridge_f1": 0.6414,
+          "bridge_top1": 0.8727
+        },
+        "12": {
+          "conn_acc": 0.79,
+          "conn_mse": 0.686,
+          "bridge_acc": 0.8204,
+          "bridge_f1": 0.4621,
+          "bridge_top1": 0.6161
+        },
+        "16": {
+          "conn_acc": 0.6925,
+          "conn_mse": 1.0343,
+          "bridge_acc": 0.8014,
+          "bridge_f1": 0.2822,
+          "bridge_top1": 0.4795
+        }
+      },
+      "test9": {
+        "4": {
+          "conn_acc": 0.7265,
+          "conn_mse": 0.7589,
+          "bridge_acc": 0.7643,
+          "bridge_f1": 0.4279,
+          "bridge_top1": 0.7319
+        },
+        "6": {
+          "conn_acc": 0.796,
+          "conn_mse": 0.5989,
+          "bridge_acc": 0.8067,
+          "bridge_f1": 0.4773,
+          "bridge_top1": 0.7636
+        },
+        "8": {
+          "conn_acc": 0.8265,
+          "conn_mse": 0.5318,
+          "bridge_acc": 0.8094,
+          "bridge_f1": 0.4751,
+          "bridge_top1": 0.7441
+        },
+        "12": {
+          "conn_acc": 0.728,
+          "conn_mse": 0.8857,
+          "bridge_acc": 0.7935,
+          "bridge_f1": 0.3599,
+          "bridge_top1": 0.5377
+        },
+        "16": {
+          "conn_acc": 0.6515,
+          "conn_mse": 1.1711,
+          "bridge_acc": 0.8121,
+          "bridge_f1": 0.2496,
+          "bridge_top1": 0.4177
+        }
+      },
+      "phys": {
+        "domain": "hex",
+        "params": 850,
+        "g_edge": 1.0234,
+        "g_cor": 1.0414,
+        "gamma_abs_mean": 1.1457,
+        "alpha_mean": 0.0204,
+        "gilbert_damp_eff_mean": 0.0304,
+        "tau_min": 0.0337,
+        "tau_max": 0.6428,
+        "J_self_fro": 12.2306,
+        "D_self_fro": 11.9756,
+        "K_anis_abs_mean": 0.42,
+        "src_d_abs_mean": 0.2891,
+        "lam_in_mean": 0.3142,
+        "lam_in_abs_mean": 0.3504,
+        "lam4_mean": 0.0507,
+        "lam4_max": 0.0849,
+        "conductance": {
+          "hex": {
+            "sigma_opp(-1)_mean": 2.8772,
+            "sigma_emp(0)_mean": 1.5246,
+            "sigma_same(+1)_mean": 3.008,
+            "ratio_same_over_opp": 1.045
+          }
+        }
+      },
+      "post_gates": {
+        "5": {
+          "model": "HexPhys_V8_Thermal",
+          "domain": "hex",
+          "L": 5,
+          "params": 850,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -22.119750320386174,
+          "dE_012_field": -32.945684282298316,
+          "dE_012_spin": -6.018321422491226,
+          "dE_012_tot": -39.27013285500152,
+          "norm_K20": 8.881784197001252e-16,
+          "c2_max": 2.842170943040401e-14,
+          "z2t_max": 2.4424906541753444e-14,
+          "PASS": true
+        },
+        "7": {
+          "model": "HexPhys_V8_Thermal",
+          "domain": "hex",
+          "L": 7,
+          "params": 850,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -43.38329577957188,
+          "dE_012_field": -74.03044484301518,
+          "dE_012_spin": -12.52952601970992,
+          "dE_012_tot": -87.98766515403713,
+          "norm_K20": 7.771561172376096e-16,
+          "c2_max": 3.197442310920451e-14,
+          "z2t_max": 3.4638958368304884e-14,
+          "PASS": true
+        },
+        "9": {
+          "model": "HexPhys_V8_Thermal",
+          "domain": "hex",
+          "L": 9,
+          "params": 850,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 5.329070518200751e-15,
+          "dE_005_tot": -73.18680849920338,
+          "dE_012_field": -130.8603396232811,
+          "dE_012_spin": -20.259555607694892,
+          "dE_012_tot": -151.91643273496993,
+          "norm_K20": 8.881784197001252e-16,
+          "c2_max": 3.441691376337985e-14,
+          "z2t_max": 3.730349362740526e-14,
+          "PASS": true
+        }
+      }
+    },
+    "HexPhys_V8_NoPrecess": {
+      "name": "HexPhys_V8_NoPrecess",
+      "params": 834,
+      "sec": 702.2,
+      "spec": {
+        "arch": "HexPhysV8",
+        "domain": "hex",
+        "use_battery": true,
+        "use_soliton": true,
+        "use_spin_cond": true,
+        "use_bb": true,
+        "disable_precess": true,
+        "thermal_mode": "none",
+        "T0": 0.0,
+        "C": 16,
+        "C_priv": 4
+      },
+      "test5": {
+        "4": {
+          "conn_acc": 0.9437,
+          "conn_mse": 0.1773,
+          "bridge_acc": 0.8399,
+          "bridge_f1": 0.6521,
+          "bridge_top1": 0.7758
+        },
+        "6": {
+          "conn_acc": 0.962,
+          "conn_mse": 0.1267,
+          "bridge_acc": 0.8544,
+          "bridge_f1": 0.6792,
+          "bridge_top1": 0.8023
+        },
+        "8": {
+          "conn_acc": 0.9553,
+          "conn_mse": 0.1321,
+          "bridge_acc": 0.8493,
+          "bridge_f1": 0.6761,
+          "bridge_top1": 0.7934
+        },
+        "12": {
+          "conn_acc": 0.9167,
+          "conn_mse": 0.2536,
+          "bridge_acc": 0.7687,
+          "bridge_f1": 0.5331,
+          "bridge_top1": 0.6645
+        }
+      },
+      "test7": {
+        "4": {
+          "conn_acc": 0.7555,
+          "conn_mse": 0.7472,
+          "bridge_acc": 0.76,
+          "bridge_f1": 0.482,
+          "bridge_top1": 0.6495
+        },
+        "6": {
+          "conn_acc": 0.814,
+          "conn_mse": 0.5767,
+          "bridge_acc": 0.7888,
+          "bridge_f1": 0.5081,
+          "bridge_top1": 0.6749
+        },
+        "8": {
+          "conn_acc": 0.828,
+          "conn_mse": 0.5375,
+          "bridge_acc": 0.7841,
+          "bridge_f1": 0.5077,
+          "bridge_top1": 0.6686
+        },
+        "12": {
+          "conn_acc": 0.803,
+          "conn_mse": 0.6374,
+          "bridge_acc": 0.7204,
+          "bridge_f1": 0.4125,
+          "bridge_top1": 0.5612
+        },
+        "16": {
+          "conn_acc": 0.749,
+          "conn_mse": 0.837,
+          "bridge_acc": 0.6737,
+          "bridge_f1": 0.3142,
+          "bridge_top1": 0.4854
+        }
+      },
+      "test9": {
+        "4": {
+          "conn_acc": 0.6495,
+          "conn_mse": 1.0782,
+          "bridge_acc": 0.6965,
+          "bridge_f1": 0.3511,
+          "bridge_top1": 0.5668
+        },
+        "6": {
+          "conn_acc": 0.7015,
+          "conn_mse": 0.9321,
+          "bridge_acc": 0.7407,
+          "bridge_f1": 0.3776,
+          "bridge_top1": 0.5877
+        },
+        "8": {
+          "conn_acc": 0.7185,
+          "conn_mse": 0.8875,
+          "bridge_acc": 0.7389,
+          "bridge_f1": 0.38,
+          "bridge_top1": 0.573
+        },
+        "12": {
+          "conn_acc": 0.7185,
+          "conn_mse": 0.9223,
+          "bridge_acc": 0.6814,
+          "bridge_f1": 0.3158,
+          "bridge_top1": 0.4764
+        },
+        "16": {
+          "conn_acc": 0.682,
+          "conn_mse": 1.0511,
+          "bridge_acc": 0.6527,
+          "bridge_f1": 0.2419,
+          "bridge_top1": 0.4061
+        }
+      },
+      "phys": {
+        "domain": "hex",
+        "params": 834,
+        "g_edge": 0.9763,
+        "g_cor": 0.931,
+        "gamma_abs_mean": 0.0,
+        "alpha_mean": 0.4996,
+        "gilbert_damp_eff_mean": 0.3211,
+        "tau_min": 0.0116,
+        "tau_max": 0.5727,
+        "J_self_fro": 14.0139,
+        "D_self_fro": 12.71,
+        "K_anis_abs_mean": 0.2093,
+        "src_d_abs_mean": 0.3771,
+        "lam_in_mean": 0.2502,
+        "lam_in_abs_mean": 0.2502,
+        "lam4_mean": 0.0609,
+        "lam4_max": 0.1013,
+        "conductance": {
+          "hex": {
+            "sigma_opp(-1)_mean": 8.184,
+            "sigma_emp(0)_mean": 2.7163,
+            "sigma_same(+1)_mean": 6.2045,
+            "ratio_same_over_opp": 0.758
+          }
+        }
+      },
+      "post_gates": {
+        "5": {
+          "model": "HexPhys_V8_NoPrecess",
+          "domain": "hex",
+          "L": 5,
+          "params": 834,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 7.105427357601002e-15,
+          "dE_005_tot": -43.398465543064276,
+          "dE_012_field": -40.57385043386739,
+          "dE_012_spin": 73.918446543144,
+          "dE_012_tot": 9.200758747500913,
+          "norm_K20": 4.440892098500626e-16,
+          "c2_max": 1.936228954946273e-13,
+          "z2t_max": 8.08242361927114e-14,
+          "PASS": false
+        },
+        "7": {
+          "model": "HexPhys_V8_NoPrecess",
+          "domain": "hex",
+          "L": 7,
+          "params": 834,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 1.0658141036401503e-14,
+          "dE_005_tot": -88.87172972915323,
+          "dE_012_field": -69.67757109387185,
+          "dE_012_spin": 62.39469181740424,
+          "dE_012_tot": -55.0619590670467,
+          "norm_K20": 4.440892098500626e-16,
+          "c2_max": 1.199040866595169e-13,
+          "z2t_max": 1.4477308241112041e-13,
+          "PASS": false
+        },
+        "9": {
+          "model": "HexPhys_V8_NoPrecess",
+          "domain": "hex",
+          "L": 9,
+          "params": 834,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 1.0658141036401503e-14,
+          "dE_005_tot": -142.38312442797633,
+          "dE_012_field": -112.79162547491978,
+          "dE_012_spin": 121.04314349139531,
+          "dE_012_tot": -87.14725571305826,
+          "norm_K20": 4.440892098500626e-16,
+          "c2_max": 1.0835776720341528e-13,
+          "z2t_max": 6.217248937900877e-14,
+          "PASS": false
+        }
+      }
+    }
+  },
+  "e19b_v8": {
+    "HexPhys_V8_SpinCond": {
+      "name": "HexPhys_V8_SpinCond",
+      "params": 850,
+      "sec": 415.7,
+      "spec": {
+        "arch": "HexPhysV8",
+        "domain": "hex",
+        "use_battery": true,
+        "use_soliton": true,
+        "use_spin_cond": true,
+        "use_bb": true,
+        "disable_precess": false,
+        "thermal_mode": "none",
+        "T0": 0.0,
+        "C": 16,
+        "C_priv": 4
+      },
+      "best_val_mse": 0.2937,
+      "best_K_val": 6,
+      "best_K7": 5,
+      "test5": {
+        "4": {
+          "val_acc": 0.8631,
+          "val_mse": 0.3438,
+          "exact_acc": 0.8515,
+          "mid_acc": 0.886,
+          "top1_acc": 0.5789,
+          "res_norm": 0.3032
+        },
+        "5": {
+          "val_acc": 0.878,
+          "val_mse": 0.2988,
+          "exact_acc": 0.8618,
+          "mid_acc": 0.9096,
+          "top1_acc": 0.6156,
+          "res_norm": 0.3017
+        },
+        "6": {
+          "val_acc": 0.8811,
+          "val_mse": 0.2885,
+          "exact_acc": 0.8713,
+          "mid_acc": 0.9003,
+          "top1_acc": 0.6267,
+          "res_norm": 0.3012
+        },
+        "8": {
+          "val_acc": 0.8637,
+          "val_mse": 0.3305,
+          "exact_acc": 0.8579,
+          "mid_acc": 0.875,
+          "top1_acc": 0.5026,
+          "res_norm": 0.2718
+        },
+        "12": {
+          "val_acc": 0.7837,
+          "val_mse": 0.5909,
+          "exact_acc": 0.7802,
+          "mid_acc": 0.7905,
+          "top1_acc": 0.2172,
+          "res_norm": 0.1961
+        },
+        "20": {
+          "val_acc": 0.734,
+          "val_mse": 0.7623,
+          "exact_acc": 0.7396,
+          "mid_acc": 0.723,
+          "top1_acc": 0.2219,
+          "res_norm": 0.0945
+        }
+      },
+      "test7": {
+        "4": {
+          "val_acc": 0.7168,
+          "val_mse": 0.6092,
+          "exact_acc": 0.692,
+          "mid_acc": 0.754,
+          "top1_acc": 0.4145,
+          "res_norm": 0.3177
+        },
+        "5": {
+          "val_acc": 0.734,
+          "val_mse": 0.581,
+          "exact_acc": 0.6987,
+          "mid_acc": 0.787,
+          "top1_acc": 0.4229,
+          "res_norm": 0.313
+        },
+        "6": {
+          "val_acc": 0.748,
+          "val_mse": 0.5849,
+          "exact_acc": 0.718,
+          "mid_acc": 0.793,
+          "top1_acc": 0.407,
+          "res_norm": 0.3087
+        },
+        "8": {
+          "val_acc": 0.7576,
+          "val_mse": 0.5907,
+          "exact_acc": 0.7393,
+          "mid_acc": 0.785,
+          "top1_acc": 0.3461,
+          "res_norm": 0.2772
+        },
+        "12": {
+          "val_acc": 0.726,
+          "val_mse": 0.7026,
+          "exact_acc": 0.7187,
+          "mid_acc": 0.737,
+          "top1_acc": 0.1501,
+          "res_norm": 0.1968
+        },
+        "20": {
+          "val_acc": 0.69,
+          "val_mse": 0.8846,
+          "exact_acc": 0.6813,
+          "mid_acc": 0.703,
+          "top1_acc": 0.1685,
+          "res_norm": 0.0919
+        }
+      },
+      "phys": {
+        "domain": "hex",
+        "params": 850,
+        "g_edge": 1.2259,
+        "g_cor": 1.5506,
+        "gamma_abs_mean": 2.1228,
+        "alpha_mean": 0.1789,
+        "gilbert_damp_eff_mean": 0.4057,
+        "tau_min": 0.0267,
+        "tau_max": 0.5111,
+        "J_self_fro": 7.9576,
+        "D_self_fro": 8.5078,
+        "K_anis_abs_mean": 0.2648,
+        "src_d_abs_mean": 0.3111,
+        "lam_in_mean": 0.2774,
+        "lam_in_abs_mean": 0.2782,
+        "lam4_mean": 0.1002,
+        "lam4_max": 0.2784,
+        "conductance": {
+          "hex": {
+            "sigma_opp(-1)_mean": 2.6401,
+            "sigma_emp(0)_mean": 1.169,
+            "sigma_same(+1)_mean": 3.8805,
+            "ratio_same_over_opp": 1.47
+          }
+        }
+      },
+      "post_gates": {
+        "5": {
+          "model": "HexPhys_V8_SpinCond",
+          "domain": "hex",
+          "L": 5,
+          "params": 850,
+          "grad_m_err": 1.7763568394002505e-15,
+          "grad_A_err": 8.881784197001252e-16,
+          "dE_005_tot": -27.952050054610027,
+          "dE_012_field": -5.296021938293961,
+          "dE_012_spin": -3.899345448689246,
+          "dE_012_tot": -10.073523168364545,
+          "norm_K20": 5.551115123125783e-16,
+          "c2_max": 5.773159728050814e-15,
+          "z2t_max": 6.328271240363392e-15,
+          "PASS": true
+        },
+        "7": {
+          "model": "HexPhys_V8_SpinCond",
+          "domain": "hex",
+          "L": 7,
+          "params": 850,
+          "grad_m_err": 1.7763568394002505e-15,
+          "grad_A_err": 1.7763568394002505e-15,
+          "dE_005_tot": -52.914259528490675,
+          "dE_012_field": -7.890957150784743,
+          "dE_012_spin": -8.02016226136493,
+          "dE_012_tot": -15.911119412149674,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 4.884981308350689e-15,
+          "z2t_max": 4.440892098500626e-15,
+          "PASS": true
+        },
+        "9": {
+          "model": "HexPhys_V8_SpinCond",
+          "domain": "hex",
+          "L": 9,
+          "params": 850,
+          "grad_m_err": 1.7763568394002505e-15,
+          "grad_A_err": 1.7763568394002505e-15,
+          "dE_005_tot": -86.7407065143143,
+          "dE_012_field": -11.52109272083726,
+          "dE_012_spin": -14.281552872478642,
+          "dE_012_tot": -25.99713421141496,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 6.5780714209040525e-15,
+          "z2t_max": 6.217248937900877e-15,
+          "PASS": true
+        }
+      }
+    },
+    "HexPhys_V8_Thermal": {
+      "name": "HexPhys_V8_Thermal",
+      "params": 850,
+      "sec": 346.7,
+      "spec": {
+        "arch": "HexPhysV8",
+        "domain": "hex",
+        "use_battery": true,
+        "use_soliton": true,
+        "use_spin_cond": true,
+        "use_bb": true,
+        "disable_precess": false,
+        "thermal_mode": "linear",
+        "T0": 0.03,
+        "C": 16,
+        "C_priv": 4
+      },
+      "best_val_mse": 0.3244,
+      "best_K_val": 6,
+      "best_K7": 8,
+      "test5": {
+        "4": {
+          "val_acc": 0.8403,
+          "val_mse": 0.3857,
+          "exact_acc": 0.8269,
+          "mid_acc": 0.8666,
+          "top1_acc": 0.668,
+          "res_norm": 0.3138
+        },
+        "5": {
+          "val_acc": 0.8651,
+          "val_mse": 0.3307,
+          "exact_acc": 0.8502,
+          "mid_acc": 0.8944,
+          "top1_acc": 0.703,
+          "res_norm": 0.3038
+        },
+        "6": {
+          "val_acc": 0.8686,
+          "val_mse": 0.3123,
+          "exact_acc": 0.8592,
+          "mid_acc": 0.8868,
+          "top1_acc": 0.6919,
+          "res_norm": 0.3044
+        },
+        "8": {
+          "val_acc": 0.8611,
+          "val_mse": 0.3418,
+          "exact_acc": 0.8554,
+          "mid_acc": 0.8725,
+          "top1_acc": 0.5906,
+          "res_norm": 0.31
+        },
+        "12": {
+          "val_acc": 0.6783,
+          "val_mse": 0.7991,
+          "exact_acc": 0.6783,
+          "mid_acc": 0.6782,
+          "top1_acc": 0.2848,
+          "res_norm": 0.3046
+        },
+        "20": {
+          "val_acc": 0.6349,
+          "val_mse": 1.0022,
+          "exact_acc": 0.6183,
+          "mid_acc": 0.6672,
+          "top1_acc": 0.2469,
+          "res_norm": 0.2668
+        }
+      },
+      "test7": {
+        "4": {
+          "val_acc": 0.7204,
+          "val_mse": 0.6181,
+          "exact_acc": 0.7007,
+          "mid_acc": 0.75,
+          "top1_acc": 0.5254,
+          "res_norm": 0.3358
+        },
+        "5": {
+          "val_acc": 0.7428,
+          "val_mse": 0.5815,
+          "exact_acc": 0.716,
+          "mid_acc": 0.783,
+          "top1_acc": 0.5421,
+          "res_norm": 0.322
+        },
+        "6": {
+          "val_acc": 0.7512,
+          "val_mse": 0.5608,
+          "exact_acc": 0.7253,
+          "mid_acc": 0.79,
+          "top1_acc": 0.5029,
+          "res_norm": 0.3197
+        },
+        "8": {
+          "val_acc": 0.7616,
+          "val_mse": 0.5475,
+          "exact_acc": 0.7447,
+          "mid_acc": 0.787,
+          "top1_acc": 0.3887,
+          "res_norm": 0.3145
+        },
+        "12": {
+          "val_acc": 0.6476,
+          "val_mse": 0.8715,
+          "exact_acc": 0.6287,
+          "mid_acc": 0.676,
+          "top1_acc": 0.2244,
+          "res_norm": 0.3097
+        },
+        "20": {
+          "val_acc": 0.6108,
+          "val_mse": 1.0432,
+          "exact_acc": 0.5913,
+          "mid_acc": 0.64,
+          "top1_acc": 0.191,
+          "res_norm": 0.2754
+        }
+      },
+      "phys": {
+        "domain": "hex",
+        "params": 850,
+        "g_edge": 1.2315,
+        "g_cor": 1.5415,
+        "gamma_abs_mean": 1.4928,
+        "alpha_mean": 0.0217,
+        "gilbert_damp_eff_mean": 0.0386,
+        "tau_min": 0.0202,
+        "tau_max": 0.4218,
+        "J_self_fro": 9.4885,
+        "D_self_fro": 10.2028,
+        "K_anis_abs_mean": 0.272,
+        "src_d_abs_mean": 0.3782,
+        "lam_in_mean": 0.252,
+        "lam_in_abs_mean": 0.252,
+        "lam4_mean": 0.1273,
+        "lam4_max": 0.3142,
+        "conductance": {
+          "hex": {
+            "sigma_opp(-1)_mean": 3.3765,
+            "sigma_emp(0)_mean": 1.6582,
+            "sigma_same(+1)_mean": 6.3088,
+            "ratio_same_over_opp": 1.868
+          }
+        }
+      },
+      "post_gates": {
+        "5": {
+          "model": "HexPhys_V8_Thermal",
+          "domain": "hex",
+          "L": 5,
+          "params": 850,
+          "grad_m_err": 2.6645352591003757e-15,
+          "grad_A_err": 2.6645352591003757e-15,
+          "dE_005_tot": -22.452795858202194,
+          "dE_012_field": -33.11650176561943,
+          "dE_012_spin": -7.419864880169598,
+          "dE_012_tot": -41.60967042320931,
+          "norm_K20": 5.551115123125783e-16,
+          "c2_max": 4.884981308350689e-15,
+          "z2t_max": 4.884981308350689e-15,
+          "PASS": true
+        },
+        "7": {
+          "model": "HexPhys_V8_Thermal",
+          "domain": "hex",
+          "L": 7,
+          "params": 850,
+          "grad_m_err": 2.6645352591003757e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -37.59306933936273,
+          "dE_012_field": -61.86662044677951,
+          "dE_012_spin": -15.053310097308895,
+          "dE_012_tot": -79.22184945233221,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 3.552713678800501e-15,
+          "z2t_max": 4.884981308350689e-15,
+          "PASS": true
+        },
+        "9": {
+          "model": "HexPhys_V8_Thermal",
+          "domain": "hex",
+          "L": 9,
+          "params": 850,
+          "grad_m_err": 2.6645352591003757e-15,
+          "grad_A_err": 3.552713678800501e-15,
+          "dE_005_tot": -61.279101123925784,
+          "dE_012_field": -97.60300195001855,
+          "dE_012_spin": -25.797482204874996,
+          "dE_012_tot": -123.77267297294657,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 4.440892098500626e-15,
+          "z2t_max": 5.329070518200751e-15,
+          "PASS": true
+        }
+      }
+    },
+    "HexPhys_V8_NoPrecess": {
+      "name": "HexPhys_V8_NoPrecess",
+      "params": 834,
+      "sec": 235.3,
+      "spec": {
+        "arch": "HexPhysV8",
+        "domain": "hex",
+        "use_battery": true,
+        "use_soliton": true,
+        "use_spin_cond": true,
+        "use_bb": true,
+        "disable_precess": true,
+        "thermal_mode": "none",
+        "T0": 0.0,
+        "C": 16,
+        "C_priv": 4
+      },
+      "best_val_mse": 0.4347,
+      "best_K_val": 8,
+      "best_K7": 5,
+      "test5": {
+        "4": {
+          "val_acc": 0.802,
+          "val_mse": 0.4698,
+          "exact_acc": 0.7837,
+          "mid_acc": 0.8378,
+          "top1_acc": 0.5335,
+          "res_norm": 0.0905
+        },
+        "5": {
+          "val_acc": 0.8117,
+          "val_mse": 0.4461,
+          "exact_acc": 0.794,
+          "mid_acc": 0.8463,
+          "top1_acc": 0.5317,
+          "res_norm": 0.0871
+        },
+        "6": {
+          "val_acc": 0.8126,
+          "val_mse": 0.4396,
+          "exact_acc": 0.7949,
+          "mid_acc": 0.8471,
+          "top1_acc": 0.5434,
+          "res_norm": 0.0831
+        },
+        "8": {
+          "val_acc": 0.8189,
+          "val_mse": 0.4344,
+          "exact_acc": 0.8001,
+          "mid_acc": 0.8556,
+          "top1_acc": 0.5154,
+          "res_norm": 0.0775
+        },
+        "12": {
+          "val_acc": 0.7503,
+          "val_mse": 0.6355,
+          "exact_acc": 0.7366,
+          "mid_acc": 0.777,
+          "top1_acc": 0.3914,
+          "res_norm": 0.0717
+        },
+        "20": {
+          "val_acc": 0.6191,
+          "val_mse": 1.1008,
+          "exact_acc": 0.6144,
+          "mid_acc": 0.6284,
+          "top1_acc": 0.2312,
+          "res_norm": 0.0918
+        }
+      },
+      "test7": {
+        "4": {
+          "val_acc": 0.6932,
+          "val_mse": 0.6526,
+          "exact_acc": 0.6747,
+          "mid_acc": 0.721,
+          "top1_acc": 0.3369,
+          "res_norm": 0.1008
+        },
+        "5": {
+          "val_acc": 0.7072,
+          "val_mse": 0.6364,
+          "exact_acc": 0.684,
+          "mid_acc": 0.742,
+          "top1_acc": 0.342,
+          "res_norm": 0.0983
+        },
+        "6": {
+          "val_acc": 0.7076,
+          "val_mse": 0.6395,
+          "exact_acc": 0.6813,
+          "mid_acc": 0.747,
+          "top1_acc": 0.3186,
+          "res_norm": 0.0943
+        },
+        "8": {
+          "val_acc": 0.6956,
+          "val_mse": 0.6864,
+          "exact_acc": 0.668,
+          "mid_acc": 0.737,
+          "top1_acc": 0.2902,
+          "res_norm": 0.0853
+        },
+        "12": {
+          "val_acc": 0.6372,
+          "val_mse": 0.9253,
+          "exact_acc": 0.63,
+          "mid_acc": 0.648,
+          "top1_acc": 0.2477,
+          "res_norm": 0.0683
+        },
+        "20": {
+          "val_acc": 0.566,
+          "val_mse": 1.2559,
+          "exact_acc": 0.5673,
+          "mid_acc": 0.564,
+          "top1_acc": 0.1701,
+          "res_norm": 0.0954
+        }
+      },
+      "phys": {
+        "domain": "hex",
+        "params": 834,
+        "g_edge": 1.0029,
+        "g_cor": 1.342,
+        "gamma_abs_mean": 0.0,
+        "alpha_mean": 0.5877,
+        "gilbert_damp_eff_mean": 0.3819,
+        "tau_min": 0.0172,
+        "tau_max": 0.6689,
+        "J_self_fro": 12.0888,
+        "D_self_fro": 11.1544,
+        "K_anis_abs_mean": 0.1574,
+        "src_d_abs_mean": 0.4439,
+        "lam_in_mean": 0.1935,
+        "lam_in_abs_mean": 0.1982,
+        "lam4_mean": 0.0538,
+        "lam4_max": 0.1076,
+        "conductance": {
+          "hex": {
+            "sigma_opp(-1)_mean": 2.1454,
+            "sigma_emp(0)_mean": 0.9901,
+            "sigma_same(+1)_mean": 1.9279,
+            "ratio_same_over_opp": 0.899
+          }
+        }
+      },
+      "post_gates": {
+        "5": {
+          "model": "HexPhys_V8_NoPrecess",
+          "domain": "hex",
+          "L": 5,
+          "params": 834,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 1.7763568394002505e-15,
+          "dE_005_tot": -49.04387575087867,
+          "dE_012_field": -23.609811470184013,
+          "dE_012_spin": 90.33829119037046,
+          "dE_012_tot": 55.731441313786945,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 1.4210854715202004e-14,
+          "z2t_max": 1.4210854715202004e-14,
+          "PASS": false
+        },
+        "7": {
+          "model": "HexPhys_V8_NoPrecess",
+          "domain": "hex",
+          "L": 7,
+          "params": 834,
+          "grad_m_err": 2.6645352591003757e-15,
+          "grad_A_err": 1.7763568394002505e-15,
+          "dE_005_tot": -96.91755183377563,
+          "dE_012_field": -47.69643783218635,
+          "dE_012_spin": 165.842617142378,
+          "dE_012_tot": 73.81364826863228,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 2.1316282072803006e-14,
+          "z2t_max": 1.509903313490213e-14,
+          "PASS": false
+        },
+        "9": {
+          "model": "HexPhys_V8_NoPrecess",
+          "domain": "hex",
+          "L": 9,
+          "params": 834,
+          "grad_m_err": 3.552713678800501e-15,
+          "grad_A_err": 1.7763568394002505e-15,
+          "dE_005_tot": -156.37124215192125,
+          "dE_012_field": -82.14020509150942,
+          "dE_012_spin": 232.7535010466545,
+          "dE_012_tot": 84.70305918648774,
+          "norm_K20": 6.661338147750939e-16,
+          "c2_max": 1.7763568394002505e-14,
+          "z2t_max": 1.2545520178264269e-14,
+          "PASS": false
+        }
+      }
+    },
+    "HexCNN_Matched_V8": {
+      "name": "HexCNN_Matched_V8",
+      "params": 1052,
+      "sec": 76.7,
+      "spec": {
+        "arch": "HexCNN",
+        "d_half": 8,
+        "ff_half": 12
+      },
+      "best_val_mse": 0.2889,
+      "best_K_val": 6,
+      "best_K7": 4,
+      "test5": {
+        "4": {
+          "val_acc": 0.8686,
+          "val_mse": 0.3312,
+          "exact_acc": 0.8636,
+          "mid_acc": 0.8784,
+          "top1_acc": 0.5999,
+          "res_norm": 0.8044
+        },
+        "5": {
+          "val_acc": 0.878,
+          "val_mse": 0.307,
+          "exact_acc": 0.8683,
+          "mid_acc": 0.897,
+          "top1_acc": 0.6249,
+          "res_norm": 0.7509
+        },
+        "6": {
+          "val_acc": 0.8766,
+          "val_mse": 0.3058,
+          "exact_acc": 0.8679,
+          "mid_acc": 0.8936,
+          "top1_acc": 0.6459,
+          "res_norm": 0.7266
+        },
+        "8": {
+          "val_acc": 0.87,
+          "val_mse": 0.3219,
+          "exact_acc": 0.8579,
+          "mid_acc": 0.8936,
+          "top1_acc": 0.6465,
+          "res_norm": 0.7213
+        },
+        "12": {
+          "val_acc": 0.8269,
+          "val_mse": 0.4267,
+          "exact_acc": 0.8269,
+          "mid_acc": 0.8269,
+          "top1_acc": 0.6034,
+          "res_norm": 0.742
+        },
+        "20": {
+          "val_acc": 0.7391,
+          "val_mse": 0.7683,
+          "exact_acc": 0.747,
+          "mid_acc": 0.7238,
+          "top1_acc": 0.5131,
+          "res_norm": 0.7624
+        }
+      },
+      "test7": {
+        "4": {
+          "val_acc": 0.7216,
+          "val_mse": 0.6011,
+          "exact_acc": 0.6967,
+          "mid_acc": 0.759,
+          "top1_acc": 0.4245,
+          "res_norm": 0.8645
+        },
+        "5": {
+          "val_acc": 0.7184,
+          "val_mse": 0.6116,
+          "exact_acc": 0.6967,
+          "mid_acc": 0.751,
+          "top1_acc": 0.4354,
+          "res_norm": 0.7844
+        },
+        "6": {
+          "val_acc": 0.7148,
+          "val_mse": 0.6347,
+          "exact_acc": 0.7,
+          "mid_acc": 0.737,
+          "top1_acc": 0.4387,
+          "res_norm": 0.7548
+        },
+        "8": {
+          "val_acc": 0.7,
+          "val_mse": 0.6876,
+          "exact_acc": 0.6993,
+          "mid_acc": 0.701,
+          "top1_acc": 0.4362,
+          "res_norm": 0.7391
+        },
+        "12": {
+          "val_acc": 0.6868,
+          "val_mse": 0.8047,
+          "exact_acc": 0.6813,
+          "mid_acc": 0.695,
+          "top1_acc": 0.4145,
+          "res_norm": 0.7541
+        },
+        "20": {
+          "val_acc": 0.6096,
+          "val_mse": 1.1618,
+          "exact_acc": 0.608,
+          "mid_acc": 0.612,
+          "top1_acc": 0.3445,
+          "res_norm": 0.8001
+        }
+      },
+      "phys": {},
+      "post_gates": {
+        "5": {
+          "model": "HexCNN_Matched_V8",
+          "L": 5,
+          "params": 1052,
+          "c2_max": 2.220446049250313e-15,
+          "z2t_max": 3.3861802251067274e-15,
+          "PASS": true
+        },
+        "7": {
+          "model": "HexCNN_Matched_V8",
+          "L": 7,
+          "params": 1052,
+          "c2_max": 2.6645352591003757e-15,
+          "z2t_max": 2.6645352591003757e-15,
+          "PASS": true
+        },
+        "9": {
+          "model": "HexCNN_Matched_V8",
+          "L": 9,
+          "params": 1052,
+          "c2_max": 8.43769498715119e-15,
+          "z2t_max": 5.218048215738236e-15,
+          "PASS": true
+        }
+      }
+    },
+    "HexCNN_30k_V8": {
+      "name": "HexCNN_30k_V8",
+      "params": 27810,
+      "sec": 75.3,
+      "spec": {
+        "arch": "HexCNN",
+        "d_half": 42,
+        "ff_half": 72
+      },
+      "best_val_mse": 0.1182,
+      "best_K_val": 6,
+      "best_K7": 12,
+      "test5": {
+        "4": {
+          "val_acc": 0.9386,
+          "val_mse": 0.1377,
+          "exact_acc": 0.9491,
+          "mid_acc": 0.9181,
+          "top1_acc": 0.8416,
+          "res_norm": 1.3669
+        },
+        "5": {
+          "val_acc": 0.9469,
+          "val_mse": 0.1217,
+          "exact_acc": 0.9547,
+          "mid_acc": 0.9316,
+          "top1_acc": 0.8608,
+          "res_norm": 1.0938
+        },
+        "6": {
+          "val_acc": 0.9469,
+          "val_mse": 0.1203,
+          "exact_acc": 0.9542,
+          "mid_acc": 0.9324,
+          "top1_acc": 0.8725,
+          "res_norm": 0.8759
+        },
+        "8": {
+          "val_acc": 0.9491,
+          "val_mse": 0.1235,
+          "exact_acc": 0.9577,
+          "mid_acc": 0.9324,
+          "top1_acc": 0.8701,
+          "res_norm": 0.7143
+        },
+        "12": {
+          "val_acc": 0.9349,
+          "val_mse": 0.1431,
+          "exact_acc": 0.9512,
+          "mid_acc": 0.9029,
+          "top1_acc": 0.841,
+          "res_norm": 0.6529
+        },
+        "20": {
+          "val_acc": 0.8957,
+          "val_mse": 0.2088,
+          "exact_acc": 0.9374,
+          "mid_acc": 0.8142,
+          "top1_acc": 0.7711,
+          "res_norm": 0.6378
+        }
+      },
+      "test7": {
+        "4": {
+          "val_acc": 0.7616,
+          "val_mse": 0.6561,
+          "exact_acc": 0.738,
+          "mid_acc": 0.797,
+          "top1_acc": 0.5947,
+          "res_norm": 1.9276
+        },
+        "5": {
+          "val_acc": 0.7664,
+          "val_mse": 0.6552,
+          "exact_acc": 0.7407,
+          "mid_acc": 0.805,
+          "top1_acc": 0.6297,
+          "res_norm": 1.4576
+        },
+        "6": {
+          "val_acc": 0.7712,
+          "val_mse": 0.6525,
+          "exact_acc": 0.7493,
+          "mid_acc": 0.804,
+          "top1_acc": 0.6472,
+          "res_norm": 1.1817
+        },
+        "8": {
+          "val_acc": 0.78,
+          "val_mse": 0.6491,
+          "exact_acc": 0.756,
+          "mid_acc": 0.816,
+          "top1_acc": 0.648,
+          "res_norm": 0.8977
+        },
+        "12": {
+          "val_acc": 0.782,
+          "val_mse": 0.643,
+          "exact_acc": 0.7633,
+          "mid_acc": 0.81,
+          "top1_acc": 0.6355,
+          "res_norm": 0.7274
+        },
+        "20": {
+          "val_acc": 0.7744,
+          "val_mse": 0.6648,
+          "exact_acc": 0.758,
+          "mid_acc": 0.799,
+          "top1_acc": 0.583,
+          "res_norm": 0.6735
+        }
+      },
+      "phys": {},
+      "post_gates": {
+        "5": {
+          "model": "HexCNN_30k_V8",
+          "L": 5,
+          "params": 27810,
+          "c2_max": 2.3314683517128287e-15,
+          "z2t_max": 2.220446049250313e-15,
+          "PASS": true
+        },
+        "7": {
+          "model": "HexCNN_30k_V8",
+          "L": 7,
+          "params": 27810,
+          "c2_max": 1.9984014443252818e-15,
+          "z2t_max": 3.552713678800501e-15,
+          "PASS": true
+        },
+        "9": {
+          "model": "HexCNN_30k_V8",
+          "L": 9,
+          "params": 27810,
+          "c2_max": 2.886579864025407e-15,
+          "z2t_max": 2.6645352591003757e-15,
+          "PASS": true
+        }
+      }
+    }
+  },
+  "matches": [
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexPhys_V8_NoPrecess_0ply",
+      "games": 200,
+      "W": 122,
+      "L_cnt": 78,
+      "win_rate": 0.61,
+      "ci95": [
+        0.5409,
+        0.6749
+      ],
+      "sec": 2.81,
+      "group": "HexPhys_V8_SpinCond_5x5_0ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexCNN_Matched_V8_0ply",
+      "games": 200,
+      "W": 121,
+      "L_cnt": 79,
+      "win_rate": 0.605,
+      "ci95": [
+        0.5359,
+        0.6702
+      ],
+      "sec": 1.33,
+      "group": "HexPhys_V8_SpinCond_5x5_0ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexCNN_30k_V8_0ply",
+      "games": 200,
+      "W": 24,
+      "L_cnt": 176,
+      "win_rate": 0.12,
+      "ci95": [
+        0.082,
+        0.1723
+      ],
+      "sec": 1.11,
+      "group": "HexPhys_V8_SpinCond_5x5_0ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 198,
+      "L_cnt": 2,
+      "win_rate": 0.99,
+      "ci95": [
+        0.9643,
+        0.9973
+      ],
+      "sec": 1.05,
+      "group": "HexPhys_V8_SpinCond_5x5_0ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexAB_D1",
+      "games": 200,
+      "W": 118,
+      "L_cnt": 82,
+      "win_rate": 0.59,
+      "ci95": [
+        0.5208,
+        0.6558
+      ],
+      "sec": 0.97,
+      "group": "HexPhys_V8_SpinCond_5x5_0ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexAB_D2",
+      "games": 200,
+      "W": 90,
+      "L_cnt": 110,
+      "win_rate": 0.45,
+      "ci95": [
+        0.3826,
+        0.5192
+      ],
+      "sec": 1.09,
+      "group": "HexPhys_V8_SpinCond_5x5_0ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexPhys_V8_NoPrecess_1ply",
+      "games": 200,
+      "W": 152,
+      "L_cnt": 48,
+      "win_rate": 0.76,
+      "ci95": [
+        0.6963,
+        0.8139
+      ],
+      "sec": 2.77,
+      "group": "HexPhys_V8_SpinCond_5x5_1ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexCNN_Matched_V8_1ply",
+      "games": 200,
+      "W": 123,
+      "L_cnt": 77,
+      "win_rate": 0.615,
+      "ci95": [
+        0.546,
+        0.6797
+      ],
+      "sec": 1.43,
+      "group": "HexPhys_V8_SpinCond_5x5_1ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexCNN_30k_V8_1ply",
+      "games": 200,
+      "W": 65,
+      "L_cnt": 135,
+      "win_rate": 0.325,
+      "ci95": [
+        0.2639,
+        0.3927
+      ],
+      "sec": 1.5,
+      "group": "HexPhys_V8_SpinCond_5x5_1ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 200,
+      "L_cnt": 0,
+      "win_rate": 1.0,
+      "ci95": [
+        0.9812,
+        1.0
+      ],
+      "sec": 1.17,
+      "group": "HexPhys_V8_SpinCond_5x5_1ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexAB_D1",
+      "games": 200,
+      "W": 164,
+      "L_cnt": 36,
+      "win_rate": 0.82,
+      "ci95": [
+        0.7609,
+        0.8671
+      ],
+      "sec": 1.21,
+      "group": "HexPhys_V8_SpinCond_5x5_1ply"
+    },
+    {
+      "L": 5,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexAB_D2",
+      "games": 200,
+      "W": 134,
+      "L_cnt": 66,
+      "win_rate": 0.67,
+      "ci95": [
+        0.6022,
+        0.7314
+      ],
+      "sec": 1.24,
+      "group": "HexPhys_V8_SpinCond_5x5_1ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexPhys_V8_NoPrecess_0ply",
+      "games": 200,
+      "W": 175,
+      "L_cnt": 25,
+      "win_rate": 0.875,
+      "ci95": [
+        0.822,
+        0.9139
+      ],
+      "sec": 4.01,
+      "group": "HexPhys_V8_SpinCond_7x7_0ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexCNN_Matched_V8_0ply",
+      "games": 200,
+      "W": 190,
+      "L_cnt": 10,
+      "win_rate": 0.95,
+      "ci95": [
+        0.9104,
+        0.9726
+      ],
+      "sec": 2.06,
+      "group": "HexPhys_V8_SpinCond_7x7_0ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexCNN_30k_V8_0ply",
+      "games": 200,
+      "W": 78,
+      "L_cnt": 122,
+      "win_rate": 0.39,
+      "ci95": [
+        0.3251,
+        0.4591
+      ],
+      "sec": 2.12,
+      "group": "HexPhys_V8_SpinCond_7x7_0ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 200,
+      "L_cnt": 0,
+      "win_rate": 1.0,
+      "ci95": [
+        0.9812,
+        1.0
+      ],
+      "sec": 1.98,
+      "group": "HexPhys_V8_SpinCond_7x7_0ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexAB_D1",
+      "games": 200,
+      "W": 89,
+      "L_cnt": 111,
+      "win_rate": 0.445,
+      "ci95": [
+        0.3778,
+        0.5143
+      ],
+      "sec": 1.64,
+      "group": "HexPhys_V8_SpinCond_7x7_0ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_0ply",
+      "opponent": "HexAB_D2",
+      "games": 200,
+      "W": 73,
+      "L_cnt": 127,
+      "win_rate": 0.365,
+      "ci95": [
+        0.3014,
+        0.4337
+      ],
+      "sec": 2.09,
+      "group": "HexPhys_V8_SpinCond_7x7_0ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexPhys_V8_NoPrecess_1ply",
+      "games": 200,
+      "W": 172,
+      "L_cnt": 28,
+      "win_rate": 0.86,
+      "ci95": [
+        0.8051,
+        0.9013
+      ],
+      "sec": 11.41,
+      "group": "HexPhys_V8_SpinCond_7x7_1ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexCNN_Matched_V8_1ply",
+      "games": 200,
+      "W": 137,
+      "L_cnt": 63,
+      "win_rate": 0.685,
+      "ci95": [
+        0.6177,
+        0.7454
+      ],
+      "sec": 6.51,
+      "group": "HexPhys_V8_SpinCond_7x7_1ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexCNN_30k_V8_1ply",
+      "games": 200,
+      "W": 108,
+      "L_cnt": 92,
+      "win_rate": 0.54,
+      "ci95": [
+        0.4708,
+        0.6077
+      ],
+      "sec": 6.91,
+      "group": "HexPhys_V8_SpinCond_7x7_1ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 200,
+      "L_cnt": 0,
+      "win_rate": 1.0,
+      "ci95": [
+        0.9812,
+        1.0
+      ],
+      "sec": 5.7,
+      "group": "HexPhys_V8_SpinCond_7x7_1ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexAB_D1",
+      "games": 200,
+      "W": 150,
+      "L_cnt": 50,
+      "win_rate": 0.75,
+      "ci95": [
+        0.6857,
+        0.8049
+      ],
+      "sec": 5.32,
+      "group": "HexPhys_V8_SpinCond_7x7_1ply"
+    },
+    {
+      "L": 7,
+      "hero": "HexPhys_V8_SpinCond_1ply",
+      "opponent": "HexAB_D2",
+      "games": 200,
+      "W": 123,
+      "L_cnt": 77,
+      "win_rate": 0.615,
+      "ci95": [
+        0.546,
+        0.6797
+      ],
+      "sec": 5.56,
+      "group": "HexPhys_V8_SpinCond_7x7_1ply"
+    }
+  ],
+  "fig11_path": "results/figures/fig11_v8_hex_superconductor_waves.png"
+}

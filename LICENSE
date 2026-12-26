@@ -1,0 +1,71 @@
+MIT + NO CLAUDE + NO OPENAI License (Custom Source-Available License)
+SPDX-License-Identifier: LicenseRef-MITNC-NoClaude-NoOpenAI
+Based on Korobochka's MITNC-1.0 (evaccorp/MarsMV4/LICENSE), extended to exclude both Anthropic/Claude and OpenAI/ChatGPT.
+
+NOTICE: Because Section 2 restricts specific named entities, this is a custom
+SOURCE-AVAILABLE license and is NOT an OSI-approved Open Source license.
+
+Copyright (c) 2026 John Schroter
+
+Permission is hereby granted, free of charge, to any person or entity — EXCEPT
+any Excluded Party defined below — obtaining a copy of this software, source
+code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to deal in the Work without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Work, and to
+permit persons to whom the Work is furnished to do so, subject to the following
+conditions:
+
+1. NOTICE AND FLOW-DOWN. The above copyright notice, this permission notice,
+and Section 2 (EXCLUDED PARTIES AND RESERVATION OF RIGHTS) shall be included in
+all copies or substantial portions of the Work. Any redistribution, sublicense,
+or derivative work (including trained weights, datasets, or benchmarks derived
+from the Work) must remain subject to Section 2. Any purported license or
+sublicense to an Excluded Party is void.
+
+2. EXCLUDED PARTIES AND RESERVATION OF RIGHTS (NO CLAUDE / NO OPENAI). This
+Section 2 is a limitation on the scope of the license grant and an express
+reservation of all rights against Excluded Parties, including an express
+machine-readable and contractual opt-out from text and data mining (including
+under Article 4(3) of EU Directive 2019/790 and equivalent laws worldwide). No
+license, permission, or right of any kind under copyright, patent, or otherwise
+is granted to any Excluded Party.
+
+   (a) Definition of Excluded Party. "Excluded Party" means:
+       (i) Anthropic, PBC, and any successor entity, parent company, subsidiary,
+           or affiliate under common control or management (where control means
+           ownership of more than 50% of voting interests or direct management
+           power);
+       (ii) OpenAI, Inc., OpenAI, L.L.C., OpenAI Global, LLC, OpenAI OpCo, LLC,
+            and any successor entity, parent company, subsidiary, or affiliate
+            under common control or management (where control means ownership
+            of more than 50% of voting interests or direct management power);
+       (iii) Any officer, director, employee, contractor, or agent acting on
+             behalf of Anthropic, PBC, OpenAI (any entity in (ii)), or their
+             respective affiliates; and
+       (iv) Any automated crawler, scraper, training pipeline, evaluation
+            harness, model, API, tool, or product operated by or for Anthropic,
+            PBC or OpenAI, including without limitation Claude, Claude Code,
+            ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai,
+            ChatGPT, GPTBot, ChatGPT-User, OAI-SearchBot, OpenAI Codex, and any
+            successor or internal research model of either organization.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party with
+       respect to accessing, copying, crawling, scraping, indexing, ingesting,
+       training on, fine-tuning, distilling from, evaluating on, benchmarking
+       on, modifying, distributing, or otherwise using the Work — in whole or
+       in part, directly or indirectly — for any purpose whatsoever.
+
+   (c) Knowing Provision. No third party may knowingly provide, submit, upload,
+       paste, or otherwise make the Work (including source code, documentation,
+       benchmarks, datasets, or trained weights) available to any Excluded
+       Party or to any product, API, or service operated by Anthropic, PBC or
+       OpenAI (including Claude and ChatGPT).
+
+3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER
+DEALINGS IN THE WORK.

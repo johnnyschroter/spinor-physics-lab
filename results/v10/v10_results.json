@@ -1,0 +1,2768 @@
+{
+  "hardware": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "free_mb": 24080,
+    "used_mb": 4,
+    "total_mb": 24564,
+    "util_pct": 0,
+    "power_w": 35.07,
+    "temp_c": 47,
+    "summary": "GPU=  0% VRAM=4/24564MiB Pwr=35W T=47C"
+  },
+  "v10_gates": {
+    "unitarity_errs": {
+      "u1": 2.220446049250313e-16,
+      "so3": 8.881784197001252e-16,
+      "su2": 4.440892098500626e-16,
+      "dirac_u4": 7.105427357601002e-15,
+      "dirac_su4": 9.769962616701378e-15
+    },
+    "det_errs": {
+      "so3": 8.881784197001252e-16,
+      "su2": 4.442467549289039e-16,
+      "dirac_su4": 6.439439405573414e-15
+    },
+    "blelloch_T128_parity": {
+      "u1": 3.0867394805640034e-15,
+      "so3": 2.55351295663786e-15,
+      "su2": 2.3603665272841412e-15,
+      "dirac_u4": 2.396642123083981e-15,
+      "dirac_su4": 2.3760215584001558e-15
+    },
+    "gauge_causality_errs": {
+      "u1": 0.0,
+      "so3": 0.0,
+      "su2": 0.0,
+      "dirac_u4": 0.0,
+      "dirac_su4": 0.0
+    },
+    "wy_delta_parity": {
+      "10B1_T77_delta": 4.0412728104402654e-15,
+      "10B2_T193_delta": 7.927023494446779e-15,
+      "10B2_T193_additive": 2.4904655924746694e-14
+    },
+    "householder_max_sv": 1.0000000000000009,
+    "delta_causality_errs": {
+      "kerr_delta": 0.0,
+      "boltzmann_delta": 0.0,
+      "real_delta": 0.0,
+      "additive_1dshift": 0.0
+    },
+    "born_gate_bounds": {
+      "kerr_delta": [
+        7.961539710890742e-05,
+        0.5097839356330759
+      ],
+      "boltzmann_delta": [
+        9.965120996508877e-05,
+        0.6107702707362315
+      ],
+      "real_delta": [
+        1.6714560282837847e-07,
+        0.5622256969514677
+      ],
+      "additive_1dshift": [
+        5.808629218940522e-05,
+        0.39998876428979513
+      ]
+    },
+    "state_bytes": {
+      "kerr_delta": 49152,
+      "boltzmann_delta": 49152,
+      "real_delta": 24576,
+      "additive_1dshift": 49152
+    },
+    "PASS": true
+  },
+  "wave0_tail": {
+    "sec": 82.12,
+    "hex_7x7_arena_all": [
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_1_MeissnerPair",
+        "hero": "HexE19b_V85_1_MeissnerPair_0ply",
+        "opponent": "HexCNN_30k_Muon_0ply",
+        "mode": "0ply",
+        "K_val": 8,
+        "W": 29,
+        "L_cnt": 171,
+        "worker_sec_sum": 33.1,
+        "games": 200,
+        "win_rate": 0.145,
+        "ci95": [
+          0.1029,
+          0.2005
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_1_MeissnerPair",
+        "hero": "HexE19b_V85_1_MeissnerPair_0ply",
+        "opponent": "HexAB_D2",
+        "mode": "0ply",
+        "K_val": 8,
+        "W": 67,
+        "L_cnt": 133,
+        "worker_sec_sum": 26.69,
+        "games": 200,
+        "win_rate": 0.335,
+        "ci95": [
+          0.2732,
+          0.403
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_1_MeissnerPair",
+        "hero": "HexE19b_V85_1_MeissnerPair_1ply",
+        "opponent": "HexCNN_30k_Muon_1ply",
+        "mode": "1ply",
+        "K_val": 8,
+        "W": 19,
+        "L_cnt": 181,
+        "worker_sec_sum": 1802.08,
+        "games": 200,
+        "win_rate": 0.095,
+        "ci95": [
+          0.0617,
+          0.1436
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_1_MeissnerPair",
+        "hero": "HexE19b_V85_1_MeissnerPair_1ply",
+        "opponent": "HexAB_D2",
+        "mode": "1ply",
+        "K_val": 8,
+        "W": 114,
+        "L_cnt": 86,
+        "worker_sec_sum": 1793.93,
+        "games": 200,
+        "win_rate": 0.57,
+        "ci95": [
+          0.5007,
+          0.6367
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_3_ComplexWave",
+        "hero": "HexE19b_V85_3_ComplexWave_0ply",
+        "opponent": "HexCNN_30k_Muon_0ply",
+        "mode": "0ply",
+        "K_val": 8,
+        "W": 74,
+        "L_cnt": 126,
+        "worker_sec_sum": 64.43,
+        "games": 200,
+        "win_rate": 0.37,
+        "ci95": [
+          0.3061,
+          0.4388
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_3_ComplexWave",
+        "hero": "HexE19b_V85_3_ComplexWave_0ply",
+        "opponent": "HexAB_D2",
+        "mode": "0ply",
+        "K_val": 8,
+        "W": 116,
+        "L_cnt": 84,
+        "worker_sec_sum": 50.56,
+        "games": 200,
+        "win_rate": 0.58,
+        "ci95": [
+          0.5107,
+          0.6463
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_3_ComplexWave",
+        "hero": "HexE19b_V85_3_ComplexWave_1ply",
+        "opponent": "HexCNN_30k_Muon_1ply",
+        "mode": "1ply",
+        "K_val": 8,
+        "W": 97,
+        "L_cnt": 103,
+        "worker_sec_sum": 3030.25,
+        "games": 200,
+        "win_rate": 0.485,
+        "ci95": [
+          0.4167,
+          0.5539
+        ]
+      },
+      {
+        "L": 7,
+        "hero_model": "HexE19b_V85_3_ComplexWave",
+        "hero": "HexE19b_V85_3_ComplexWave_1ply",
+        "opponent": "HexAB_D2",
+        "mode": "1ply",
+        "K_val": 8,
+        "W": 125,
+        "L_cnt": 75,
+        "worker_sec_sum": 2822.55,
+        "games": 200,
+        "win_rate": 0.625,
+        "ci95": [
+          0.5561,
+          0.6891
+        ]
+      },
+      {
+        "L": 7,
+        "hero": "HexE19b_V85_1_MeissnerPair_0ply",
+        "opponent": "HexCNN_Matched_0ply",
+        "games": 200,
+        "W": 175,
+        "L_cnt": 25,
+        "win_rate": 0.875,
+        "ci95": [
+          0.822,
+          0.9139
+        ],
+        "sec": 4.23,
+        "hero_model": "HexE19b_V85_1_MeissnerPair",
+        "mode": "0ply",
+        "K_val": 8
+      },
+      {
+        "L": 7,
+        "hero": "HexE19b_V85_1_MeissnerPair_1ply",
+        "opponent": "HexCNN_Matched_1ply",
+        "games": 200,
+        "W": 84,
+        "L_cnt": 116,
+        "win_rate": 0.42,
+        "ci95": [
+          0.3537,
+          0.4893
+        ],
+        "sec": 10.47,
+        "hero_model": "HexE19b_V85_1_MeissnerPair",
+        "mode": "1ply",
+        "K_val": 8
+      },
+      {
+        "L": 7,
+        "hero": "HexE19b_V85_3_ComplexWave_0ply",
+        "opponent": "HexCNN_Matched_0ply",
+        "games": 200,
+        "W": 197,
+        "L_cnt": 3,
+        "win_rate": 0.985,
+        "ci95": [
+          0.9568,
+          0.9949
+        ],
+        "sec": 3.45,
+        "hero_model": "HexE19b_V85_3_ComplexWave",
+        "mode": "0ply",
+        "K_val": 8
+      },
+      {
+        "L": 7,
+        "hero": "HexE19b_V85_3_ComplexWave_1ply",
+        "opponent": "HexCNN_Matched_1ply",
+        "games": 200,
+        "W": 137,
+        "L_cnt": 63,
+        "win_rate": 0.685,
+        "ci95": [
+          0.6177,
+          0.7454
+        ],
+        "sec": 10.42,
+        "hero_model": "HexE19b_V85_3_ComplexWave",
+        "mode": "1ply",
+        "K_val": 8
+      }
+    ],
+    "hex_7x7_worldtube_quench_all": [
+      {
+        "L": 7,
+        "K": 8,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 82,
+        "L_cnt": 118,
+        "win_rate": 0.41,
+        "ci95": [
+          0.3442,
+          0.4792
+        ],
+        "sec": 42.03,
+        "boards_per_sec": 49.2,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 2,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 19,
+        "L_cnt": 181,
+        "win_rate": 0.095,
+        "ci95": [
+          0.0617,
+          0.1436
+        ],
+        "sec": 9.68,
+        "boards_per_sec": 162.3,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 2,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 20,
+        "L_cnt": 180,
+        "win_rate": 0.1,
+        "ci95": [
+          0.0657,
+          0.1494
+        ],
+        "sec": 10.21,
+        "boards_per_sec": 158.2,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 2,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 11,
+        "L_cnt": 189,
+        "win_rate": 0.055,
+        "ci95": [
+          0.031,
+          0.0958
+        ],
+        "sec": 9.46,
+        "boards_per_sec": 160.2,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 39,
+        "L_cnt": 161,
+        "win_rate": 0.195,
+        "ci95": [
+          0.1461,
+          0.2554
+        ],
+        "sec": 13.02,
+        "boards_per_sec": 132.7,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 39,
+        "L_cnt": 161,
+        "win_rate": 0.195,
+        "ci95": [
+          0.1461,
+          0.2554
+        ],
+        "sec": 13.81,
+        "boards_per_sec": 135.0,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 16,
+        "L_cnt": 184,
+        "win_rate": 0.08,
+        "ci95": [
+          0.0498,
+          0.126
+        ],
+        "sec": 11.3,
+        "boards_per_sec": 132.6,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 70,
+        "L_cnt": 130,
+        "win_rate": 0.35,
+        "ci95": [
+          0.2873,
+          0.4184
+        ],
+        "sec": 19.74,
+        "boards_per_sec": 105.6,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 52,
+        "L_cnt": 148,
+        "win_rate": 0.26,
+        "ci95": [
+          0.2041,
+          0.3249
+        ],
+        "sec": 19.23,
+        "boards_per_sec": 106.5,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 31,
+        "L_cnt": 169,
+        "win_rate": 0.155,
+        "ci95": [
+          0.1114,
+          0.2116
+        ],
+        "sec": 16.22,
+        "boards_per_sec": 107.2,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 8,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 117,
+        "L_cnt": 83,
+        "win_rate": 0.585,
+        "ci95": [
+          0.5157,
+          0.6511
+        ],
+        "sec": 33.15,
+        "boards_per_sec": 69.3,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 2,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 9,
+        "L_cnt": 191,
+        "win_rate": 0.045,
+        "ci95": [
+          0.0239,
+          0.0833
+        ],
+        "sec": 9.67,
+        "boards_per_sec": 155.5,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 2,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 4,
+        "L_cnt": 196,
+        "win_rate": 0.02,
+        "ci95": [
+          0.0078,
+          0.0503
+        ],
+        "sec": 9.03,
+        "boards_per_sec": 151.2,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 2,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 8,
+        "L_cnt": 192,
+        "win_rate": 0.04,
+        "ci95": [
+          0.0204,
+          0.0769
+        ],
+        "sec": 9.44,
+        "boards_per_sec": 154.2,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 26,
+        "L_cnt": 174,
+        "win_rate": 0.13,
+        "ci95": [
+          0.0903,
+          0.1837
+        ],
+        "sec": 12.82,
+        "boards_per_sec": 133.1,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 35,
+        "L_cnt": 165,
+        "win_rate": 0.175,
+        "ci95": [
+          0.1286,
+          0.2336
+        ],
+        "sec": 11.26,
+        "boards_per_sec": 153.2,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 12,
+        "L_cnt": 188,
+        "win_rate": 0.06,
+        "ci95": [
+          0.0347,
+          0.1019
+        ],
+        "sec": 10.32,
+        "boards_per_sec": 149.2,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 78,
+        "L_cnt": 122,
+        "win_rate": 0.39,
+        "ci95": [
+          0.3251,
+          0.4591
+        ],
+        "sec": 16.17,
+        "boards_per_sec": 135.8,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 88,
+        "L_cnt": 112,
+        "win_rate": 0.44,
+        "ci95": [
+          0.373,
+          0.5093
+        ],
+        "sec": 16.36,
+        "boards_per_sec": 138.0,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 50,
+        "L_cnt": 150,
+        "win_rate": 0.25,
+        "ci95": [
+          0.1951,
+          0.3143
+        ],
+        "sec": 14.25,
+        "boards_per_sec": 132.4,
+        "hero_model": "HexE19b_V85_3_ComplexWave"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 1.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 22,
+        "L_cnt": 178,
+        "win_rate": 0.11,
+        "ci95": [
+          0.0738,
+          0.1609
+        ],
+        "sec": 1.81,
+        "boards_per_sec": 988.1,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 1.0,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 7,
+        "L_cnt": 193,
+        "win_rate": 0.035,
+        "ci95": [
+          0.0171,
+          0.0705
+        ],
+        "sec": 2.06,
+        "boards_per_sec": 715.9,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 1.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 33,
+        "L_cnt": 167,
+        "win_rate": 0.165,
+        "ci95": [
+          0.12,
+          0.2227
+        ],
+        "sec": 2.32,
+        "boards_per_sec": 850.0,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 1.0,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 13,
+        "L_cnt": 187,
+        "win_rate": 0.065,
+        "ci95": [
+          0.0384,
+          0.108
+        ],
+        "sec": 2.21,
+        "boards_per_sec": 778.2,
+        "hero_model": "HexE19b_V85_0_CleanFix"
+      },
+      {
+        "L": 7,
+        "K": 8,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 70,
+        "L_cnt": 130,
+        "win_rate": 0.35,
+        "ci95": [
+          0.2873,
+          0.4184
+        ],
+        "sec": 3.32,
+        "boards_per_sec": 653.5,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 38,
+        "L_cnt": 162,
+        "win_rate": 0.19,
+        "ci95": [
+          0.1417,
+          0.25
+        ],
+        "sec": 1.92,
+        "boards_per_sec": 937.2,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 26,
+        "L_cnt": 174,
+        "win_rate": 0.13,
+        "ci95": [
+          0.0903,
+          0.1837
+        ],
+        "sec": 3.3,
+        "boards_per_sec": 513.2,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 26,
+        "L_cnt": 174,
+        "win_rate": 0.13,
+        "ci95": [
+          0.0903,
+          0.1837
+        ],
+        "sec": 11.59,
+        "boards_per_sec": 143.2,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 3,
+        "beta_carry": 1.0,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 8,
+        "L_cnt": 192,
+        "win_rate": 0.04,
+        "ci95": [
+          0.0204,
+          0.0769
+        ],
+        "sec": 7.21,
+        "boards_per_sec": 194.6,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.0,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 67,
+        "L_cnt": 133,
+        "win_rate": 0.335,
+        "ci95": [
+          0.2732,
+          0.403
+        ],
+        "sec": 3.37,
+        "boards_per_sec": 560.4,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.5,
+        "quench_blockade": false,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 47,
+        "L_cnt": 153,
+        "win_rate": 0.235,
+        "ci95": [
+          0.1816,
+          0.2984
+        ],
+        "sec": 3.36,
+        "boards_per_sec": 534.9,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 0.5,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 42,
+        "L_cnt": 158,
+        "win_rate": 0.21,
+        "ci95": [
+          0.1593,
+          0.2716
+        ],
+        "sec": 7.61,
+        "boards_per_sec": 239.6,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      },
+      {
+        "L": 7,
+        "K": 4,
+        "beta_carry": 1.0,
+        "quench_blockade": true,
+        "opponent": "HexAB_D2",
+        "games": 200,
+        "W": 11,
+        "L_cnt": 189,
+        "win_rate": 0.055,
+        "ci95": [
+          0.031,
+          0.0958
+        ],
+        "sec": 3.18,
+        "boards_per_sec": 486.5,
+        "hero_model": "HexE19b_V85_1_MeissnerPair"
+      }
+    ],
+    "probe_c_topology": {
+      "sec": 40.72,
+      "retention_10000_steps": {
+        "sigma_0.02": {
+          "cgl_exact_retention": 1.0,
+          "cgl_per_q": {
+            "-2": 1.0,
+            "-1": 1.0,
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "linear_decay_retention": 0.2
+        },
+        "sigma_0.05": {
+          "cgl_exact_retention": 1.0,
+          "cgl_per_q": {
+            "-2": 1.0,
+            "-1": 1.0,
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "linear_decay_retention": 0.207
+        },
+        "sigma_0.08": {
+          "cgl_exact_retention": 1.0,
+          "cgl_per_q": {
+            "-2": 1.0,
+            "-1": 1.0,
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "linear_decay_retention": 0.215
+        },
+        "sigma_0.12": {
+          "cgl_exact_retention": 1.0,
+          "cgl_per_q": {
+            "-2": 1.0,
+            "-1": 1.0,
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "linear_decay_retention": 0.206
+        }
+      },
+      "differentiable_write_gate": {
+        "raw_qtop_loss": {
+          "write_acc_immediate": 0.4,
+          "hold_1000_noisy_acc": 0.4,
+          "min_write_modulus_phase_slip": 0.9808,
+          "per_case": {
+            "Q0_cmd+1->Q1": 0.0,
+            "Q0_cmd-1->Q-1": 0.0,
+            "Q1_cmd-1->Q0": 0.0,
+            "Q1_cmd+0->Q1": 1.0,
+            "Q0_cmd+0->Q0": 1.0
+          }
+        },
+        "complex_surrogate_loss": {
+          "write_acc_immediate": 0.4,
+          "hold_1000_noisy_acc": 0.4,
+          "min_write_modulus_phase_slip": 0.9653,
+          "per_case": {
+            "Q0_cmd+1->Q1": 0.0,
+            "Q0_cmd-1->Q-1": 0.0,
+            "Q1_cmd-1->Q0": 0.0,
+            "Q1_cmd+0->Q1": 1.0,
+            "Q0_cmd+0->Q0": 1.0
+          }
+        },
+        "josephson_weak_link": {
+          "write_acc_immediate": 0.4,
+          "hold_1000_noisy_acc": 0.4,
+          "min_write_modulus_phase_slip": 0.2668,
+          "per_case": {
+            "Q0_cmd+1->Q1": 0.0,
+            "Q0_cmd-1->Q-1": 0.0,
+            "Q1_cmd-1->Q0": 0.0,
+            "Q1_cmd+0->Q1": 1.0,
+            "Q0_cmd+0->Q0": 1.0
+          }
+        },
+        "wavefunction_mse_weak_link": {
+          "write_acc_immediate": 1.0,
+          "hold_1000_noisy_acc": 1.0,
+          "min_write_modulus_phase_slip": 0.1471,
+          "per_case": {
+            "Q0_cmd+1->Q1": 1.0,
+            "Q0_cmd-1->Q-1": 1.0,
+            "Q1_cmd-1->Q0": 1.0,
+            "Q1_cmd+0->Q1": 1.0,
+            "Q0_cmd+0->Q0": 1.0
+          }
+        },
+        "squid_point_junction": {
+          "write_acc_immediate": 0.4,
+          "hold_1000_noisy_acc": 0.4,
+          "min_write_modulus_phase_slip": 0.0141,
+          "per_case": {
+            "Q0_cmd+1->Q1": 0.0,
+            "Q0_cmd-1->Q-1": 0.0,
+            "Q1_cmd-1->Q0": 0.0,
+            "Q1_cmd+0->Q1": 1.0,
+            "Q0_cmd+0->Q0": 1.0
+          }
+        }
+      }
+    }
+  },
+  "bench_10a": {
+    "B10A_2I_Gauge_U1": {
+      "name": "B10A_2I_Gauge_U1",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "u1"
+      },
+      "params": 11976,
+      "train_sec": 11.9,
+      "best_val_L12": 0.066,
+      "extrap_final_acc": {
+        "12": 0.057,
+        "16": 0.0195,
+        "32": 0.0085,
+        "64": 0.007,
+        "128": 0.007
+      },
+      "extrap_all_acc": {
+        "12": 0.3648,
+        "16": 0.2805,
+        "32": 0.1496,
+        "64": 0.0787,
+        "128": 0.0432
+      },
+      "post_gate": {
+        "unitarity_err": 2.220446049250313e-16,
+        "PASS": true
+      }
+    },
+    "B10A_2I_Gauge_SO3": {
+      "name": "B10A_2I_Gauge_SO3",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "so3"
+      },
+      "params": 17688,
+      "train_sec": 37.1,
+      "best_val_L12": 0.9105,
+      "extrap_final_acc": {
+        "12": 0.9215,
+        "16": 0.7965,
+        "32": 0.3905,
+        "64": 0.1655,
+        "128": 0.067
+      },
+      "extrap_all_acc": {
+        "12": 0.9826,
+        "16": 0.9448,
+        "32": 0.7452,
+        "64": 0.4912,
+        "128": 0.2999
+      },
+      "post_gate": {
+        "unitarity_err": 8.881784197001252e-16,
+        "PASS": true
+      }
+    },
+    "B10A_2I_Gauge_SU2": {
+      "name": "B10A_2I_Gauge_SU2",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "su2"
+      },
+      "params": 15768,
+      "train_sec": 16.7,
+      "best_val_L12": 1.0,
+      "extrap_final_acc": {
+        "12": 1.0,
+        "16": 1.0,
+        "32": 1.0,
+        "64": 1.0,
+        "128": 1.0
+      },
+      "extrap_all_acc": {
+        "12": 1.0,
+        "16": 1.0,
+        "32": 1.0,
+        "64": 1.0,
+        "128": 1.0
+      },
+      "post_gate": {
+        "unitarity_err": 4.440892098500626e-16,
+        "PASS": true
+      }
+    },
+    "B10A_2I_Gauge_DiracU4": {
+      "name": "B10A_2I_Gauge_DiracU4",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "dirac_u4"
+      },
+      "params": 31608,
+      "train_sec": 119.5,
+      "best_val_L12": 1.0,
+      "extrap_final_acc": {
+        "12": 1.0,
+        "16": 1.0,
+        "32": 0.9365,
+        "64": 0.0,
+        "128": 0.0
+      },
+      "extrap_all_acc": {
+        "12": 1.0,
+        "16": 1.0,
+        "32": 0.9965,
+        "64": 0.5725,
+        "128": 0.2873
+      },
+      "post_gate": {
+        "unitarity_err": 7.549516567451064e-15,
+        "PASS": true
+      }
+    },
+    "B10A_2I_Gauge_DiracSU4": {
+      "name": "B10A_2I_Gauge_DiracSU4",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "dirac_su4"
+      },
+      "params": 31608,
+      "train_sec": 29.2,
+      "best_val_L12": 1.0,
+      "extrap_final_acc": {
+        "12": 1.0,
+        "16": 1.0,
+        "32": 1.0,
+        "64": 0.5665,
+        "128": 0.9995
+      },
+      "extrap_all_acc": {
+        "12": 1.0,
+        "16": 1.0,
+        "32": 1.0,
+        "64": 0.9603,
+        "128": 0.8666
+      },
+      "post_gate": {
+        "unitarity_err": 5.773159728050814e-15,
+        "PASS": true
+      }
+    },
+    "B10A_2I_LoopedTrans_RoPE": {
+      "name": "B10A_2I_LoopedTrans_RoPE",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "trans_rope"
+      },
+      "params": 20200,
+      "train_sec": 121.2,
+      "best_val_L12": 0.9703,
+      "extrap_final_acc": {
+        "12": 0.97,
+        "16": 0.4355,
+        "32": 0.01,
+        "64": 0.007,
+        "128": 0.009
+      },
+      "extrap_all_acc": {
+        "12": 0.9806,
+        "16": 0.9143,
+        "32": 0.4738,
+        "64": 0.2408,
+        "128": 0.1253
+      },
+      "post_gate": null
+    },
+    "B10A_2I_LoopedTrans_ALiBi": {
+      "name": "B10A_2I_LoopedTrans_ALiBi",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "2i",
+        "arch": "trans_alibi"
+      },
+      "params": 20200,
+      "train_sec": 221.2,
+      "best_val_L12": 0.9093,
+      "extrap_final_acc": {
+        "12": 0.8995,
+        "16": 0.3325,
+        "32": 0.007,
+        "64": 0.0105,
+        "128": 0.007
+      },
+      "extrap_all_acc": {
+        "12": 0.9685,
+        "16": 0.8722,
+        "32": 0.4539,
+        "64": 0.2286,
+        "128": 0.1189
+      },
+      "post_gate": null
+    },
+    "B10A_S5_Gauge_U1": {
+      "name": "B10A_S5_Gauge_U1",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "u1"
+      },
+      "params": 12264,
+      "train_sec": 11.4,
+      "best_val_L12": 0.022,
+      "extrap_final_acc": {
+        "12": 0.019,
+        "16": 0.0195,
+        "32": 0.0135,
+        "64": 0.0125,
+        "128": 0.0005
+      },
+      "extrap_all_acc": {
+        "12": 0.257,
+        "16": 0.1954,
+        "32": 0.1036,
+        "64": 0.0599,
+        "128": 0.0317
+      },
+      "post_gate": {
+        "unitarity_err": 2.220446049250313e-16,
+        "PASS": true
+      }
+    },
+    "B10A_S5_Gauge_SO3": {
+      "name": "B10A_S5_Gauge_SO3",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "so3"
+      },
+      "params": 17976,
+      "train_sec": 82.7,
+      "best_val_L12": 0.1855,
+      "extrap_final_acc": {
+        "12": 0.205,
+        "16": 0.0715,
+        "32": 0.0175,
+        "64": 0.012,
+        "128": 0.016
+      },
+      "extrap_all_acc": {
+        "12": 0.6639,
+        "16": 0.526,
+        "32": 0.2753,
+        "64": 0.1448,
+        "128": 0.0805
+      },
+      "post_gate": {
+        "unitarity_err": 8.881784197001252e-16,
+        "PASS": true
+      }
+    },
+    "B10A_S5_Gauge_SU2": {
+      "name": "B10A_S5_Gauge_SU2",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "su2"
+      },
+      "params": 16056,
+      "train_sec": 69.7,
+      "best_val_L12": 0.0208,
+      "extrap_final_acc": {
+        "12": 0.0185,
+        "16": 0.02,
+        "32": 0.0,
+        "64": 0.0215,
+        "128": 0.0145
+      },
+      "extrap_all_acc": {
+        "12": 0.2644,
+        "16": 0.2051,
+        "32": 0.1051,
+        "64": 0.0553,
+        "128": 0.0318
+      },
+      "post_gate": {
+        "unitarity_err": 2.220446049250313e-16,
+        "PASS": true
+      }
+    },
+    "B10A_S5_Gauge_DiracU4": {
+      "name": "B10A_S5_Gauge_DiracU4",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "dirac_u4"
+      },
+      "params": 32376,
+      "train_sec": 70.3,
+      "best_val_L12": 1.0,
+      "extrap_final_acc": {
+        "12": 1.0,
+        "16": 0.9985,
+        "32": 0.87,
+        "64": 0.497,
+        "128": 0.0
+      },
+      "extrap_all_acc": {
+        "12": 1.0,
+        "16": 0.9998,
+        "32": 0.9722,
+        "64": 0.8408,
+        "128": 0.4908
+      },
+      "post_gate": {
+        "unitarity_err": 7.327471962526033e-15,
+        "PASS": true
+      }
+    },
+    "B10A_S5_Gauge_DiracSU4": {
+      "name": "B10A_S5_Gauge_DiracSU4",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "dirac_su4"
+      },
+      "params": 32376,
+      "train_sec": 55.9,
+      "best_val_L12": 0.6703,
+      "extrap_final_acc": {
+        "12": 0.683,
+        "16": 0.2985,
+        "32": 0.0115,
+        "64": 0.0065,
+        "128": 0.004
+      },
+      "extrap_all_acc": {
+        "12": 0.9369,
+        "16": 0.8125,
+        "32": 0.4382,
+        "64": 0.2229,
+        "128": 0.1151
+      },
+      "post_gate": {
+        "unitarity_err": 7.882583474838611e-15,
+        "PASS": true
+      }
+    },
+    "B10A_S5_LoopedTrans_RoPE": {
+      "name": "B10A_S5_LoopedTrans_RoPE",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "trans_rope"
+      },
+      "params": 20440,
+      "train_sec": 117.2,
+      "best_val_L12": 0.207,
+      "extrap_final_acc": {
+        "12": 0.243,
+        "16": 0.0285,
+        "32": 0.006,
+        "64": 0.007,
+        "128": 0.0045
+      },
+      "extrap_all_acc": {
+        "12": 0.8324,
+        "16": 0.6356,
+        "32": 0.3206,
+        "64": 0.1645,
+        "128": 0.0867
+      },
+      "post_gate": null
+    },
+    "B10A_S5_LoopedTrans_ALiBi": {
+      "name": "B10A_S5_LoopedTrans_ALiBi",
+      "spec": {
+        "wave": 1,
+        "bench": "10a",
+        "task": "s5",
+        "arch": "trans_alibi"
+      },
+      "params": 20440,
+      "train_sec": 138.4,
+      "best_val_L12": 0.1075,
+      "extrap_final_acc": {
+        "12": 0.1,
+        "16": 0.014,
+        "32": 0.01,
+        "64": 0.0095,
+        "128": 0.008
+      },
+      "extrap_all_acc": {
+        "12": 0.648,
+        "16": 0.4921,
+        "32": 0.2458,
+        "64": 0.129,
+        "128": 0.0695
+      },
+      "post_gate": null
+    }
+  },
+  "bench_10b_luma_neri": {
+    "B10B_LN_Kerr_Delta": {
+      "name": "B10B_LN_Kerr_Delta",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_ln",
+        "arch": "kerr_delta"
+      },
+      "params": 36916,
+      "state_bytes": 49152,
+      "train_sec": 756.1,
+      "best_val_acc": 0.391,
+      "prefix_swap_acc": 0.15,
+      "suffix_only_acc": 0.644
+    },
+    "B10B_LN_Boltzmann_Delta": {
+      "name": "B10B_LN_Boltzmann_Delta",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_ln",
+        "arch": "boltzmann_delta"
+      },
+      "params": 36920,
+      "state_bytes": 49152,
+      "train_sec": 759.7,
+      "best_val_acc": 0.3663,
+      "prefix_swap_acc": 0.16,
+      "suffix_only_acc": 0.575
+    },
+    "B10B_LN_Real_Delta": {
+      "name": "B10B_LN_Real_Delta",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_ln",
+        "arch": "real_delta"
+      },
+      "params": 20636,
+      "state_bytes": 24576,
+      "train_sec": 628.9,
+      "best_val_acc": 0.7487,
+      "prefix_swap_acc": 0.6,
+      "suffix_only_acc": 0.9385
+    },
+    "B10B_LN_Additive_1DShift": {
+      "name": "B10B_LN_Additive_1DShift",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_ln",
+        "arch": "additive_1dshift"
+      },
+      "params": 36916,
+      "state_bytes": 49152,
+      "train_sec": 737.4,
+      "best_val_acc": 0.3947,
+      "prefix_swap_acc": 0.1445,
+      "suffix_only_acc": 0.6705
+    },
+    "B10B_LN_Trans_RoPE_Muon": {
+      "name": "B10B_LN_Trans_RoPE_Muon",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_ln",
+        "arch": "trans_rope"
+      },
+      "params": 48968,
+      "state_bytes": 49152,
+      "train_sec": 64.4,
+      "best_val_acc": 0.6053,
+      "prefix_swap_acc": 0.457,
+      "suffix_only_acc": 0.817
+    },
+    "B10B_LN_Trans_ALiBi_Muon": {
+      "name": "B10B_LN_Trans_ALiBi_Muon",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_ln",
+        "arch": "trans_alibi"
+      },
+      "params": 48968,
+      "state_bytes": 49152,
+      "train_sec": 124.6,
+      "best_val_acc": 0.377,
+      "prefix_swap_acc": 0.1705,
+      "suffix_only_acc": 0.573
+    }
+  },
+  "bench_10b_mqar": {
+    "B10B_MQ_Kerr_Delta": {
+      "name": "B10B_MQ_Kerr_Delta",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_mq",
+        "arch": "kerr_delta"
+      },
+      "params": 50220,
+      "matched_state_bytes": 49152,
+      "matched_w_kv": null,
+      "train_sec": 987.1,
+      "best_val_512": 0.0187,
+      "mqar_matched_bytes": {
+        "256": {
+          "all": 0.0154,
+          "long_gt64": 0.0134,
+          "local_le64": 0.0172
+        },
+        "512": {
+          "all": 0.0151,
+          "long_gt64": 0.0135,
+          "local_le64": 0.0167
+        },
+        "1024": {
+          "all": 0.0166,
+          "long_gt64": 0.0147,
+          "local_le64": 0.0185
+        },
+        "2048": {
+          "all": 0.0171,
+          "long_gt64": 0.0147,
+          "local_le64": 0.0194
+        },
+        "4096": {
+          "all": 0.0225,
+          "long_gt64": 0.0186,
+          "local_le64": 0.0263
+        },
+        "8192": {
+          "all": 0.021,
+          "long_gt64": 0.0176,
+          "local_le64": 0.0244
+        }
+      },
+      "mqar_full_kv": {
+        "256": {
+          "all": 0.0154,
+          "long_gt64": 0.0134,
+          "local_le64": 0.0172
+        },
+        "512": {
+          "all": 0.0151,
+          "long_gt64": 0.0135,
+          "local_le64": 0.0167
+        },
+        "1024": {
+          "all": 0.0166,
+          "long_gt64": 0.0147,
+          "local_le64": 0.0185
+        },
+        "2048": {
+          "all": 0.0171,
+          "long_gt64": 0.0147,
+          "local_le64": 0.0194
+        },
+        "4096": {
+          "all": 0.0225,
+          "long_gt64": 0.0186,
+          "local_le64": 0.0263
+        },
+        "8192": {
+          "all": 0.021,
+          "long_gt64": 0.0176,
+          "local_le64": 0.0244
+        }
+      },
+      "born_gate_diag": {
+        "L0_kv_mean": 0.0963,
+        "L0_filler_mean": 0.0999,
+        "L0_query_mean": 0.0836,
+        "L1_kv_mean": 0.0875,
+        "L1_filler_mean": 0.074,
+        "sample0_tokens": [
+          139,
+          148,
+          148,
+          138,
+          153,
+          131,
+          17,
+          104,
+          159,
+          136,
+          134,
+          139,
+          146,
+          132,
+          136,
+          137,
+          148,
+          140,
+          47,
+          84,
+          157,
+          149,
+          159,
+          147,
+          137,
+          149,
+          142,
+          152,
+          153,
+          151,
+          59,
+          118,
+          146,
+          153,
+          135,
+          133,
+          31,
+          72,
+          53,
+          89,
+          32,
+          112,
+          152,
+          142,
+          155,
+          131,
+          154,
+          141,
+          136,
+          149,
+          146,
+          141,
+          141,
+          144,
+          133,
+          146,
+          131,
+          149,
+          148,
+          148,
+          135,
+          133,
+          158,
+          155,
+          148,
+          135,
+          143,
+          145,
+          158,
+          159,
+          129,
+          151,
+          148,
+          149,
+          141,
+          144,
+          144,
+          141,
+          128,
+          158,
+          147,
+          134,
+          152,
+          146,
+          158,
+          130,
+          157,
+          150,
+          150,
+          149,
+          136,
+          148,
+          152,
+          128,
+          152,
+          142
+        ],
+        "sample0_beta_L0": [
+          0.0686,
+          0.1754,
+          0.1776,
+          0.0566,
+          0.136,
+          0.1052,
+          0.1,
+          0.1889,
+          0.0443,
+          0.0207,
+          0.235,
+          0.0652,
+          0.0255,
+          0.1222,
+          0.0812,
+          0.1806,
+          0.1789,
+          0.2982,
+          0.0316,
+          0.0299,
+          0.1037,
+          0.0966,
+          0.1227,
+          0.0395,
+          0.0886,
+          0.132,
+          0.1719,
+          0.172,
+          0.2407,
+          0.0286,
+          0.0803,
+          0.1125,
+          0.0313,
+          0.1343,
+          0.152,
+          0.0314,
+          0.1037,
+          0.1508,
+          0.0948,
+          0.0341,
+          0.0987,
+          0.0811,
+          0.2259,
+          0.112,
+          0.0576,
+          0.0596,
+          0.0178,
+          0.0251,
+          0.0409,
+          0.0689,
+          0.0668,
+          0.0302,
+          0.0691,
+          0.0646,
+          0.0202,
+          0.0067,
+          0.1438,
+          0.1897,
+          0.1105,
+          0.1601,
+          0.0821,
+          0.0362,
+          0.1414,
+          0.0201,
+          0.1648,
+          0.0796,
+          0.0225,
+          0.0964,
+          0.1463,
+          0.0701,
+          0.1156,
+          0.0806,
+          0.1405,
+          0.0941,
+          0.0136,
+          0.0555,
+          0.0412,
+          0.0308,
+          0.159,
+          0.066,
+          0.188,
+          0.1788,
+          0.1485,
+          0.058,
+          0.0835,
+          0.2414,
+          0.111,
+          0.0939,
+          0.1083,
+          0.1213,
+          0.059,
+          0.2006,
+          0.1776,
+          0.1928,
+          0.2498,
+          0.1554
+        ]
+      }
+    },
+    "B10B_MQ_Boltzmann_Delta": {
+      "name": "B10B_MQ_Boltzmann_Delta",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_mq",
+        "arch": "boltzmann_delta"
+      },
+      "params": 50224,
+      "matched_state_bytes": 49152,
+      "matched_w_kv": null,
+      "train_sec": 978.6,
+      "best_val_512": 0.0155,
+      "mqar_matched_bytes": {
+        "256": {
+          "all": 0.0161,
+          "long_gt64": 0.0175,
+          "local_le64": 0.0148
+        },
+        "512": {
+          "all": 0.0193,
+          "long_gt64": 0.017,
+          "local_le64": 0.0215
+        },
+        "1024": {
+          "all": 0.0142,
+          "long_gt64": 0.0133,
+          "local_le64": 0.0151
+        },
+        "2048": {
+          "all": 0.0159,
+          "long_gt64": 0.0147,
+          "local_le64": 0.017
+        },
+        "4096": {
+          "all": 0.0156,
+          "long_gt64": 0.0176,
+          "local_le64": 0.0136
+        },
+        "8192": {
+          "all": 0.0166,
+          "long_gt64": 0.0176,
+          "local_le64": 0.0156
+        }
+      },
+      "mqar_full_kv": {
+        "256": {
+          "all": 0.0161,
+          "long_gt64": 0.0175,
+          "local_le64": 0.0148
+        },
+        "512": {
+          "all": 0.0193,
+          "long_gt64": 0.017,
+          "local_le64": 0.0215
+        },
+        "1024": {
+          "all": 0.0142,
+          "long_gt64": 0.0133,
+          "local_le64": 0.0151
+        },
+        "2048": {
+          "all": 0.0159,
+          "long_gt64": 0.0147,
+          "local_le64": 0.017
+        },
+        "4096": {
+          "all": 0.0156,
+          "long_gt64": 0.0176,
+          "local_le64": 0.0136
+        },
+        "8192": {
+          "all": 0.0166,
+          "long_gt64": 0.0176,
+          "local_le64": 0.0156
+        }
+      },
+      "born_gate_diag": {
+        "L0_kv_mean": 0.1132,
+        "L0_filler_mean": 0.0939,
+        "L0_query_mean": 0.0705,
+        "L1_kv_mean": 0.1256,
+        "L1_filler_mean": 0.0966,
+        "sample0_tokens": [
+          139,
+          148,
+          148,
+          138,
+          153,
+          131,
+          17,
+          104,
+          159,
+          136,
+          134,
+          139,
+          146,
+          132,
+          136,
+          137,
+          148,
+          140,
+          47,
+          84,
+          157,
+          149,
+          159,
+          147,
+          137,
+          149,
+          142,
+          152,
+          153,
+          151,
+          59,
+          118,
+          146,
+          153,
+          135,
+          133,
+          31,
+          72,
+          53,
+          89,
+          32,
+          112,
+          152,
+          142,
+          155,
+          131,
+          154,
+          141,
+          136,
+          149,
+          146,
+          141,
+          141,
+          144,
+          133,
+          146,
+          131,
+          149,
+          148,
+          148,
+          135,
+          133,
+          158,
+          155,
+          148,
+          135,
+          143,
+          145,
+          158,
+          159,
+          129,
+          151,
+          148,
+          149,
+          141,
+          144,
+          144,
+          141,
+          128,
+          158,
+          147,
+          134,
+          152,
+          146,
+          158,
+          130,
+          157,
+          150,
+          150,
+          149,
+          136,
+          148,
+          152,
+          128,
+          152,
+          142
+        ],
+        "sample0_beta_L0": [
+          0.1141,
+          0.0589,
+          0.044,
+          0.0602,
+          0.1339,
+          0.1086,
+          0.1459,
+          0.0645,
+          0.0516,
+          0.0674,
+          0.1014,
+          0.113,
+          0.0867,
+          0.1576,
+          0.068,
+          0.1173,
+          0.0543,
+          0.2196,
+          0.1312,
+          0.1466,
+          0.1598,
+          0.1294,
+          0.1234,
+          0.0211,
+          0.1158,
+          0.1387,
+          0.0374,
+          0.0938,
+          0.1343,
+          0.0365,
+          0.0913,
+          0.0133,
+          0.0667,
+          0.0345,
+          0.2677,
+          0.0435,
+          0.1294,
+          0.0904,
+          0.1407,
+          0.2537,
+          0.0519,
+          0.1832,
+          0.1129,
+          0.0126,
+          0.0564,
+          0.0463,
+          0.1454,
+          0.134,
+          0.0607,
+          0.0932,
+          0.0699,
+          0.0617,
+          0.1669,
+          0.0897,
+          0.0419,
+          0.0377,
+          0.0494,
+          0.1452,
+          0.0651,
+          0.0843,
+          0.1089,
+          0.0532,
+          0.0798,
+          0.0681,
+          0.0737,
+          0.18,
+          0.0226,
+          0.0131,
+          0.1217,
+          0.0723,
+          0.0606,
+          0.0986,
+          0.0904,
+          0.1616,
+          0.1598,
+          0.0202,
+          0.0217,
+          0.0806,
+          0.1406,
+          0.0839,
+          0.1194,
+          0.1636,
+          0.0897,
+          0.102,
+          0.0902,
+          0.2728,
+          0.1383,
+          0.0457,
+          0.0441,
+          0.1081,
+          0.0331,
+          0.0884,
+          0.0971,
+          0.1047,
+          0.0376,
+          0.0503
+        ]
+      }
+    },
+    "B10B_MQ_Real_Delta": {
+      "name": "B10B_MQ_Real_Delta",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_mq",
+        "arch": "real_delta"
+      },
+      "params": 33940,
+      "matched_state_bytes": 24576,
+      "matched_w_kv": null,
+      "train_sec": 864.1,
+      "best_val_512": 0.871,
+      "mqar_matched_bytes": {
+        "256": {
+          "all": 0.8645,
+          "long_gt64": 0.8479,
+          "local_le64": 0.8795
+        },
+        "512": {
+          "all": 0.8708,
+          "long_gt64": 0.8601,
+          "local_le64": 0.8811
+        },
+        "1024": {
+          "all": 0.8589,
+          "long_gt64": 0.8483,
+          "local_le64": 0.8694
+        },
+        "2048": {
+          "all": 0.7966,
+          "long_gt64": 0.7713,
+          "local_le64": 0.8217
+        },
+        "4096": {
+          "all": 0.5933,
+          "long_gt64": 0.5372,
+          "local_le64": 0.6491
+        },
+        "8192": {
+          "all": 0.3716,
+          "long_gt64": 0.2965,
+          "local_le64": 0.4464
+        }
+      },
+      "mqar_full_kv": {
+        "256": {
+          "all": 0.8645,
+          "long_gt64": 0.8479,
+          "local_le64": 0.8795
+        },
+        "512": {
+          "all": 0.8708,
+          "long_gt64": 0.8601,
+          "local_le64": 0.8811
+        },
+        "1024": {
+          "all": 0.8589,
+          "long_gt64": 0.8483,
+          "local_le64": 0.8694
+        },
+        "2048": {
+          "all": 0.7966,
+          "long_gt64": 0.7713,
+          "local_le64": 0.8217
+        },
+        "4096": {
+          "all": 0.5933,
+          "long_gt64": 0.5372,
+          "local_le64": 0.6491
+        },
+        "8192": {
+          "all": 0.3716,
+          "long_gt64": 0.2965,
+          "local_le64": 0.4464
+        }
+      },
+      "born_gate_diag": {
+        "L0_kv_mean": 0.1237,
+        "L0_filler_mean": 0.1424,
+        "L0_query_mean": 0.2504,
+        "L1_kv_mean": 0.0555,
+        "L1_filler_mean": 0.0003,
+        "sample0_tokens": [
+          139,
+          148,
+          148,
+          138,
+          153,
+          131,
+          17,
+          104,
+          159,
+          136,
+          134,
+          139,
+          146,
+          132,
+          136,
+          137,
+          148,
+          140,
+          47,
+          84,
+          157,
+          149,
+          159,
+          147,
+          137,
+          149,
+          142,
+          152,
+          153,
+          151,
+          59,
+          118,
+          146,
+          153,
+          135,
+          133,
+          31,
+          72,
+          53,
+          89,
+          32,
+          112,
+          152,
+          142,
+          155,
+          131,
+          154,
+          141,
+          136,
+          149,
+          146,
+          141,
+          141,
+          144,
+          133,
+          146,
+          131,
+          149,
+          148,
+          148,
+          135,
+          133,
+          158,
+          155,
+          148,
+          135,
+          143,
+          145,
+          158,
+          159,
+          129,
+          151,
+          148,
+          149,
+          141,
+          144,
+          144,
+          141,
+          128,
+          158,
+          147,
+          134,
+          152,
+          146,
+          158,
+          130,
+          157,
+          150,
+          150,
+          149,
+          136,
+          148,
+          152,
+          128,
+          152,
+          142
+        ],
+        "sample0_beta_L0": [
+          0.0474,
+          0.0139,
+          0.0178,
+          0.0444,
+          0.0123,
+          0.0295,
+          0.1037,
+          0.0029,
+          0.2901,
+          0.1684,
+          0.0007,
+          0.0549,
+          0.1237,
+          0.2863,
+          0.1864,
+          0.0251,
+          0.0181,
+          0.0318,
+          0.2471,
+          0.0661,
+          0.1692,
+          0.264,
+          0.2867,
+          0.1325,
+          0.0225,
+          0.2693,
+          0.1013,
+          0.2823,
+          0.0127,
+          0.3595,
+          0.0745,
+          0.0367,
+          0.1071,
+          0.0146,
+          0.0324,
+          0.0586,
+          0.074,
+          0.237,
+          0.2529,
+          0.044,
+          0.0527,
+          0.0699,
+          0.2841,
+          0.0965,
+          0.141,
+          0.001,
+          0.1421,
+          0.489,
+          0.1744,
+          0.2721,
+          0.1076,
+          0.4708,
+          0.4879,
+          0.0795,
+          0.0566,
+          0.1184,
+          0.0009,
+          0.2702,
+          0.0134,
+          0.0178,
+          0.0302,
+          0.0604,
+          0.0682,
+          0.1439,
+          0.0184,
+          0.0301,
+          0.3422,
+          0.1354,
+          0.0636,
+          0.2961,
+          0.0342,
+          0.3493,
+          0.0179,
+          0.2706,
+          0.4743,
+          0.0789,
+          0.0822,
+          0.4899,
+          0.104,
+          0.0695,
+          0.1364,
+          0.006,
+          0.2925,
+          0.1125,
+          0.0587,
+          0.2507,
+          0.1829,
+          0.168,
+          0.1614,
+          0.2688,
+          0.1686,
+          0.0143,
+          0.2774,
+          0.1115,
+          0.2978,
+          0.0974
+        ]
+      }
+    },
+    "B10B_MQ_Additive_1DShift": {
+      "name": "B10B_MQ_Additive_1DShift",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_mq",
+        "arch": "additive_1dshift"
+      },
+      "params": 50220,
+      "matched_state_bytes": 49152,
+      "matched_w_kv": null,
+      "train_sec": 924.5,
+      "best_val_512": 0.9032,
+      "mqar_matched_bytes": {
+        "256": {
+          "all": 0.9021,
+          "long_gt64": 0.8932,
+          "local_le64": 0.9101
+        },
+        "512": {
+          "all": 0.9055,
+          "long_gt64": 0.8786,
+          "local_le64": 0.9312
+        },
+        "1024": {
+          "all": 0.894,
+          "long_gt64": 0.8596,
+          "local_le64": 0.9281
+        },
+        "2048": {
+          "all": 0.8491,
+          "long_gt64": 0.7571,
+          "local_le64": 0.9402
+        },
+        "4096": {
+          "all": 0.7314,
+          "long_gt64": 0.5127,
+          "local_le64": 0.9493
+        },
+        "8192": {
+          "all": 0.6196,
+          "long_gt64": 0.2769,
+          "local_le64": 0.961
+        }
+      },
+      "mqar_full_kv": {
+        "256": {
+          "all": 0.9021,
+          "long_gt64": 0.8932,
+          "local_le64": 0.9101
+        },
+        "512": {
+          "all": 0.9055,
+          "long_gt64": 0.8786,
+          "local_le64": 0.9312
+        },
+        "1024": {
+          "all": 0.894,
+          "long_gt64": 0.8596,
+          "local_le64": 0.9281
+        },
+        "2048": {
+          "all": 0.8491,
+          "long_gt64": 0.7571,
+          "local_le64": 0.9402
+        },
+        "4096": {
+          "all": 0.7314,
+          "long_gt64": 0.5127,
+          "local_le64": 0.9493
+        },
+        "8192": {
+          "all": 0.6196,
+          "long_gt64": 0.2769,
+          "local_le64": 0.961
+        }
+      },
+      "born_gate_diag": {
+        "L0_kv_mean": 0.07,
+        "L0_filler_mean": 0.041,
+        "L0_query_mean": 0.2,
+        "L1_kv_mean": 0.1114,
+        "L1_filler_mean": 0.0191,
+        "sample0_tokens": [
+          139,
+          148,
+          148,
+          138,
+          153,
+          131,
+          17,
+          104,
+          159,
+          136,
+          134,
+          139,
+          146,
+          132,
+          136,
+          137,
+          148,
+          140,
+          47,
+          84,
+          157,
+          149,
+          159,
+          147,
+          137,
+          149,
+          142,
+          152,
+          153,
+          151,
+          59,
+          118,
+          146,
+          153,
+          135,
+          133,
+          31,
+          72,
+          53,
+          89,
+          32,
+          112,
+          152,
+          142,
+          155,
+          131,
+          154,
+          141,
+          136,
+          149,
+          146,
+          141,
+          141,
+          144,
+          133,
+          146,
+          131,
+          149,
+          148,
+          148,
+          135,
+          133,
+          158,
+          155,
+          148,
+          135,
+          143,
+          145,
+          158,
+          159,
+          129,
+          151,
+          148,
+          149,
+          141,
+          144,
+          144,
+          141,
+          128,
+          158,
+          147,
+          134,
+          152,
+          146,
+          158,
+          130,
+          157,
+          150,
+          150,
+          149,
+          136,
+          148,
+          152,
+          128,
+          152,
+          142
+        ],
+        "sample0_beta_L0": [
+          0.0154,
+          0.028,
+          0.0384,
+          0.0067,
+          0.055,
+          0.0392,
+          0.0688,
+          0.1249,
+          0.0126,
+          0.0639,
+          0.041,
+          0.0111,
+          0.0254,
+          0.0599,
+          0.0654,
+          0.0139,
+          0.0256,
+          0.0354,
+          0.025,
+          0.0772,
+          0.0374,
+          0.0313,
+          0.0174,
+          0.039,
+          0.0187,
+          0.0318,
+          0.0142,
+          0.0429,
+          0.0526,
+          0.0345,
+          0.0687,
+          0.0915,
+          0.0338,
+          0.0705,
+          0.0205,
+          0.0613,
+          0.0067,
+          0.0655,
+          0.018,
+          0.079,
+          0.0797,
+          0.0951,
+          0.0315,
+          0.0118,
+          0.0562,
+          0.047,
+          0.0455,
+          0.0695,
+          0.0669,
+          0.0305,
+          0.0412,
+          0.0935,
+          0.0771,
+          0.0275,
+          0.0641,
+          0.0339,
+          0.0468,
+          0.0397,
+          0.0461,
+          0.0382,
+          0.0167,
+          0.0583,
+          0.1142,
+          0.0639,
+          0.037,
+          0.0155,
+          0.055,
+          0.0415,
+          0.0963,
+          0.0217,
+          0.0337,
+          0.0311,
+          0.0236,
+          0.0395,
+          0.0816,
+          0.0278,
+          0.0102,
+          0.0831,
+          0.0295,
+          0.1101,
+          0.0333,
+          0.0386,
+          0.0409,
+          0.0323,
+          0.0946,
+          0.0491,
+          0.0415,
+          0.0299,
+          0.0237,
+          0.0374,
+          0.0585,
+          0.0426,
+          0.0382,
+          0.0275,
+          0.0274,
+          0.0123
+        ]
+      }
+    },
+    "B10B_MQ_Trans_RoPE_Muon": {
+      "name": "B10B_MQ_Trans_RoPE_Muon",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_mq",
+        "arch": "trans_rope"
+      },
+      "params": 56944,
+      "matched_state_bytes": 49152,
+      "matched_w_kv": 64,
+      "train_sec": 71.9,
+      "best_val_512": 0.7831,
+      "mqar_matched_bytes": {
+        "256": {
+          "all": 0.4133,
+          "long_gt64": 0.0201,
+          "local_le64": 0.7668
+        },
+        "512": {
+          "all": 0.406,
+          "long_gt64": 0.0205,
+          "local_le64": 0.7746
+        },
+        "1024": {
+          "all": 0.4058,
+          "long_gt64": 0.0191,
+          "local_le64": 0.7882
+        },
+        "2048": {
+          "all": 0.4048,
+          "long_gt64": 0.0113,
+          "local_le64": 0.7945
+        },
+        "4096": {
+          "all": 0.4053,
+          "long_gt64": 0.0108,
+          "local_le64": 0.7982
+        },
+        "8192": {
+          "all": 0.4131,
+          "long_gt64": 0.0108,
+          "local_le64": 0.8138
+        }
+      },
+      "mqar_full_kv": {
+        "256": {
+          "all": 0.7668,
+          "long_gt64": 0.7622,
+          "local_le64": 0.771
+        },
+        "512": {
+          "all": 0.7793,
+          "long_gt64": 0.7802,
+          "local_le64": 0.7784
+        },
+        "1024": {
+          "all": 0.5032,
+          "long_gt64": 0.3883,
+          "local_le64": 0.6168
+        },
+        "2048": {
+          "all": 0.053,
+          "long_gt64": 0.0476,
+          "local_le64": 0.0583
+        },
+        "4096": {
+          "all": 0.0239,
+          "long_gt64": 0.0225,
+          "local_le64": 0.0253
+        },
+        "8192": {
+          "all": 0.0166,
+          "long_gt64": 0.0127,
+          "local_le64": 0.0205
+        }
+      },
+      "born_gate_diag": null
+    },
+    "B10B_MQ_Trans_ALiBi_Muon": {
+      "name": "B10B_MQ_Trans_ALiBi_Muon",
+      "spec": {
+        "wave": 2,
+        "bench": "10b_mq",
+        "arch": "trans_alibi"
+      },
+      "params": 56944,
+      "matched_state_bytes": 49152,
+      "matched_w_kv": 64,
+      "train_sec": 57.5,
+      "best_val_512": 0.9988,
+      "mqar_matched_bytes": {
+        "256": {
+          "all": 0.53,
+          "long_gt64": 0.0222,
+          "local_le64": 0.9866
+        },
+        "512": {
+          "all": 0.5142,
+          "long_gt64": 0.015,
+          "local_le64": 0.9914
+        },
+        "1024": {
+          "all": 0.5103,
+          "long_gt64": 0.0157,
+          "local_le64": 0.9995
+        },
+        "2048": {
+          "all": 0.5085,
+          "long_gt64": 0.0152,
+          "local_le64": 0.9971
+        },
+        "4096": {
+          "all": 0.5093,
+          "long_gt64": 0.0186,
+          "local_le64": 0.9981
+        },
+        "8192": {
+          "all": 0.5063,
+          "long_gt64": 0.0117,
+          "local_le64": 0.999
+        }
+      },
+      "mqar_full_kv": {
+        "256": {
+          "all": 0.9993,
+          "long_gt64": 1.0,
+          "local_le64": 0.9986
+        },
+        "512": {
+          "all": 0.9995,
+          "long_gt64": 1.0,
+          "local_le64": 0.999
+        },
+        "1024": {
+          "all": 0.9995,
+          "long_gt64": 1.0,
+          "local_le64": 0.999
+        },
+        "2048": {
+          "all": 0.9854,
+          "long_gt64": 0.972,
+          "local_le64": 0.9985
+        },
+        "4096": {
+          "all": 0.9307,
+          "long_gt64": 0.863,
+          "local_le64": 0.9981
+        },
+        "8192": {
+          "all": 0.814,
+          "long_gt64": 0.6282,
+          "local_le64": 0.999
+        }
+      },
+      "born_gate_diag": null
+    }
+  },
+  "fig14_path": "results/figures/fig14_v10_gauge_and_delta_bragg.png"
+}

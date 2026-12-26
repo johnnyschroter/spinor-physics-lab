@@ -1,0 +1,94 @@
+{
+  "fig1_b3_detective_xray": {
+    "path": "results/figures/fig1_b3_detective_xray.png",
+    "notes": {
+      "A1_LLG B3 \u00b7 Top Kernel #1": {
+        "kernel_id": 2,
+        "corner_to_all_rms": 0.2191,
+        "center_to_all_rms": 0.1901,
+        "diag_sym_ratio": 0.802
+      },
+      "A1_LLG B3 \u00b7 Top Kernel #2": {
+        "kernel_id": 0,
+        "corner_to_all_rms": 0.371,
+        "center_to_all_rms": 0.1862,
+        "diag_sym_ratio": 0.7585
+      },
+      "A1_LLG B3 \u00b7 Top Kernel #3": {
+        "kernel_id": 4,
+        "corner_to_all_rms": 0.2517,
+        "center_to_all_rms": 0.155,
+        "diag_sym_ratio": 0.835
+      },
+      "A2 (SU2) B3 \u00b7 Top Kernel #1": {
+        "kernel_id": 4,
+        "corner_to_all_rms": 0.2885,
+        "center_to_all_rms": 0.1164,
+        "diag_sym_ratio": 0.8664
+      }
+    }
+  },
+  "fig2_b5_layer1_atlas": {
+    "path": "results/figures/fig2_b5_layer1_atlas.png",
+    "notes": {
+      "board_idx": 27,
+      "impulse_src": [
+        3,
+        3
+      ]
+    }
+  },
+  "fig3_spectroscopy_svd": {
+    "path": "results/figures/fig3_spectroscopy_svd.png",
+    "notes": {
+      "b0_wq_erank_pct": 75.4,
+      "b3_llg_erank_pct": 73.8,
+      "b5_cz_erank_pct": 64.3
+    }
+  },
+  "fig4_8x8_wave_filmstrip": {
+    "path": "results/figures/fig4_8x8_wave_filmstrip.png",
+    "notes": {
+      "board_idx": 83,
+      "oracle_v": -0.6104,
+      "opt_move": [
+        4,
+        1
+      ],
+      "E_0": 1270.41,
+      "E_5": -1078.3,
+      "E_12": -1646.19,
+      "monotonic_strict": true,
+      "pred_moves_by_k": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          4,
+          1
+        ],
+        "2": [
+          4,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          4,
+          1
+        ],
+        "5": [
+          4,
+          1
+        ],
+        "8": [
+          0,
+          3
+        ]
+      }
+    }
+  }
+}

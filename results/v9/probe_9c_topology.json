@@ -1,0 +1,111 @@
+{
+  "sec": 40.72,
+  "retention_10000_steps": {
+    "sigma_0.02": {
+      "cgl_exact_retention": 1.0,
+      "cgl_per_q": {
+        "-2": 1.0,
+        "-1": 1.0,
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "linear_decay_retention": 0.2
+    },
+    "sigma_0.05": {
+      "cgl_exact_retention": 1.0,
+      "cgl_per_q": {
+        "-2": 1.0,
+        "-1": 1.0,
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "linear_decay_retention": 0.207
+    },
+    "sigma_0.08": {
+      "cgl_exact_retention": 1.0,
+      "cgl_per_q": {
+        "-2": 1.0,
+        "-1": 1.0,
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "linear_decay_retention": 0.215
+    },
+    "sigma_0.12": {
+      "cgl_exact_retention": 1.0,
+      "cgl_per_q": {
+        "-2": 1.0,
+        "-1": 1.0,
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0
+      },
+      "linear_decay_retention": 0.206
+    }
+  },
+  "differentiable_write_gate": {
+    "raw_qtop_loss": {
+      "write_acc_immediate": 0.4,
+      "hold_1000_noisy_acc": 0.4,
+      "min_write_modulus_phase_slip": 0.9808,
+      "per_case": {
+        "Q0_cmd+1->Q1": 0.0,
+        "Q0_cmd-1->Q-1": 0.0,
+        "Q1_cmd-1->Q0": 0.0,
+        "Q1_cmd+0->Q1": 1.0,
+        "Q0_cmd+0->Q0": 1.0
+      }
+    },
+    "complex_surrogate_loss": {
+      "write_acc_immediate": 0.4,
+      "hold_1000_noisy_acc": 0.4,
+      "min_write_modulus_phase_slip": 0.9653,
+      "per_case": {
+        "Q0_cmd+1->Q1": 0.0,
+        "Q0_cmd-1->Q-1": 0.0,
+        "Q1_cmd-1->Q0": 0.0,
+        "Q1_cmd+0->Q1": 1.0,
+        "Q0_cmd+0->Q0": 1.0
+      }
+    },
+    "josephson_weak_link": {
+      "write_acc_immediate": 0.4,
+      "hold_1000_noisy_acc": 0.4,
+      "min_write_modulus_phase_slip": 0.2668,
+      "per_case": {
+        "Q0_cmd+1->Q1": 0.0,
+        "Q0_cmd-1->Q-1": 0.0,
+        "Q1_cmd-1->Q0": 0.0,
+        "Q1_cmd+0->Q1": 1.0,
+        "Q0_cmd+0->Q0": 1.0
+      }
+    },
+    "wavefunction_mse_weak_link": {
+      "write_acc_immediate": 1.0,
+      "hold_1000_noisy_acc": 1.0,
+      "min_write_modulus_phase_slip": 0.1471,
+      "per_case": {
+        "Q0_cmd+1->Q1": 1.0,
+        "Q0_cmd-1->Q-1": 1.0,
+        "Q1_cmd-1->Q0": 1.0,
+        "Q1_cmd+0->Q1": 1.0,
+        "Q0_cmd+0->Q0": 1.0
+      }
+    },
+    "squid_point_junction": {
+      "write_acc_immediate": 0.4,
+      "hold_1000_noisy_acc": 0.4,
+      "min_write_modulus_phase_slip": 0.0141,
+      "per_case": {
+        "Q0_cmd+1->Q1": 0.0,
+        "Q0_cmd-1->Q-1": 0.0,
+        "Q1_cmd-1->Q0": 0.0,
+        "Q1_cmd+0->Q1": 1.0,
+        "Q0_cmd+0->Q0": 1.0
+      }
+    }
+  }
+}

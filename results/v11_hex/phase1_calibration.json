@@ -1,0 +1,11 @@
+{
+  "L": 9,
+  "ms": 50.0,
+  "vanilla_empty_sims": 19091.2,
+  "vanilla_mid_sims": 20038.4,
+  "savebridge_empty_sims": 10905.6,
+  "savebridge_mid_sims": 11520.0,
+  "sb_vs_vanilla_wins": 83,
+  "sb_vs_vanilla_games": 100,
+  "sb_vs_vanilla_wr": 0.83
+}

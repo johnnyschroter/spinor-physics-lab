@@ -1,0 +1,616 @@
+{
+  "winner": "V4_4_BipolarCrossbar",
+  "winner_params": 2411,
+  "winner_kw": {
+    "waveguide_mode": "gmr_signed",
+    "crossbar_mode": "bipolar",
+    "damp_mode": "fixed",
+    "use_live_amp": false,
+    "C": 22
+  },
+  "K_val": 5,
+  "e10a_svd": {
+    "pareto": [
+      {
+        "rank": 1,
+        "params": 549,
+        "zero_shot_6x6_K5_mse": 0.3697,
+        "ft_sec": 46.1,
+        "val_mse": 0.0721,
+        "test6_mse": 0.0703,
+        "test6_K20_mse": 0.323,
+        "test6_sign": 0.8934,
+        "test6_top1": 0.4538,
+        "test8_best_K": 6,
+        "test8_mse": 0.0881,
+        "test8_sign": 0.8586,
+        "test8_top1": 0.3267,
+        "gate6_PASS": true,
+        "gate6_dE12": -19.513
+      },
+      {
+        "rank": 2,
+        "params": 766,
+        "zero_shot_6x6_K5_mse": 0.3402,
+        "ft_sec": 45.1,
+        "val_mse": 0.0599,
+        "test6_mse": 0.0605,
+        "test6_K20_mse": 0.2057,
+        "test6_sign": 0.9032,
+        "test6_top1": 0.5172,
+        "test8_best_K": 4,
+        "test8_mse": 0.0942,
+        "test8_sign": 0.8108,
+        "test8_top1": 0.3722,
+        "gate6_PASS": true,
+        "gate6_dE12": -23.977
+      },
+      {
+        "rank": 3,
+        "params": 983,
+        "zero_shot_6x6_K5_mse": 0.1549,
+        "ft_sec": 44.5,
+        "val_mse": 0.0574,
+        "test6_mse": 0.0582,
+        "test6_K20_mse": 0.1832,
+        "test6_sign": 0.9052,
+        "test6_top1": 0.5158,
+        "test8_best_K": 3,
+        "test8_mse": 0.0854,
+        "test8_sign": 0.8208,
+        "test8_top1": 0.3635,
+        "gate6_PASS": true,
+        "gate6_dE12": -14.385
+      },
+      {
+        "rank": 4,
+        "params": 1200,
+        "zero_shot_6x6_K5_mse": 0.1447,
+        "ft_sec": 44.8,
+        "val_mse": 0.0542,
+        "test6_mse": 0.0544,
+        "test6_K20_mse": 0.2027,
+        "test6_sign": 0.9061,
+        "test6_top1": 0.5284,
+        "test8_best_K": 3,
+        "test8_mse": 0.0741,
+        "test8_sign": 0.8807,
+        "test8_top1": 0.3876,
+        "gate6_PASS": true,
+        "gate6_dE12": -17.962
+      },
+      {
+        "rank": 6,
+        "params": 1634,
+        "zero_shot_6x6_K5_mse": 0.0887,
+        "ft_sec": 45.4,
+        "val_mse": 0.0521,
+        "test6_mse": 0.0515,
+        "test6_K20_mse": 0.1956,
+        "test6_sign": 0.9129,
+        "test6_top1": 0.5374,
+        "test8_best_K": 3,
+        "test8_mse": 0.0749,
+        "test8_sign": 0.8661,
+        "test8_top1": 0.3963,
+        "gate6_PASS": true,
+        "gate6_dE12": -20.688
+      },
+      {
+        "rank": 8,
+        "params": 1988,
+        "zero_shot_6x6_K5_mse": 0.0741,
+        "ft_sec": 44.6,
+        "val_mse": 0.0527,
+        "test6_mse": 0.0513,
+        "test6_K20_mse": 0.1713,
+        "test6_sign": 0.9122,
+        "test6_top1": 0.5332,
+        "test8_best_K": 3,
+        "test8_mse": 0.0764,
+        "test8_sign": 0.8475,
+        "test8_top1": 0.4019,
+        "gate6_PASS": true,
+        "gate6_dE12": -20.371
+      }
+    ],
+    "best_sub1k": {
+      "rank": 3,
+      "params": 983,
+      "zero_shot_6x6_K5_mse": 0.1549,
+      "ft_sec": 44.5,
+      "val_mse": 0.0574,
+      "test6_mse": 0.0582,
+      "test6_K20_mse": 0.1832,
+      "test6_sign": 0.9052,
+      "test6_top1": 0.5158,
+      "test8_best_K": 3,
+      "test8_mse": 0.0854,
+      "test8_sign": 0.8208,
+      "test8_top1": 0.3635,
+      "gate6_PASS": true,
+      "gate6_dE12": -14.385
+    },
+    "sub1k_matches_vs_B0_32k": [
+      {
+        "L": 6,
+        "hero": "SVD_r3_983p_0ply",
+        "opponent": "B0_32k_0ply",
+        "games": 100,
+        "W": 52,
+        "D": 5,
+        "L_cnt": 43,
+        "win_rate": 0.545,
+        "ci95": [
+          0.4475,
+          0.6391
+        ],
+        "avg_disc_diff": 2.31,
+        "sec": 50.88
+      },
+      {
+        "L": 6,
+        "hero": "SVD_r3_983p_1ply",
+        "opponent": "B0_32k_1ply",
+        "games": 100,
+        "W": 69,
+        "D": 2,
+        "L_cnt": 29,
+        "win_rate": 0.7,
+        "ci95": [
+          0.6042,
+          0.7811
+        ],
+        "avg_disc_diff": 9.98,
+        "sec": 61.11
+      }
+    ]
+  },
+  "e10b_sleep_wake": {
+    "selective": {
+      "method": "SleepWake_selective",
+      "params": 1628,
+      "val_K5_mse": 0.0588,
+      "test6_mse": 0.0577,
+      "test6_K20_mse": 0.1566,
+      "test6_sign": 0.9057,
+      "test6_top1": 0.5099,
+      "test8_best_K": 2,
+      "test8_mse": 0.0857,
+      "test8_sign": 0.8556,
+      "test8_top1": 0.3943,
+      "total_sec": 139.7,
+      "splits": [
+        {
+          "stage": 1,
+          "C_from": 6,
+          "C_to": 11,
+          "conflict_mean": 0.2765,
+          "conflict_chosen_mean": 0.2997,
+          "mitosis_val_diff": 2e-05,
+          "mitosis_logit_diff": 0.000297
+        },
+        {
+          "stage": 2,
+          "C_from": 11,
+          "C_to": 16,
+          "conflict_mean": 0.3225,
+          "conflict_chosen_mean": 0.4647,
+          "mitosis_val_diff": 4.1e-05,
+          "mitosis_logit_diff": 0.001062
+        }
+      ]
+    },
+    "random": {
+      "method": "SleepWake_random",
+      "params": 1628,
+      "val_K5_mse": 0.0593,
+      "test6_mse": 0.0586,
+      "test6_K20_mse": 0.1566,
+      "test6_sign": 0.9041,
+      "test6_top1": 0.5096,
+      "test8_best_K": 3,
+      "test8_mse": 0.0853,
+      "test8_sign": 0.844,
+      "test8_top1": 0.3932,
+      "total_sec": 140.3,
+      "splits": [
+        {
+          "stage": 1,
+          "C_from": 6,
+          "C_to": 11,
+          "conflict_mean": 0.307,
+          "conflict_chosen_mean": 0.3321,
+          "mitosis_val_diff": 2.4e-05,
+          "mitosis_logit_diff": 0.000176
+        },
+        {
+          "stage": 2,
+          "C_from": 11,
+          "C_to": 16,
+          "conflict_mean": 0.326,
+          "conflict_chosen_mean": 0.3399,
+          "mitosis_val_diff": 4.2e-05,
+          "mitosis_logit_diff": 0.001047
+        }
+      ]
+    },
+    "static_ep24": {
+      "method": "Static_C16_FLOPmatched_ep24",
+      "params": 1628,
+      "val_K5_mse": 0.0576,
+      "test6_mse": 0.0548,
+      "test6_K20_mse": 0.1662,
+      "test6_sign": 0.905,
+      "test6_top1": 0.5341,
+      "test8_best_K": 6,
+      "test8_mse": 0.0803,
+      "test8_sign": 0.8515,
+      "test8_top1": 0.3856,
+      "total_sec": 90.1
+    },
+    "static_ep35": {
+      "method": "Static_C16_Epochmatched_ep35",
+      "params": 1628,
+      "val_K5_mse": 0.0562,
+      "test6_mse": 0.0541,
+      "test6_K20_mse": 0.1501,
+      "test6_sign": 0.909,
+      "test6_top1": 0.541,
+      "test8_best_K": 4,
+      "test8_mse": 0.0822,
+      "test8_sign": 0.8435,
+      "test8_top1": 0.381,
+      "total_sec": 131.4
+    }
+  },
+  "e10c_curriculum": {
+    "A_EasyToHard": {
+      "variant": "A_EasyToHard",
+      "total_steps": 1230,
+      "sec": 135.7,
+      "val_K5_mse": 0.0532,
+      "test6_mse": 0.0524,
+      "test6_K20_mse": 0.0525,
+      "test6_top1": 0.5515,
+      "stratified_6x6": {
+        "mse_all": 0.0524,
+        "mse_easy_gt05": 0.0454,
+        "mse_med": 0.055,
+        "mse_hard_lt02": 0.0719
+      },
+      "test8_best_K": 2,
+      "test8_mse": 0.0862,
+      "test8_sign": 0.7987,
+      "test8_top1": 0.385
+    },
+    "B_HardToAll": {
+      "variant": "B_HardToAll",
+      "total_steps": 1230,
+      "sec": 135.4,
+      "val_K5_mse": 0.0499,
+      "test6_mse": 0.0495,
+      "test6_K20_mse": 0.0584,
+      "test6_top1": 0.5412,
+      "stratified_6x6": {
+        "mse_all": 0.0495,
+        "mse_easy_gt05": 0.0446,
+        "mse_med": 0.0515,
+        "mse_hard_lt02": 0.0625
+      },
+      "test8_best_K": 3,
+      "test8_mse": 0.0753,
+      "test8_sign": 0.8556,
+      "test8_top1": 0.3702
+    },
+    "C_Uniform": {
+      "variant": "C_Uniform",
+      "total_steps": 1230,
+      "sec": 203.6,
+      "val_K5_mse": 0.0488,
+      "test6_mse": 0.0477,
+      "test6_K20_mse": 0.0582,
+      "test6_top1": 0.5462,
+      "stratified_6x6": {
+        "mse_all": 0.0477,
+        "mse_easy_gt05": 0.0419,
+        "mse_med": 0.0502,
+        "mse_hard_lt02": 0.0635
+      },
+      "test8_best_K": 4,
+      "test8_mse": 0.0719,
+      "test8_sign": 0.8888,
+      "test8_top1": 0.3825
+    }
+  },
+  "e10d_b6_matches": [
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "B0_32k_0ply",
+      "games": 200,
+      "W": 130,
+      "D": 5,
+      "L_cnt": 65,
+      "win_rate": 0.6625,
+      "ci95": [
+        0.5945,
+        0.7244
+      ],
+      "avg_disc_diff": 6.92,
+      "sec": 15.64
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 183,
+      "D": 3,
+      "L_cnt": 14,
+      "win_rate": 0.9225,
+      "ci95": [
+        0.877,
+        0.9521
+      ],
+      "avg_disc_diff": 21.45,
+      "sec": 13.2
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "GreedyDiscs",
+      "games": 200,
+      "W": 186,
+      "D": 1,
+      "L_cnt": 13,
+      "win_rate": 0.9325,
+      "ci95": [
+        0.889,
+        0.9597
+      ],
+      "avg_disc_diff": 18.45,
+      "sec": 14.2
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "AB_Depth1",
+      "games": 200,
+      "W": 122,
+      "D": 4,
+      "L_cnt": 74,
+      "win_rate": 0.62,
+      "ci95": [
+        0.5511,
+        0.6844
+      ],
+      "avg_disc_diff": 4.87,
+      "sec": 13.98
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "AB_Depth2",
+      "games": 200,
+      "W": 76,
+      "D": 8,
+      "L_cnt": 116,
+      "win_rate": 0.4,
+      "ci95": [
+        0.3346,
+        0.4692
+      ],
+      "avg_disc_diff": -5.68,
+      "sec": 16.33
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "B0_32k_1ply",
+      "games": 200,
+      "W": 132,
+      "D": 9,
+      "L_cnt": 59,
+      "win_rate": 0.6825,
+      "ci95": [
+        0.6151,
+        0.7431
+      ],
+      "avg_disc_diff": 9.03,
+      "sec": 25.9
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "AB_Depth1",
+      "games": 200,
+      "W": 135,
+      "D": 4,
+      "L_cnt": 61,
+      "win_rate": 0.685,
+      "ci95": [
+        0.6177,
+        0.7454
+      ],
+      "avg_disc_diff": 10.96,
+      "sec": 19.77
+    },
+    {
+      "L": 6,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "AB_Depth2",
+      "games": 200,
+      "W": 121,
+      "D": 4,
+      "L_cnt": 75,
+      "win_rate": 0.615,
+      "ci95": [
+        0.546,
+        0.6797
+      ],
+      "avg_disc_diff": 2.91,
+      "sec": 25.57
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 197,
+      "D": 0,
+      "L_cnt": 3,
+      "win_rate": 0.985,
+      "ci95": [
+        0.9568,
+        0.9949
+      ],
+      "avg_disc_diff": 31.61,
+      "sec": 33.9
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "GreedyDiscs",
+      "games": 200,
+      "W": 183,
+      "D": 1,
+      "L_cnt": 16,
+      "win_rate": 0.9175,
+      "ci95": [
+        0.8711,
+        0.9482
+      ],
+      "avg_disc_diff": 25.39,
+      "sec": 29.97
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "AB_Depth1",
+      "games": 200,
+      "W": 121,
+      "D": 10,
+      "L_cnt": 69,
+      "win_rate": 0.63,
+      "ci95": [
+        0.5612,
+        0.6939
+      ],
+      "avg_disc_diff": 7.78,
+      "sec": 34.31
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_0ply",
+      "opponent": "AB_Depth2",
+      "games": 200,
+      "W": 49,
+      "D": 0,
+      "L_cnt": 151,
+      "win_rate": 0.245,
+      "ci95": [
+        0.1906,
+        0.309
+      ],
+      "avg_disc_diff": -16.71,
+      "sec": 55.29
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "Random",
+      "games": 200,
+      "W": 199,
+      "D": 1,
+      "L_cnt": 0,
+      "win_rate": 0.9975,
+      "ci95": [
+        0.9765,
+        0.9997
+      ],
+      "avg_disc_diff": 39.46,
+      "sec": 98.56
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "GreedyDiscs",
+      "games": 200,
+      "W": 195,
+      "D": 0,
+      "L_cnt": 5,
+      "win_rate": 0.975,
+      "ci95": [
+        0.9428,
+        0.9893
+      ],
+      "avg_disc_diff": 40.08,
+      "sec": 92.7
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "AB_Depth1",
+      "games": 200,
+      "W": 173,
+      "D": 2,
+      "L_cnt": 25,
+      "win_rate": 0.87,
+      "ci95": [
+        0.8163,
+        0.9097
+      ],
+      "avg_disc_diff": 22.8,
+      "sec": 98.62
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_1ply",
+      "opponent": "AB_Depth2",
+      "games": 200,
+      "W": 81,
+      "D": 3,
+      "L_cnt": 116,
+      "win_rate": 0.4125,
+      "ci95": [
+        0.3465,
+        0.4817
+      ],
+      "avg_disc_diff": -6.83,
+      "sec": 93.83
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_2ply",
+      "opponent": "AB_Depth2",
+      "games": 200,
+      "W": 154,
+      "D": 3,
+      "L_cnt": 43,
+      "win_rate": 0.7775,
+      "ci95": [
+        0.7149,
+        0.8296
+      ],
+      "avg_disc_diff": 17.57,
+      "sec": 584.29
+    },
+    {
+      "L": 8,
+      "hero": "V4_4_BipolarCrossbar_2ply",
+      "opponent": "AB_Depth3",
+      "games": 200,
+      "W": 113,
+      "D": 2,
+      "L_cnt": 85,
+      "win_rate": 0.57,
+      "ci95": [
+        0.5007,
+        0.6367
+      ],
+      "avg_disc_diff": 5.46,
+      "sec": 676.88
+    }
+  ]
+}
