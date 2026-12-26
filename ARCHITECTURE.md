@@ -4,7 +4,7 @@ This document specifies the exact equations implemented in our two verified pure
 1. **The `v14-LM` 1D Covariant `SU(2)` Sequence Engine** (`lab/core/su2_waveguide_v14.py`, `lab/core/optim_mp2s.py`) — pure-real internal `(re, im)` algebra (zero `torch.complex` in hot kernels, 100% TorchInductor-fusable, `< 1e-14` bit-exact in `float64`).
 2. **The `v12 / v12.5` 2D Spinor–Pond Hex PDE Engine** (`lab/core/hex_v12_pure.py`, `lab/core/hex_wall_battery.py`, `native/hex9_v12_w8a8.cpp`).
 
-Every operator below satisfies the `1e-12` `float64` Constitutional Firewall verified by `python verify.py`.
+Every operator below satisfies the `1e-12` `float64` Constitutional Firewall verified by `python verify.py`. Theoretical lineage — including the complex demodulated wave envelope, London/Meissner screening, norm-locked spinor dynamics, bra–ket holographic memory, and the `MP-2S + WSD` optimizer — builds directly on **Korobochka** (`@cirnosad`), archived in [`references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf`](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf) ([DOI: 10.5281/zenodo.18109461](https://doi.org/10.5281/zenodo.18109461)) and [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4).
 
 ---
 

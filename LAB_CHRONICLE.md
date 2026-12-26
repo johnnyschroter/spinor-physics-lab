@@ -1,6 +1,8 @@
 # Complete Chronological Research Chronicle (`Protocol v1 → v14` + `v15` Slot)
 
 > **100% Receipt-Backed Policy:** Every metric below was read programmatically from the verified JSON logs in [`./results/`](./results/). Prior anchors, regressions, null results, post-gate caveats, and audit-caught bugs are preserved verbatim alongside every breakthrough.
+>
+> **Theoretical Lineage & Credit:** This entire experimental sequence (`v1 → v14`) builds directly on the foundational physics and spinor-computing insights of **Korobochka (`@cirnosad`)** — see his archived paper [`references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf`](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf) ([DOI: 10.5281/zenodo.18109461](https://doi.org/10.5281/zenodo.18109461)), [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4), and [`references/README.md`](./references/README.md).
 
 ---
 

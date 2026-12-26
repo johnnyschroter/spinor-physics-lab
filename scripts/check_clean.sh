@@ -74,6 +74,7 @@ scan_pattern "Cloud / RunPod IDs" '(runpod|apfjafhlf9i48g|zm3b2t2wtkdkil|root@[0
 IP_HITS="$(grep -rnEI \
   --exclude-dir='.git' \
   --exclude='*.png' \
+  --exclude='*.pdf' \
   --exclude='check_clean.sh' \
   '(^|[^0-9.])((25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])([^0-9.]|$)' . \
   | grep -vE '127\.0\.0\.1|0\.0\.0\.0' || true)"

@@ -10,11 +10,15 @@
 
 ---
 
-## Why This Lab Exists & How It Runs
+## Why This Lab Exists, Credit & How It Runs
 
 This project started from a simple scientific curiosity: *if you throw away standard deep-learning building blocks and write down an honest physical system—exact symmetries, one variational energy functional, gyroscopic precession, continuous wave media, and discrete energy conservation—what can gradient descent discover when it is only allowed to tune the physical constants?*
 
-To explore that question rapidly without sacrificing mathematical cleanness, the lab runs as a tightly controlled **multi-agent research workflow** with hard verification gates:
+### Foundational Credit — Korobochka (`@cirnosad`)
+**All of the research in this repository is directly inspired by and built upon the foundational physics and computing insights of [Korobochka (`@cirnosad`)](https://cirno.substack.com)** — including his open-access physics paper, ***Relativistic Soliton Mechanics*** ([DOI: 10.5281/zenodo.18109461](https://doi.org/10.5281/zenodo.18109461), archived locally in [`references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf`](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf)), and his native-$S^2$ spinor engineering and `MP-2S + WSD` optimizer in [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4). Specifically, his insights on norm-locked spinor dynamics, continuous-medium wave fields (London/Meissner screening & complex demodulated envelopes), the bra–ket holographic Bragg equality, the `hex9_p5_v2` `9×9` Hex equal-clock yardstick, and `MP-2S` optimization directly guided Protocols `v1 → v14` (full attribution and BibTeX in [`references/README.md`](./references/README.md)).
+
+### Controlled Multi-Agent Research Workflow
+To explore these physics ideas rapidly without sacrificing mathematical cleanness, the lab runs as a tightly controlled **multi-agent research workflow** with hard verification gates:
 - **Physics First, Gradient Descent Second:** Every operator is derived from variational calculus and symmetry groups ($D_4$, $C_2$, $Z_2$, $SU(2)$, $SO(5)$, $SL(2,\mathbb{C})$), then checked against finite differences and sequential references to `< 1e-12` in `float64` before and after training.
 - **Controlled Agent Swarm Engineering:** Distinct autonomous agents handle parallel lanes—derivation, GPU sweep orchestration, hostile `float64` counterexample auditing, and read-only archival publishing—separated by strict workspace isolation and automated hygiene checks (`scripts/check_clean.sh`).
 - **Radical Honesty Over Hype:** Independent audits caught real bugs (`.detach()` zero-gradient errors, Blelloch ordering mistakes, Bragg bisector traps) and clean 3-seed falsifications (static-dataset WFR mitosis). All **18 falsifications and caught bugs** are published in full inside [`LAB_CHRONICLE.md`](./LAB_CHRONICLE.md).
@@ -83,6 +87,7 @@ Every number below is read directly from the verified JSON files committed in [`
 | [`native/`](./native/) | Native C++20 SIMD inference & PUCT-MCTS engines (`hex9_rave_lib.cpp`, `hex9_spinor_mcts.cpp`, `hex9_v12_w8a8.cpp`). |
 | [`experiments/`](./experiments/) | Reproducible experiment runners for `v8.5 → v14-LM`. |
 | [`results/`](./results/) | 46 curated verified summary JSON receipts + all 19 publication figures (`results/figures/fig1..fig18`). |
+| [`references/`](./references/) | Archived foundational physics paper — Korobochka's [*Relativistic Soliton Mechanics*](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf) (`DOI: 10.5281/zenodo.18109461`) & attribution notes ([`references/README.md`](./references/README.md)). |
 | [`RELEASE_MANIFEST.md`](./RELEASE_MANIFEST.md) & [`SHA256SUMS.txt`](./SHA256SUMS.txt) | Full SHA-256 manifest (`207` artifacts, `286.20 MiB`) for checkpoints and datasets distributed via GitHub Releases. |
 | [`scripts/check_clean.sh`](./scripts/check_clean.sh) | Pre-push hygiene gate blocking local paths, cloud IDs/IPs, secrets, forbidden artifacts, and files `> 5 MiB`. |
 
