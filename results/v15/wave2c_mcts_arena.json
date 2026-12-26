@@ -1,0 +1,408 @@
+{
+  "benchmarks": [
+    {
+      "model": "checkpoints/v15/bins/v15_arma.bin",
+      "L": 9,
+      "K": 12,
+      "boards_per_sec_1t": 255.7,
+      "us_per_board_1t": 3910.4,
+      "sink": -4.63
+    },
+    {
+      "model": "checkpoints/v15/bins/v15_arma.bin",
+      "L": 9,
+      "K": 3,
+      "boards_per_sec_1t": 592.6,
+      "us_per_board_1t": 1687.6,
+      "sink": 65.63
+    },
+    {
+      "model": "checkpoints/v15/bins/v15_armb.bin",
+      "L": 9,
+      "K": 12,
+      "boards_per_sec_1t": 255.5,
+      "us_per_board_1t": 3914.2,
+      "sink": -6.78
+    },
+    {
+      "model": "checkpoints/v15/bins/v15_armb.bin",
+      "L": 9,
+      "K": 3,
+      "boards_per_sec_1t": 598.2,
+      "us_per_board_1t": 1671.8,
+      "sink": 127.87
+    }
+  ],
+  "matches": {
+    "ArmA_WT_vs_VanillaRAVE": {
+      "5": {
+        "hero": "checkpoints/v15/bins/v15_arma.bin",
+        "opp": "Vanilla-RAVE",
+        "L": 9,
+        "ms": 5.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 107,
+        "L_cnt": 93,
+        "games": 200,
+        "win_rate": 0.535,
+        "ci95": [
+          0.4659,
+          0.6028
+        ],
+        "avg_hero_sims": 1.0,
+        "avg_opp_sims": 2578.8,
+        "avg_hero_ms": 4.7,
+        "max_hero_ms": 8.86,
+        "sec": 0.7
+      },
+      "20": {
+        "hero": "checkpoints/v15/bins/v15_arma.bin",
+        "opp": "Vanilla-RAVE",
+        "L": 9,
+        "ms": 20.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 79,
+        "L_cnt": 121,
+        "games": 200,
+        "win_rate": 0.395,
+        "ci95": [
+          0.3298,
+          0.4641
+        ],
+        "avg_hero_sims": 7.5,
+        "avg_opp_sims": 8640.0,
+        "avg_hero_ms": 18.23,
+        "max_hero_ms": 21.04,
+        "sec": 3.0
+      },
+      "50": {
+        "hero": "checkpoints/v15/bins/v15_arma.bin",
+        "opp": "Vanilla-RAVE",
+        "L": 9,
+        "ms": 50.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 67,
+        "L_cnt": 133,
+        "games": 200,
+        "win_rate": 0.335,
+        "ci95": [
+          0.2732,
+          0.403
+        ],
+        "avg_hero_sims": 23.8,
+        "avg_opp_sims": 19865.4,
+        "avg_hero_ms": 47.61,
+        "max_hero_ms": 51.01,
+        "sec": 7.2
+      }
+    },
+    "ArmA_WT_vs_SaveBridge": {
+      "5": {
+        "hero": "checkpoints/v15/bins/v15_arma.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 5.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 70,
+        "L_cnt": 130,
+        "games": 200,
+        "win_rate": 0.35,
+        "ci95": [
+          0.2873,
+          0.4184
+        ],
+        "avg_hero_sims": 1.0,
+        "avg_opp_sims": 1395.7,
+        "avg_hero_ms": 4.96,
+        "max_hero_ms": 14.04,
+        "sec": 0.8
+      },
+      "20": {
+        "hero": "checkpoints/v15/bins/v15_arma.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 20.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 22,
+        "L_cnt": 178,
+        "games": 200,
+        "win_rate": 0.11,
+        "ci95": [
+          0.0738,
+          0.1609
+        ],
+        "avg_hero_sims": 7.8,
+        "avg_opp_sims": 4847.1,
+        "avg_hero_ms": 18.9,
+        "max_hero_ms": 21.41,
+        "sec": 3.2
+      },
+      "50": {
+        "hero": "checkpoints/v15/bins/v15_arma.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 50.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 10,
+        "L_cnt": 190,
+        "games": 200,
+        "win_rate": 0.05,
+        "ci95": [
+          0.0274,
+          0.0896
+        ],
+        "avg_hero_sims": 24.0,
+        "avg_opp_sims": 11131.9,
+        "avg_hero_ms": 48.92,
+        "max_hero_ms": 51.98,
+        "sec": 7.9
+      }
+    },
+    "ArmB_WT_vs_VanillaRAVE": {
+      "5": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "Vanilla-RAVE",
+        "L": 9,
+        "ms": 5.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 108,
+        "L_cnt": 92,
+        "games": 200,
+        "win_rate": 0.54,
+        "ci95": [
+          0.4708,
+          0.6077
+        ],
+        "avg_hero_sims": 1.0,
+        "avg_opp_sims": 2590.8,
+        "avg_hero_ms": 5.23,
+        "max_hero_ms": 17.96,
+        "sec": 0.8
+      },
+      "20": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "Vanilla-RAVE",
+        "L": 9,
+        "ms": 20.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 92,
+        "L_cnt": 108,
+        "games": 200,
+        "win_rate": 0.46,
+        "ci95": [
+          0.3923,
+          0.5292
+        ],
+        "avg_hero_sims": 7.3,
+        "avg_opp_sims": 8802.7,
+        "avg_hero_ms": 17.94,
+        "max_hero_ms": 21.7,
+        "sec": 2.9
+      },
+      "50": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "Vanilla-RAVE",
+        "L": 9,
+        "ms": 50.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 77,
+        "L_cnt": 123,
+        "games": 200,
+        "win_rate": 0.385,
+        "ci95": [
+          0.3203,
+          0.454
+        ],
+        "avg_hero_sims": 23.5,
+        "avg_opp_sims": 19927.7,
+        "avg_hero_ms": 47.17,
+        "max_hero_ms": 51.04,
+        "sec": 7.7
+      }
+    },
+    "ArmB_WT_vs_SaveBridge": {
+      "5": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 5.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 77,
+        "L_cnt": 123,
+        "games": 200,
+        "win_rate": 0.385,
+        "ci95": [
+          0.3203,
+          0.454
+        ],
+        "avg_hero_sims": 1.0,
+        "avg_opp_sims": 1395.9,
+        "avg_hero_ms": 5.54,
+        "max_hero_ms": 17.11,
+        "sec": 0.9
+      },
+      "20": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 20.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 30,
+        "L_cnt": 170,
+        "games": 200,
+        "win_rate": 0.15,
+        "ci95": [
+          0.1071,
+          0.2061
+        ],
+        "avg_hero_sims": 7.5,
+        "avg_opp_sims": 4861.0,
+        "avg_hero_ms": 18.47,
+        "max_hero_ms": 21.75,
+        "sec": 3.4
+      },
+      "50": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 50.0,
+        "wt": 1,
+        "s0": 1,
+        "W": 13,
+        "L_cnt": 187,
+        "games": 200,
+        "win_rate": 0.065,
+        "ci95": [
+          0.0384,
+          0.108
+        ],
+        "avg_hero_sims": 23.9,
+        "avg_opp_sims": 11246.4,
+        "avg_hero_ms": 48.7,
+        "max_hero_ms": 50.84,
+        "sec": 8.3
+      }
+    },
+    "ArmB_Cold_vs_SaveBridge": {
+      "5": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 5.0,
+        "wt": 0,
+        "s0": 0,
+        "W": 75,
+        "L_cnt": 125,
+        "games": 200,
+        "win_rate": 0.375,
+        "ci95": [
+          0.3109,
+          0.4439
+        ],
+        "avg_hero_sims": 1.0,
+        "avg_opp_sims": 1391.6,
+        "avg_hero_ms": 5.53,
+        "max_hero_ms": 15.01,
+        "sec": 0.9
+      },
+      "20": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 20.0,
+        "wt": 0,
+        "s0": 0,
+        "W": 33,
+        "L_cnt": 167,
+        "games": 200,
+        "win_rate": 0.165,
+        "ci95": [
+          0.12,
+          0.2227
+        ],
+        "avg_hero_sims": 3.4,
+        "avg_opp_sims": 4897.2,
+        "avg_hero_ms": 16.63,
+        "max_hero_ms": 21.28,
+        "sec": 3.2
+      },
+      "50": {
+        "hero": "checkpoints/v15/bins/v15_armb.bin",
+        "opp": "SaveBridge-RAVE",
+        "L": 9,
+        "ms": 50.0,
+        "wt": 0,
+        "s0": 0,
+        "W": 22,
+        "L_cnt": 178,
+        "games": 200,
+        "win_rate": 0.11,
+        "ci95": [
+          0.0738,
+          0.1609
+        ],
+        "avg_hero_sims": 10.5,
+        "avg_opp_sims": 11580.4,
+        "avg_hero_ms": 47.42,
+        "max_hero_ms": 52.16,
+        "sec": 8.7
+      }
+    }
+  },
+  "zs_11x11": {
+    "ArmB_WT_L11_20ms_vs_VanillaRAVE": {
+      "hero": "checkpoints/v15/bins/v15_armb.bin",
+      "opp": "Vanilla-RAVE",
+      "L": 11,
+      "ms": 20.0,
+      "wt": 1,
+      "s0": 1,
+      "W": 33,
+      "L_cnt": 67,
+      "games": 100,
+      "win_rate": 0.33,
+      "ci95": [
+        0.2456,
+        0.4269
+      ],
+      "avg_hero_sims": 3.7,
+      "avg_opp_sims": 5682.9,
+      "avg_hero_ms": 18.02,
+      "max_hero_ms": 21.31,
+      "sec": 2.2
+    },
+    "ArmB_WT_L11_20ms_vs_SaveBridge": {
+      "hero": "checkpoints/v15/bins/v15_armb.bin",
+      "opp": "SaveBridge-RAVE",
+      "L": 11,
+      "ms": 20.0,
+      "wt": 1,
+      "s0": 1,
+      "W": 18,
+      "L_cnt": 82,
+      "games": 100,
+      "win_rate": 0.18,
+      "ci95": [
+        0.117,
+        0.2667
+      ],
+      "avg_hero_sims": 3.6,
+      "avg_opp_sims": 3258.2,
+      "avg_hero_ms": 18.3,
+      "max_hero_ms": 24.68,
+      "sec": 2.4
+    }
+  },
+  "total_games": 3200
+}

@@ -69,7 +69,7 @@ scan_pattern "Absolute local paths" '(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-
 
 # 4. Block cloud pod IDs, RunPod references, and raw IPv4 host addresses
 echo "[4/5] Scanning for cloud pod IDs, RunPod references, or raw IPs..."
-scan_pattern "Cloud / RunPod IDs" '(runpod|apfjafhlf9i48g|zm3b2t2wtkdkil|root@[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)'
+scan_pattern "Cloud / RunPod IDs" '(runpod|apfjafhlf9i48g|zm3b2t2wtkdkil|43j2ikykj04jof|root@[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)'
 # Check IPv4 addresses (excluding common localhost/0.0.0.0)
 IP_HITS="$(grep -rnEI \
   --exclude-dir='.git' \

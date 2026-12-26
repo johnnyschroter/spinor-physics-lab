@@ -1,8 +1,8 @@
 # Mathematical Architecture Specification (`ARCHITECTURE.md`)
 
-This document specifies the exact equations implemented in our two verified pure-physics engines:
-1. **The `v14-LM` 1D Covariant `SU(2)` Sequence Engine** (`lab/core/su2_waveguide_v14.py`, `lab/core/optim_mp2s.py`) — pure-real internal `(re, im)` algebra (zero `torch.complex` in hot kernels, 100% TorchInductor-fusable, `< 1e-14` bit-exact in `float64`).
-2. **The `v12 / v12.5` 2D Spinor–Pond Hex PDE Engine** (`lab/core/hex_v12_pure.py`, `lab/core/hex_wall_battery.py`, `native/hex9_v12_w8a8.cpp`).
+This document specifies the exact equations implemented across our verified pure-physics engines:
+1. **The `v14-LM` & `v15` 1D Covariant `SU(2)` Sequence Engines** (`lab/core/su2_waveguide_v14.py`, `lab/core/su2_unified_v15.py`, `lab/core/optim_mp2s.py`, `lab/core/optim_mp2s_v15.py`) — pure-real internal `(re, im)` algebra (zero `torch.complex` in hot kernels, 100% TorchInductor-fusable, `< 1e-14` bit-exact in `float64`).
+2. **The `v12 / v12.5` 2D Spinor–Pond Hex PDE Engine & `v15` `8`-Löwdin V-Cycle Symplectic `S³` Engine** (`lab/core/hex_v12_pure.py`, `lab/core/hex_wall_battery.py`, `lab/core/hex_vcycle_s3_v15.py`, `native/hex9_v12_w8a8.cpp`, `native/hex9_v15_worldtube_mcts.cpp`).
 
 Every operator below satisfies the `1e-12` `float64` Constitutional Firewall verified by `python verify.py`. Theoretical lineage — including the complex demodulated wave envelope, London/Meissner screening, norm-locked spinor dynamics, bra–ket holographic memory, and the `MP-2S + WSD` optimizer — builds directly on **Korobochka** (`@cirnosad`), archived in [`references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf`](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf) ([DOI: 10.5281/zenodo.18109461](https://doi.org/10.5281/zenodo.18109461)) and [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4).
 
@@ -124,3 +124,30 @@ $$E_{\text{tot}}[\mathbf{m}, \Psi, b] = E_{\text{in}} + E_{\text{wb}} + E_{\text
 - **Rung-5 State-Dependent Living Glia (`use_living_glia=True`):** Local damping $\alpha_a(x, t) > 0$ and precession $\gamma_a(x, t)$ adapt smoothly to local spin coherence $\Phi_{\text{coh}}(x) = \|\bar{\mathbf{m}}(x)\|^2$ and glial intensity $I_{\text{glia}}(x)$, evaluated strictly at $\mathbf{m}_{\text{mid}}$ to preserve exact Lyapunov descent.
 - **Two-Scale Micro / Macro (`HexReciprocalMicroMacroV12`):** Supports both parameter-matched `OneWay_NoDetach` (Micro relaxes $K$ ticks, feeds Macro with full end-to-end autograd, zero Macro$\to$Micro physical force) and `Reciprocal_MM` (joint alternating block descent on $E_{\text{joint}} = E_1 + E_2 + E_{12}$).
 - **Native C++20 True `W8A8 → INT32` SIMD (`native/hex9_v12_w8a8.cpp`):** Exports compact `2.4–32 KiB` quantized physics binaries integrated with a single-tree PUCT-MCTS engine (`1.05×–1.13×` verified INT8 speedup over FP32 under strict equal-clock budgets).
+
+---
+
+## Part III — Protocol `v15` Architectural Additions (`SU2UnifiedModelV15` & `HexVCycleS3StageV15`)
+
+### 1. Unified `SU(2)` Sequence Engine (`lab/core/su2_unified_v15.py`)
+Building on `v14-LM`, `SU2UnifiedModelV15` introduces five pure-physics upgrades while preserving `100%` global `SU(2)` covariance and `0/500` post-training Lyapunov stability:
+1. **4-Tap Full-$C$ / Interleaved Covariant Superposition + Passive `SL(2,ℂ)` Waveguide (`Waveguide4TapSL2CV15`):** Extends `v14`'s 3-tap shift to lags $\{0, 1, 2, 3\}$ with interleaved channel visibility across $C_{\text{pub}}$ so every public channel sees all four local lags at matched $2C^2$ parameter count.
+2. **`v15-SeedCrystal` `16×16` Fermionic Exclusive Memory `(M_f, G_f)` & Born Silence Firewall:**
+   Paired alongside $(H-1)$ chunked-WY bosonic/reflection heads, one compact $16\times 16$ fermionic head enforces two-sided Pauli projection with optional `SU(2)`-commuting holonomy $U_{\text{hol}}$ (solved in $O(\log T)$ parallel depth via two-sided Blelloch scan, `5.80e-16` parity):
+   $$P_v = I - b\,|v\rangle\langle v|, \quad P_k = I - b\,|k\rangle\langle k|, \qquad M_t^{(f)} = P_v M_{t-1}^{(f)} P_k + b\,|v\rangle\langle k|, \qquad G_t^{(f)} = P_k G_{t-1}^{(f)} P_k + b\,|k\rangle\langle k|$$
+   Readout applies the Born Silence Firewall $g_{\text{sil}}(q) = (\langle q \mid G_{t-1}^{(f)} \mid q\rangle)^2 \in [0, 1]$ (`4.17e-32` on orthogonal unknowns, `1.000` on written keys!) and covariant relativistic field saturation $\tilde{\Phi} = \Phi / \sqrt{1 + \|\Phi\|_2^2 / 4}$ (`100×` echo drift `1.000`, stale reversal ghost `1.55e-16`).
+3. **Zero-Gap 2-Level Causal Temporal RG (`W_0 = 16, B = 1` + `W_1 = 16, B = 4` + Nyquist $\Pi_4$) & Flat `W = 32` Control:**
+   Pairs fine $B = 1$ Kerr interference with coarse $B = 4$ block-pooled Kerr filtered by an exact FFT Nyquist low-pass projector $\Pi_4$ (`|ω| < π/6`, UV residual `4.97e-16`). *Empirical finding (`Wave 1B`):* flat `W = 32` (`V15B_FlatW32`, `1.8890 bpb`) matched or beat the 2-level RG + Compton stack on 3-epoch `WikiText-2`.
+4. **Dynamical Compton Moving Bragg Grating & `656 B` `SO(5) × SU(2)` Gauge-Transport Fiber:**
+   Adds a causal $O(\log T)$ scalar Blelloch moving Bragg grating (`E_Compton`, Wirtinger parity `4.44e-16`) plus an optional `656 B` `SO(5) × SU(2)` fiber enabling `99.80%` `S_5` (`L=128`) inside the unified `24.39 KiB` engine.
+5. **Continual Growth & Consolidation (`LawBSU2RotorV15` & Monotone `S³` Bessel `I_2/I_1`):**
+   - **Law-B Multiplicative `SU(2)` Rotor:** Composes a frozen parent spinor $\psi_p$ with a newborn child spinor $\psi_c$ via $\psi_{\text{out}} = \exp(g_{\text{rot}}\,[\psi_c \psi_p^\dagger - \psi_p \psi_c^\dagger])\psi_p$ initialized at $g_{\text{rot}} = 0$ — guaranteeing **literally `0.0` birth shock**, exact `SU(2)` covariance (`3.33e-16`), and **`+0.00 pp` continual forgetting**.
+   - **Overflow-Free Monotone `S³` Bessel Ratio $A_4(\kappa) = I_2(\kappa)/I_1(\kappa)$:** Exact degree-7 Taylor series for $\kappa < 10^{-2}$ spliced smoothly to scaled Bessel identity `i0e/i1e - 2/κ` for $\kappa \ge 10^{-2}$ (`0` `NaN`s at $\kappa = 0$, ODE autograd parity `2.50e-16`).
+
+### 2. Sync-Free Batched Complex-Hermitian `MP-2S` + High-`κ` Hermitian `eigh` Guard (`lab/core/optim_mp2s_v15.py`)
+Eliminates `v14`'s per-step host `.item()` synchronizations by grouping equal-shape `(is_complex, m, n)` slots into contiguous 3D `torch.bmm` tensors (`U(1)` equivariance `3.04e-17`, batch-vs-slot parity `9.77e-15`). To prevent coupled Newton–Schulz divergence on stiff `refresh_every = 10` covariances ($\kappa > 2000$), `update_p4_two_stage_ns_batch` enforces the analytic Frobenius bound $\|P_4\|_F \le 4\sqrt{d}$ (since $\lambda_{\min}(\hat{H}) \ge 0.05 \implies \|H^{-1/4}\|_2 \le 2.115$) and automatically falls back to exact `U(1)`-equivariant Hermitian `torch.linalg.eigh` whenever triggered (`1.20e-13` relative error at $\kappa = 2\times 10^4$, yielding **`0 / 4,050` warnings** on `V15B_FlatW32`).
+
+### 3. `v15` Turn-Free `8`-Löwdin V-Cycle & Symplectic `S³` Hex Engine (`lab/core/hex_vcycle_s3_v15.py`, `native/hex9_v15_worldtube_mcts.cpp`)
+- **8 Power-of-2 Löwdin-Orthonormalized Analytical Hex Green's Operators:** `7` $C_2$-even, $Z_2\times T$-even operators (`I, A_1hop, A_2br, A_2line, G_Neum, G_Dir_Sum, G_AFM`) + `1` $Z_2\times T$-odd operator (`G_odd = G_NS − G_WE`) orthogonalized in `float64` to exact condition number $\kappa = 1.000$ (`3.16e-13` error).
+- **Isometric Tent Kadanoff V-Cycle (`L ↔ 5 ↔ 3`):** $R_{2\text{D}} = R_{1\text{D}} \otimes R_{1\text{D}}$ with $R_{1\text{D}} R_{1\text{D}}^\top = I$ (`1.78e-15` isometry error), mapping both `9×9` and zero-shot `11×11` with exact $C_2$ & $Z_2\times T$ symmetry (`< 4e-16`).
+- **Turn-Decoupled Symplectic `S³` BAOAB Geodesic Leapfrog & `fp32` Reversible Replay:** Evolves $(\psi, \Pi) \in TS^3$ with `bz_turn ≡ 0` inside $E_{\text{spin}}$ (`0/500` adversarial $\Delta H \le 0$ violations) and $O(1)$-VRAM `fp32` tangent-reprojected reversible replay (`grad_cos = 1.000000` at $K = 16, 32$), enabling Parent $\to$ Child **Worldtube inheritance** (`K_root = 12`, `K_child = 3` in C++20 AVX2 at **`598.2 b/s`** and `2.28×` more MCTS simulations). *Empirical finding (`Wave 2A`):* 1st-order gyroscopic `γ(m×H)` beat pure-inertial BAOAB by `−28.4%` MSE (`0.08154` vs `0.11385`), and static linear `O_k` hit an `0.08–0.11` MSE wall vs `v12.5`'s spin-blocked PCG (`0.01014`).

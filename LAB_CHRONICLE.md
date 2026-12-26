@@ -1,8 +1,8 @@
-# Complete Chronological Research Chronicle (`Protocol v1 → v14` + `v15` Slot)
+# Complete Chronological Research Chronicle (`Protocol v1 → v15` + Offline `v16` Pre-Flight)
 
-> **100% Receipt-Backed Policy:** Every metric below was read programmatically from the verified JSON logs in [`./results/`](./results/). Prior anchors, regressions, null results, post-gate caveats, and audit-caught bugs are preserved verbatim alongside every breakthrough.
+> **100% Receipt-Backed Policy:** Every metric below was read programmatically from the verified JSON logs in [`./results/`](./results/) (with `Protocol v16` Audit #4 explicitly labeled as offline CPU `float64` pre-flight proofs — NOT yet GPU-trained). Prior anchors, regressions, null results, post-gate caveats, and audit-caught bugs are preserved verbatim alongside every breakthrough.
 >
-> **Theoretical Lineage & Credit:** This entire experimental sequence (`v1 → v14`) builds directly on the foundational physics and spinor-computing insights of **Korobochka (`@cirnosad`)** — see his archived paper [`references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf`](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf) ([DOI: 10.5281/zenodo.18109461](https://doi.org/10.5281/zenodo.18109461)), [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4), and [`references/README.md`](./references/README.md).
+> **Theoretical Lineage & Credit:** This entire experimental sequence (`v1 → v15`) builds directly on the foundational physics and spinor-computing insights of **Korobochka (`@cirnosad`)** — see his archived paper [`references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf`](./references/Korobochka_2025_Relativistic_Soliton_Mechanics.pdf) ([DOI: 10.5281/zenodo.18109461](https://doi.org/10.5281/zenodo.18109461)), [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4), and [`references/README.md`](./references/README.md).
 
 ---
 
@@ -15,7 +15,8 @@
 - [Protocol `v12.5` — Forensic Closure (`OneWay_NoDetach` vs `Reciprocal_MM` & `V11_2` Isolation)](#protocol-v125--forensic-closure-oneway_nodetach-vs-reciprocal_mm--v11_2-isolation)
 - [Protocol `v13-Seq` — `100%` `SO(5)` Closure, Purified `SU(2)` Waveguide & First Byte-Level English LM](#protocol-v13-seq--100-so5-closure-purified-su2-waveguide--first-byte-level-english-lm)
 - [Protocol `v14-LM` — Direct-Spinor `S³` Cayley, Gross–Neveu `E_GN`, `99.85%` MQAR 8K & `1.941 bpb` English](#protocol-v14-lm--direct-spinor-s-cayley-grossneveu-e_gn-9985-mqar-8k--1941-bpb-english)
-- [Protocol `v15` — Reserved Slot (`v0.2` Release)](#protocol-v15--reserved-slot-v02-release)
+- [Protocol `v15` — Unified `SU(2)` Seed-Crystal Engine, `1.889 bpb` English, `0.00 pp` Continual Learning & Hex Worldtube](#protocol-v15--unified-su2-seed-crystal-engine-1889-bpb-english-000-pp-continual-learning--hex-worldtube-4242-runs--3200-c20-mcts-games)
+- [Offline `float64` Verified Roadmap (`Protocol v16` Pre-Flight — NOT Yet GPU-Trained)](#offline-float64-verified-roadmap-protocol-v16-pre-flight--not-yet-gpu-trained)
 - [Honest Falsifications & Bugs Caught by Independent Audits](#honest-falsifications--bugs-caught-by-independent-audits)
 
 ---
@@ -218,14 +219,86 @@
 
 ---
 
-## Protocol `v15` — Reserved Slot (`v0.2` Release)
+## Protocol `v15` — Unified `SU(2)` Seed-Crystal Engine, `1.889 bpb` English, `0.00 pp` Continual Learning & Hex Worldtube (`42/42` Runs + `3,200` C++20 MCTS Games)
 
-> **Status:** Live GPU experiments currently running in the active research workspace (strictly isolated from this `v0.1` archive).
->
-> **Targets queued for `v0.2`:**
-> - Unified `SU(2)` Sequence Engine addressing Wave 2b's 3 Seed-Crystal gaps (belief-reversal ghost, `100×` echo drift, unknown-key silence) + continual learning without catastrophic forgetting (`Law B` frozen growth & monotone `S³` Bessel sleep consolidation).
-> - Multi-scale `S³` V-Cycle / Symplectic Hex PDE (`9×9` & `11×11`) + Worldtube MCTS.
-> - Full `v15` JSON receipts, figures, `verify.py` suite addition, and updated `RELEASE_MANIFEST.md` will land cleanly in **`v0.2`** once all `float64` `1e-12` post-training gates finish.
+**Receipts:** [`results/v15/v15_seq_lm_cont_results.json`](./results/v15/v15_seq_lm_cont_results.json), [`results/v15/v15_hex_grow_mcts_results.json`](./results/v15/v15_hex_grow_mcts_results.json), [`results/v15/wave2c_mcts_arena.json`](./results/v15/wave2c_mcts_arena.json).
+
+- **Hypothesis:** (Track 1) Unify `v14`'s `SU(2)` engine with a `16×16` Fermionic Exclusive head `(M_f, G_f)` + Born Silence Firewall `g_sil`, `656 B` `SO(5)×SU(2)` fiber, 4-tap covariant waveguide, 2-Level Causal Temporal RG (`W_0 = 16, B = 1` + `W_1 = 16, B = 4` + Nyquist $\Pi_4$), dynamical Compton Bragg grating, Sync-Free Batched Complex-Hermitian `MP-2S`, and `Law-B` / Monotone `S³` Bessel continual consolidation to cure `v14` Wave 2b's 3 Seed-Crystal gaps, unify `S_5` + `MQAR`, push raw-byte English past `1.90 bpb`, and achieve zero-replay continual retention. (Track 2) Replace external Hex Wall-Battery PCG with `8` analytical Löwdin-orthonormalized Green's operators ($\kappa = 1.000$) + Isometric Tent V-Cycle + turn-free Symplectic `S³` BAOAB reversible replay for `O(1)`-VRAM growth and C++20 AVX2 Parent $\to$ Child Worldtube MCTS.
+- **Constitutional Audit Score:** **`10/10` pre-training `float64` `< 1e-12` gates PASS** across all architectures; **`41/42` runs clean post-training** (`24/25` full post-training gate suites PASS + `17/17` continual/growth runs clean; ONLY `V15A_2I` failed post-Gate 1!).
+
+### Track 1 — `Wave 1A`: Unified `24.39 KiB` `SU(2)` Engine & `v15-SeedCrystal` 3-Probe A/B
+
+| Benchmark / Arm (`Wave 1A`, `24.39 KiB` State) | Params | Post-Gates | Verified Result | Honest Takeaway |
+| :--- | ---: | :---: | :--- | :--- |
+| **`S_5` (`V15A_Unified`, `s42`, `656 B` `SO(5)×SU(2)` fiber)** | `28,099` | **PASS** | **`100.0%` (`L12`) → `99.95%` (`L64`) → `99.80%` (`L128`)** | Breakthrough unification! Up from `v14`'s `1.1%` inside one `24.39 KiB` `SU(2)` stack. |
+| **`MQAR` (`V15A_Unified`, `s44`)** | `31,083` | **PASS** | **`99.93%` (`T512`) → `99.80%` (`T2K`) → `96.04%` (`T8K`)** · `Long8K = 92.27%` | `V15A_NoFermionic` (`29,527p`, `22.02 KiB`): `99.32% / 98.93% / 97.22% / 95.69%`; `v14A ComplexMP2S` (`20.25 KiB`) remains `99.85% T8K` anchor. |
+| **`Luma/Neri` (`V15A_Unified`, 3 seeds)** | `17,555` | **PASS** | `PrefixSwap = 17.55% ± 0.22%`, `SuffixOnly = 58.48% ± 0.81%` | **Honest flat ceiling** (`NoCompton 17.65%`, `NoFermionic 16.50%`) vs `v13 BoltzLocal` (`78.65%`); local non-Boltzmann Kerr cannot solve dynamic prefix swap. |
+| **`2I` (`V15A_Unified`, `s42`)** | `27,715` | **FAIL** *(sole failure)* | `93.8%` (`L12`) → `49.75%` (`L64`) → `44.15%` (`L128`) | Locked at `SO(3)` `~50%` sign ceiling; triggered Gate 1 (`17/500` adversarial `max_dE = 13.11`, `8` model `max_dE = 9.83`). |
+
+- **`v15-SeedCrystal` 3-Probe A/B (`V14A_Full` → `V15A_NoFermionic` → `V15A_Unified`):**
+  1. **Belief Reversal (Long-Gap Overwrite Recovery):** `85.16%` → `89.06%` → **`96.09%`** (`stale_v1_err` cut `~2.8–3×` from `10.94%` on `NoFermionic` to **`3.91%`**; `v14` had `4.69%` stale + `10.16%` other error).
+  2. **`100×` Echo Stability (Bystander Recall & Norm Drift):** `83.40%` → `86.23%` → **`91.11%`**; `‖M_f‖` drift tamed from `3.55×` (`v14`) down to **`1.79×` (L0) / `1.44×` (L1)**.
+  3. **Unknown-Key Silence Firewall (`g_sil`):** Layer-0 `g_sil_unknown = 0.0407` vs `g_sil_known = 0.0689` (**`−40.9%` ≈ `−41%` suppression**; L0 `phi_silence_ratio` dropped to `0.8602` vs `1.1556` on `NoFermionic` and `1.4469` on `v14`).
+
+### Track 1 — `Wave 1B`: Raw UTF-8 English `WikiText-2` (`V = 256`, `3` Epochs = `4,050` Steps, All Post-Gates PASS)
+
+| Model (`Wave 1B`, `s42`) | Params (`Phys %`) | State | `EP1` `T2K` *(Unconf.)* | `Step 2359` `val256` *(All 4 Live)* | `Step 3033` `val256` *(3 Live)* | `EP3` `T1K` / `T2K` bpb | `W8A8 Δ` (`2K`) | `Q4_0` `2K` (`Δ` / Quant / Full+Δ) | `W4A4` `2K` (`Δ` / Quant / Full+Δ) | Training Status (`MP-2S` Guard) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- | :--- | :--- |
+| **`V15B_FlatW32`** | `445,569` (**`88.9%`**) | **`184.44 KiB`** | `2.1527` | `2.0943` | `2.0623` | **`1.8828 / 1.8890`** | **`+0.0013`** | **`+0.1840`** / **`2.0635`** / **`2.0730`** | **`+0.2038`** / **`2.0833`** / **`2.0928`** | **Post-patch `eigh` guard: `0 / 4,050` warnings!** |
+| `V15B_ArmA_PureBorn` | `445,605` (`88.9%`) | `184.44 KiB` | `2.1574` | `2.0949` | `2.0727` | `1.9804 / 1.9920`* | `+0.0012` | `+0.1957` / `2.1732` / `2.1877` | `+0.2149` / `2.1924` / `2.2069` | *Pre-patch NS freeze @ `step 3592` (`459` skips)* |
+| `V15B_ArmB_S3Boundary` | `519,333` (`76.3%`) | `184.44 KiB` | **`2.1369`** | **`2.0782`** | **`2.0583`** | `2.0226 / 2.0312`* | **`+0.0000`** | `+0.1569` / `2.1780` / `2.1881` | `+0.1702` / `2.1913` / `2.2014` | *Pre-patch NS freeze @ `step 3232` (`819` skips)* |
+| `V15B_NoCompton` | `445,221` (`88.9%`) | `183.69 KiB` | `2.1472` | `2.0896` | *frozen* | `2.0551 / 2.0664`* | `+0.0011` | `+0.1643` / `2.2181` / `2.2307` | `+0.1761` / `2.2299` / `2.2425` | *Pre-patch NS freeze @ `step 2401` (`1,650` skips)* |
+| *`v14B` Anchor: `GPT_ALiBi_Loop6 MP2S`* | *`467,200` (`0.0%`)* | *`3,072 KiB` (`176 KiB` m.)* | — | — | — | *`1.8576 / 1.8530` (`1.8604` m.)* | *`+0.0035`* | *`+0.7984` / `2.6036` / `2.6588`* | — | *Matched-state FP32 = `1.8604`* |
+
+- **Key Verified Findings (`Wave 1B`):**
+  1. **`−0.809 bpb` Cumulative Pure-Physics Gain (`v13 → v15`):** `V15B_FlatW32` (`88.9%` pure covariant `SU(2)`, `0` MLP/Norm/RoPE/Softmax, `S_act = 2.006 / 2.000`) dropped from `2.6982` (`v13`) $\to$ `1.9407` (`v14`) $\to$ **`1.8828 T1K / 1.8890 T2K bpb`** (`bins`: `0–255 = 1.9150`, `256–1023 = 1.8826`, `1024–2047 = 1.8873`), closing within **`0.029 bpb`** of matched-state `GPT_ALiBi_Loop6 MP2S` (`1.8604`) in FP32 while crushing it by **`−0.586 bpb` in 4-bit `Q4_0`** (`2.073 vs 2.659` full+Δ; `2.0635 vs 2.6036` quant slice; **`4.34×` lower `Q4_0` degradation**) and hitting **`W8A8 Δ = +0.0013`** (`V15B_ArmB_S3Boundary = +0.0000` exact!).
+  2. **Pre-Patch `MP-2S` High-`κ` Drift & Exact Unconfounded Ablations:** On `ArmA / ArmB / NoCompton` (launched before the `‖P4‖_F ≤ 4√d` + Hermitian `eigh` fallback patch), coupled Newton–Schulz at `refresh_every = 10` drifted on stiff high-`κ` covariances and tripped the non-finite gradient skipper at steps `3592 / 3232 / 2401`, freezing their late-WSD updates. Preserving the exact **unconfounded pre-freeze checkpoints** (`EP1`, `step 2359`, `step 3033`, `step 3370`: `FlatW32 2.0130` vs `ArmA 2.0187`) proves cleanly that **neither dynamical Compton nor `W_1` Temporal RG added gain over simpler `FlatW32` on 3-epoch `WikiText-2`**, and the `‖P4‖_F ≤ 4√d` + `eigh` guard (`1.20e-13` at $\kappa = 2\times 10^4$) permanently eliminated the freeze (**`0 / 4,050` warnings** on `FlatW32`).
+
+### Track 1 — `Wave 1C`: Continual Learning (`3` Seeds, **`0` Replay Buffer**)
+
+| Continual Arm (`Task A → B → C`, `0` Replay Buffer) | Params | After `A` (`A` Acc) | After `B` (`A` Acc — Mid-Seq) | After `C` (`A` Acc) | `Task A` Forgetting ↓ |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| `Cont_Naive_MP2S` | `17,555` | `60.87% ± 27.60%` | `2.20% ± 2.84%` *(s43: `5.4%`)* | `48.17% ± 26.86%` | `12.70% ± 3.75%` |
+| **`Cont_Monotone_S3Bessel_Sleep`** *(Zero-Data FDT Sleep)* | `17,555` | `49.77% ± 32.07%` | **`12.27% ± 17.38%`** (**`5.6×`**; s43: **`32.2%` = `6.0×`**) | `38.77% ± 27.99%` | `11.00% ± 5.20%` |
+| **`Cont_LawB_FrozenGrowth`** *(Law-B `SU(2)` Rotor)* | `17,571` | `53.57% ± 41.36%` | **`53.57% ± 41.36%`** *(s43: **`99.8%`**)* | **`53.57% ± 41.36%`** *(s43: **`99.8%`**)* | **`+0.00 pp` (`0.00% ± 0.00%`, `3/3` seeds!)** |
+
+![Figure 19 — Protocol v15 Unified SU(2) Sequence, Raw-Byte English & Continual Learning](./results/figures/fig19_v15_unified_seq_lm_cont.png)
+
+### Track 2 — `Waves 2A–2C`: Hex `8`-Löwdin V-Cycle, Symplectic `S³`, Law-B Growth & C++20 AVX2 Worldtube MCTS
+
+- **`Wave 2A` (`12/12` Post-Gates PASS) — Gyroscopic `γ(m×H)` Beats Pure-Inertial BAOAB, Static `O_k` Hits `0.08–0.11` MSE Wall:**
+
+| `Wave 2A` Arm (`3` Seeds Each) | Params / INT8 | `9×9` MSE ↓ | `9×9` Top-1 ↑ | `11×11` ZS MSE | `K`-Sweep `9×9` (`K=6 / 12 / 24 / 32`) | Worldtube (`Cold12 / Warm3 / Cold3`) |
+| :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| **`V15H_NoSymplectic_1stOrder`** *(Gyroscopic `γ(m×H)`)* | `4,184p` / `4.09 KiB` | **`0.08154 ± 0.00175`** (**`−28.4%`**) | **`44.52%`** | `0.18887` | `0.1046 / 0.0815 / 0.3417 / 0.6531` | **`0.0765 / 0.0833 / 0.2969`** |
+| `V15H_ArmB_BoundaryFiLM` *(Symplectic `S³`)* | `8,396p` / `8.20 KiB` | `0.10682 ± 0.00322` | `42.55%` | **`0.17093`** | `0.1610 / 0.1068 / 0.7522 / 1.0923` | `0.0972 / 0.1031 / 0.4210` |
+| `V15H_ArmA_PureLinear` *(Symplectic `S³`)* | `4,160p` / `4.06 KiB` | `0.11385 ± 0.00237` | `39.78%` | `0.18261` | `0.1937 / 0.1139 / 0.9276 / 1.1986` | `0.1071 / 0.1165 / 0.3504` |
+| `V15H_FixedK12_NoWarm` *(No Rand-`K` / No Warm)* | `4,160p` / `4.06 KiB` | `0.09705 ± 0.00200` | `43.70%` | `0.18551` | `0.4716 / 0.0971 / 0.9114 / 0.9785` | `0.0910 / 0.3270 / 0.4440` |
+
+  - **Clean Falsifications in `Wave 2A`:** (1) Static linear `8`-Löwdin Green's operators `O_k` hit an `0.08–0.11` MSE floor vs `v12.5`'s spin-blocked Wall-Battery PCG (`0.01014`) because static `O_k` matrices tunnel right through enemy blocker stones! (2) Pure-inertial BAOAB overshot badly at `K = 24 / 32` (`0.93–1.20` MSE) and lost by `+28.4%` MSE to 1st-order gyroscopic `γ(m×H)`. (3) Training without randomized-`K` and warm-start (`FixedK12_NoWarm`) collapsed warm-start `K = 3` (`0.3270` vs `0.1165` on `ArmA`).
+- **`Wave 2B` — 3-Stage Frozen-Cache Law-B Growth (`O(1)` VRAM Confirmed, Static Depth Falsified):**
+  - `Grow_Stage1_Solo` (`4,160p`, 3s): `0.11793 ± 0.00174` (`977.0 MB` VRAM).
+  - `Grow_3Stage_FrozenCache_LawB` (`11,856p`, 2s, exact `0.0` birth shock): `0.11042 ± 0.00185` (`s42`: `0.10911`, **`971.7 MB`** constant `O(1)` VRAM!) — **tied** `Grow_Ablation_InputOnly` (`0.10935`, `989.9 MB`) and trailed `Grow_Control_JointE2E_3Stage` (**`0.07247 ± 0.00093`**, `1,133.2 MB`, `3×` FLOPs). Confirms frozen Law-B growth is strictly for **`0.00 pp` continual retention**, not replacing joint depth on static i.i.d. datasets.
+- **`Wave 2C` — Native C++20 AVX2 Worldtube MCTS (`3,200` Equal-Clock Games):**
+  - **Engine Speedup Proven:** `Warm K = 3` hit **`598.2 b/s`** (`ArmB`, vs `255.5 b/s` `K = 12`; `ArmA`: `592.6` vs `255.7 b/s`) and delivered **`2.28×` more C++ simulations** at `50 ms` (`ArmB_WT: 23.9` sims vs `ArmB_Cold: 10.5` sims).
+  - **Honest Playing Strength:** Capped by the static-`O_k` `0.104` MSE wall — `ArmB_WT` scored `54.0% / 46.0% / 38.5%` vs `Vanilla-RAVE` and `38.5% / 15.0% / 6.5%` vs `SaveBridge-RAVE` (`5 / 20 / 50 ms`, `9×9`), and `33.0%` vs `Vanilla-RAVE` / `18.0%` vs `SaveBridge-RAVE` on zero-shot `11×11` (`20 ms`). Combining `v15`'s Worldtube MCTS architecture with `v12.5`'s spin-blocked PCG (`0.01014` MSE) is the clear next step for Hex strength.
+
+![Figure 20 — Protocol v15 Hex 8-Lowdin V-Cycle, Growth & Worldtube MCTS](./results/figures/fig20_v15_hex_vcycle_grow_mcts.png)
+
+---
+
+## Offline `float64` Verified Roadmap (`Protocol v16` Pre-Flight — NOT Yet GPU-Trained)
+
+> **Strict Label:** Every result in this section comes from **Carbon Offline `float64` Audit #4** — executed `100%` offline on CPU in `torch.float64` / `torch.complex128` (`0` GPU training runs yet). These pre-flight proofs determine what enters `Protocol v16` and what is killed before spending GPU compute.
+
+| Probe | Mechanism Audited | Pre-Flight Verdict | Verified Offline `float64` Finding |
+| :--- | :--- | :---: | :--- |
+| **`16.1A`** | `60%` Fog-of-War `9×9` Hex Active Glancing (`B=8` glances, `0` retraining on `v12.5`) | **PATCH** | Killed unweighted `χ_FDT` (`10.9%` Top-1) & `r_+` (`10.9%`) due to the **Deep-Fog Dead-Corner Trap** (unpinned `λ_in = 0` corners fluctuate most). **`0`-param Rayleigh–Thomson bottleneck energy `u_even(x)`** hit **`26.56%` Oracle Top-1 / `32.81%` Self Top-1 / `0.16319` Self MSE** (**`+10.94 pp`** over `Center-First` `15.62%` / `0.2541` Self MSE, `9.38%` Random)! |
+| **`16.1B`** | Zero-Shot Pure-Physics Hex Abduction (`-∂(E_tot + E_clamp)/∂s_0`, `0` retraining) | **KILL** | **Caught a `92.67%` Monotone-Red Mirage!** Linear `-V_hat` scored `92.7%` when all 3 hidden stones were Red only because Hex is monotone (`∂V/∂s_0 ≥ 0`). On an un-cheatable **Balanced 3-Class (`1 Red, 1 Empty, 1 Blue = 33.3%`)** test, `-V_hat` collapsed to **`37.67%`** (`90% R / 17% E / 6% B`), continuous relaxation collapsed to `42.33%` (`84%` Empty self-energy bias), and discrete `27`-state `E_tot` reached only **`49.0%`**. |
+| **`16.1C`** | Active-Query `Luma/Neri` (`1 - g_sil(q)` on `16×16` `G_f`, `30` noisy fillers) | **KEEP + PATCH** | **`100.0%` (`400/400`)** missing-entity query precision & **`7.5% → 100.0%` QA rescue** (vs `25.5%` random queries) **iff entity projections are tied (`CQ_f ≡ CK_f`)**; untied `CQ_f ≠ CK_f` collapses precision to `26.5%`. |
+| **`16.2`** | `ADM Equilibrium Valve` Adaptive Halting (`Hex` + saved `V14B` English LM) | **PATCH** | Caught **inverted** `|ΔE_k|/(|E_k|+1)` on Hex (`r = −0.674`, **`AUROC = 0.1069`**, `12.0` ticks Easy vs `5.6` Hard!). Fixed via **`max_x r_+(x, k)` on 2D Hex (`AUROC = 0.8425`)** and **Born–Gibbs `‖P_k − P_{k-1}‖_1` on 1D LM (`AUROC = 0.8187`, `2.48×` larger on hard bytes)**, paired with mandatory **`Randomized-K` training** (fixed-`K=3` `V14B` degrades `2.70 → 7.32 bpb` at `K=10`). |
+| **`16.3`** | Zero-Replay Online Wake/Sleep (`5` Days × `4` Facts = `20` > `16×16` Rank, `0` Buffer) | **KEEP + 2 PATCHES** | `Fast M_f` alone = `0.0%` Day-1 / `51.0%` tot; `No-Bessel` = `0.0% / 24.0%`; `Isotropic Bessel` = `95.0% / 22.0%` (frozen!). **Power-sharpened `(G_d^{(f)})^2 z` dreams (`12×–148.6×` filler noise suppression) + Directional Key-Metric `S³` Bessel `K_cort` (`2 KiB`)** hit **`90.0%` Day-1 / `82.0%` tot** (**`100.0%` `20/20`** with odd-degree Cubic-`SU(2)` slow cortex!). Proved **Even-Degree `Sym²` Dream Cancellation No-Go Theorem** ($\mathbb{E}[v_{\text{dream}}\otimes\operatorname{Sym}^2(q)^*] \equiv 0$). |
+| **`16.4`** | Compact Unitary Dirac `S⁷` (`SU(4)`) Cavity vs. Iso-Byte Pauli `S³` | **KILL** *(1D/Cavity)* | Clean `6/6` `1e-14–1e-16` math (`0/8,000` Lyapunov viols, `9.28e-14` `10,000`-step unnormalized drift), **but iso-byte/iso-param Pauli `S³` swept `4–0`**: Dual-Regime (`0.409 vs 0.439`), Causal Scattering (`0.430 vs 0.452`), Micro-MQAR (`37.0% vs 29.0%`), Micro-LN (`25.7% vs 22.6%`). Bispinors cut exchange pairs `4×` (`28 vs 120`), raise crest factor `2.00× → 2.83×`, and duplicate our Weyl `θ_a` mass coin. |
 
 ---
 
@@ -242,14 +315,20 @@ Science progresses as much by killing appealing ideas and catching our own bugs 
 | **5** | **Un-detached Brown FDT thermal noise** | `v8` | Autograd saw $\sigma_{\text{th}}(\alpha)$ and collapsed $\alpha \to 0.037$ to mute training noise! | `.detach()` kinetic coefficients inside $\sigma_{\text{th}}$ + exact $1/(c_p^2+c_d^2)$. |
 | **6** | **Non-zero `diag(J_self)`** | `v8` | $J_{aa}\|\mathbf{m}_a\|^2 = J_{aa}$ smuggled gauge-trivial bias shifts into `m·H`. | Strictly enforce $\operatorname{diag}(J) \equiv 0$ in `float64` gates. |
 | **7** | **Undamped parallel 4-sweep Jacobi** | `v11` | Violated discrete Lyapunov ($\Delta E = +5\times 10^{-3}$). | Replaced with 4 sequential 1-sweep incremental substeps ($\Delta E < 0$ to `1e-16`). |
-| **8** | **Wrong Lie group for `S_5` (`SU(2)` / `SU(4)` / `U(4)`)** | `v9–v10` | Odd `S_5` permutations have $\det = -1$ (unreachable in `SU(4)`), and `U(4)` drifted via $U(1)$ trace phase. | Embedded $S_5 \hookrightarrow V_4 \oplus \operatorname{sgn} \subset SO(5)$ $\implies$ **`100.00%`** at `L=128` (`v13A`). |
+| **8** | **Wrong Lie group for `S_5` (`SU(2)` / `SU(4)` / `U(4)`)** | `v9–v10` | Odd `S_5` permutations have $\det = -1$ (unreachable in `SU(4)`), and `U(4)` drifted via $U(1)$ trace phase. | Embedded $S_5 \hookrightarrow V_4 \oplus \operatorname{sgn} \subset SO(5)$ $\implies$ **`100.00%`** at `L=128` (`v13A`) & `99.80%` unified (`v15`). |
 | **9** | **Spinning phase `ω ≠ 0` in `M_slow`** | `v10` | Unknown filler gaps / write counts scrambled content retrieval (`1.7%` MQAR). | Pinned $\omega_{\text{slow}} \equiv 0$ (`ProperTime_DC`: $\exp(-\alpha\beta)$). |
 | **10** | **`U_a U_a† ≡ I_2` beam-splitter cancellation** | `v13` pre | Wrapping input with `U†` and output with `U` canceled `U` to `2.29e-16` (`0` gradient!). | Placed state-covariant link $W_{t, a}$ directly on the carry link. |
 | **11** | **Duplicate `η` in `sinc` + right-ordered Blelloch** | `v13` pre | Exploded norm to `2.93e+14` and gave `0.895` non-Abelian scan error! | Signed-safe `x = η r`, left-ordered `Ac[:, step:] @ Ac[:, :-step]` (`4.97e-16`). |
 | **12** | **Read-After-Write `M_t |Q_t⟩`** | `v13` pre | Querying after Householder erasure self-erased memory (`cos = -0.996`!). | Enforced strict Read-Before-Write `M_{t-1}|Q_t⟩` (`cos = +1.000`). |
 | **13** | **Static-dataset discrete WFR Mitosis (`12A`)** | `v12` | Clean 3-seed falsification: lost to Equal-FLOP fixed width (`0.01909` vs `0.01549` MSE, `44.5%` H2H). | Fixed width wins on static single-task runs; reserve mitosis for continual growth. |
 | **14** | **`.detach()` bug in `12B_4` `OneWay_MicroMacro`** | `v12` | Zeroed gradients on `23/25` Stage-1 tensors, creating a fake `-27.9%` `RecipMM` win! | Fixed in `v12.5A` with mandatory `min_grad_norm > 0` gate $\implies$ **`OneWay_NoDetach` won (`0.01014` vs `0.01175`)**! |
-| **15** | **Fixed-`K` Stopwatch Trap** | `v12` | Rolling saved `v12` checkpoints `K=8 → 32` dropped `R_+` (`0.25 → 0.04`) while Policy Top-1 crashed `59% → 0.39%`! | Fixed-`K` BPTT caught transient waves instead of true settled attractors. |
+| **15** | **Fixed-`K` Stopwatch Trap** | `v12 / v15` | Fixed-`K` BPTT catches transient waves (`v12` Top-1 `59% → 0.39%` at `K=32`; `v14B` `2.70 → 7.32 bpb` at `K=10`; `v15` `FixedK12_NoWarm` `wt_warm3 = 0.3270`). | Train with `Randomized-K` + warm-start + fixed-point torque contraction `λ_fp r_+(K)`. |
 | **16** | **Rank-2 Hermitian Bragg bisector trap** | `v13` | `Φ ψ_0† + ψ_0 Φ†` trapped spinors halfway between `ψ_0` and `Φ`, collapsing `v13` MQAR to `1.4–2.3%`! | Replaced with Direct-Spinor Bragg (`v14`) $\implies$ **`99.85%` MQAR 8K**! |
-| **17** | **Quartic `E_GN` discrete-`dt` overshoot & `Luma/Neri` regression** | `v14` | Large `E_GN` couplings under `MP-2S` caused `5–16` adversarial `ΔE > 0` ticks on `14A`, and `14A` dropped `Luma/Neri` to `16.6%` (`v13` `BoltzLocal` was `78.65%`). | Logged verbatim in JSON receipts; targeted cleanly in `v15`. |
-| **18** | **Wave 2b Seed-Crystal Gaps (Ghost / `100×` Echo / Unknown Silence)** | `v14` | `V14A_Full` retained `0.52` stale cosine ghost, `3.55×` `‖M‖` echo drift (`-16.6%` bystander drop), and `1.45×` unknown-query norm. | Quantified in `wave2b_seed_crystal_baseline.json`; drives `v15` unified memory design. |
+| **17** | **Quartic `E_GN` discrete-`dt` overshoot & `Luma/Neri` flat ceiling** | `v14–v15` | Large `E_GN` couplings caused `5–16` `ΔE > 0` ticks in `v14A`; non-Boltzmann local Kerr locked `Luma/Neri` at `16.6–17.55%` (`v13 BoltzLocal = 78.65%`). | `v15` contraction caps achieved `0/500` on `41/42` runs (only `2I` failed Gate 1); `Luma/Neri` needs tied `CQ_f ≡ CK_f` / Boltzmann local readout. |
+| **18** | **Wave 2b Seed-Crystal Gaps (`v14`)** | `v14` | `V14A_Full` retained `0.52` stale ghost, `3.55×` `‖M‖` echo drift (`83.4%` bystander), `1.45×` unknown norm. | Cured in `v15` via `16×16` `(M_f, G_f)` $\implies$ **`96.09%`** reversal, **`91.11%`** `100×` echo, **`−41%`** L0 unknown `g_sil`. |
+| **19** | **Pre-patch `MP-2S` high-`κ` coupled-NS drift** | `v15` | At `refresh_every = 10`, coupled NS drifted on high-`κ` covariances and froze `ArmA / ArmB / NoCompton` at steps `3592 / 3232 / 2401`. | Permanently fixed via `‖P4‖_F ≤ 4√d` + Hermitian `eigh` fallback (`1.20e-13` @ `κ = 2e4`) $\implies$ **`0 / 4,050` warnings** on `FlatW32` (`1.8890 bpb`). |
+| **20** | **Compton & `W_1` Temporal RG on 3-ep `WikiText-2`** | `v15` | Neither dynamical Compton nor `W_1` coarse RG beat simpler `FlatW32` across unconfounded `EP1 / step 2359 / step 3033 / step 3370` checkpoints. | Keep `FlatW32` (`1.8828 T1K / 1.8890 T2K`) as the clean baseline; re-test multi-scale RG only at much longer horizons. |
+| **21** | **Static `8`-Löwdin `O_k` Hex tunneling & pure-inertial BAOAB overshoot** | `v15` | Static linear Green's matrices `O_k` tunnel through enemy blockers (`0.08–0.11` MSE vs `v12.5` PCG `0.01014`), and inertial BAOAB overshot at `K=24/32` (`0.93–1.20`) losing to gyroscopic `γ(m×H)` (`−28.4%`). | Keep `v12.5` spin-blocked PCG + 1st-order gyroscopic LLG as the Hex accuracy core; port Worldtube MCTS onto it. |
+| **22** | **Frozen-Cache Law-B growth on static i.i.d. Hex (`Wave 2B`)** | `v15` | `3-Stage Frozen-Cache` (`0.11042`, `s42: 0.10911`) tied `InputOnly` (`0.10935`) and trailed `JointE2E` (`0.07247`). | Frozen Law-B is strictly for **`+0.00 pp` continual retention** (`Wave 1C`), not replacing joint depth on static i.i.d. data. |
+| **23** | **Zero-Shot Hex Abduction `92.67%` mirage & inverted `|ΔE|/E` halting** | `v16` pre | Monotone Red-only test hid `37.67%` balanced 3-class collapse; `|ΔE_k|/(|E_k|+1)` inverted on Hex (`AUROC = 0.107`). | Killed zero-shot abduction; locked `max_x r_+(x,k)` (`0.843`) & `‖P_k−P_{k-1}‖_1` (`0.819`) + `u_even(x)` fog eye (`+10.94 pp`). |
+| **24** | **Compact Dirac `S⁷` (`SU(4)`) `0–4` vs Iso-Byte Pauli `S³` & `Sym²` Dream Cancellation** | `v16` pre | Grouping `C` spinors into `C/2` bispinors cut exchange pairs `4×` & raised crest factor `2.00→2.83×`; even-degree `Sym²(-q) = +Sym²(q)` zeros out odd-parity dreams ($\mathbb{E} \equiv 0$). | Killed 1D/cavity Dirac `S⁷`; locked odd-degree Cubic-`SU(2)` slow cortex + `(G_d^{(f)})^2 z` dreams (`100.0%` `20/20` offline). |
